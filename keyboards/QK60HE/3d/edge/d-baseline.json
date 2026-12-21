@@ -1,0 +1,199 @@
+{
+  "files": {
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/baseline.json": "972d88a4b13df923d7bf0ae17ac5c5c19eb07862e5e1ca279d0be67cdc0ed4c5",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/browser.json": "b2c80401e30d82dc3ad379b49a63f0f504359515dde784af331f963eac275c1e",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/cameras.json": "2dfdfd953895102175fafaffb1e60c363b2f577e70508d35992aa0cf9087383e",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/capture.cjs": "cefdf72842de254382ed546cd8adc493d76c22fe71b5f2207db90623ca827a2f",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/check.json": "07ae1499a2cc2c01e0f56e187b38c56df6e85d346704214215db4b83a12fa5ba",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/checkviews.py": "61f91c6aaa1e63b7bd7e03f13beba46eb92f9948d7a25619ea56f78b8b72ad94",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/compare.html": "dac272da3e0b8755b19b3b32e4660d92f0f7ae013bdacaf4a52faaf1264cd149",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/deck.py": "5ef7ea902c7b418d9591a09dee47f5018ccd16ee29b2ca8bb9239222512ba203",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/digitize.py": "6bdc1f82d171464c63c72997cbf7d91b29ccd13eb43b7718eef3cdfa890c7313",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/exchange.json": "0eeb86e770e162d68e26f5d6944d0ae5aed366d935af5af97667f7868fd6e848",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/floor.md": "6b7d95842124b8f4240078587e9260c1b5a809437cf3495216f66d27c6da019a",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/floor.py": "de635ac1010b81755e0a0f842a209ba4bd9b2aac5796f63a6542f46599e24665",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/floor_trace.json": "6b1e168907aa04d3400deb022f4746e7a1b29ac0ed0283279573a7536ed92fc7",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/frame.json": "5fcbe4a0ab5ca72c7941747427c9fe348e5fb6b8a87d79a90e0c5a61c5db3cf8",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/front.py": "88b63d6565b1cafb502950ac18a2d4caaea002d0cbc44c68b467a550643caf79",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/gallery.py": "4dbd7a1f625bee766ec98da577d86c5151fd8c3acaee4eacd37fbb22abbb10d6",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/isolation.json": "2eac942f8ff9b283117da701370e028287affc2cb5e50aa5f2aba16d2c938d74",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/keys.js": "cb865e2fbbfb9d0d2044cb0b28cc329fe4fe07ffce8d5cf6f3b3740b3c85bc65",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/keys.md": "5090293ff668db792d7608acdb8b45017a65f2fb1702aa2fbab09b87c75fa4dc",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/left-marks.json": "609f0298b19469a1dfdb9b8158004cbcb56088a56d6216485d9464bfd70a4c03",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/make.py": "f3d14626db1645c4580d35f39a4f0f440ce3a54f0c5283c38cfc4bd53569ffc4",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/page.html": "308ac59613127aa413f050cccd064896dee9936a7d9a21dad6161340742df08a",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/QK60HE-D.step": "0bff1c770534e26ba60ca1edf3c75fd7f4d47ddd04a84efe591fa60b72ba9e2e",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/README.md": "7169ae056bd540b0d6b9ecc6919358ec745d273b1bc99bd40eaf26b40c59bcb9",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/rear.json": "4ef424b96cc5ac95a64c5d0b3d7e3bcfc7b9f11b83caf94554cf3421f123d887",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/rear.md": "38062452ebc0ebda5f1504b6f6d5810fa1a068dbf4d585b9c8eb4d37a672cc95",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/rear.py": "e66933f2ef5f6b345e967190b962f1e6ee8b8e5e6e0b768ab74c9778fd9163ed",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/register.py": "d699ed98308fe3d413ddfc0ccf79b891f8e4f1a2d95ddc37a1b4f7684837e610",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/release.cjs": "097d563290cbb9cc029b8926f8ad596b22dacb82b292e09f84b0b475ce3f4c48",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/scene.js": "2a2740a84e1f4cade7899614eda013ade021ee14f236e5cecfc5317def7da476",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/seams-before.json": "6415a253a1a488cc26c5028e192c35baaa67061a828e59b319e44c7b5d5d9241",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/seams.json": "e287b07aa4aa7025a34d054679ae2008f395b851f97cba923f182017f52ffe79",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/seams.py": "110381eddca3e683962086e3cd89e553068e4baaac754f711e149902699355f6",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/side-marks.json": "ed3381db6f81ac74545fb02efa56929f2119197ba34c34e84348f1775f4d51af",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/side.py": "32fa9982d31c1d4bf9ec2b57f0356fe4976e21cdb84ffb3ceb7cc72c2e3fbbc9",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/tools_d.py": "6f97ca9a9b0280a4d06c380be3150cdd6a405086e2941572e11423727b93a887",
+    "outputs/KeycapPet/library/keyboards/QK60HE/3d/drawing/verify.cjs": "560065df46226bb7a052f32ce48151048275d8c68cc9dd19a7cbe3b7496f4b81",
+    "outputs/QK60HE-D.html": "f12f759276e673409826cdc1e2c4ec747a8e83a6f97dc6ddba4cccc7562057f9",
+    "outputs/QK60HE-D.glb": "b2ad582a6279611afc15326c790a96ac3ff76ce2b86d10cb7c58cf6f32b03cb1"
+  },
+  "filletLog": [
+    {
+      "file": "side.py",
+      "line": 28,
+      "code": "lug=fil(lug,.3,0,149.24)",
+      "radius": 0.3,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 34,
+      "code": "head=fil(cylinder(0,h,k,145.54,146.73,1.77),.16)",
+      "radius": 0.16,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 34,
+      "code": "head=fil(cylinder(0,h,k,145.54,146.73,1.77),.16)",
+      "radius": 0.16,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 38,
+      "code": "side('clevis','shell',fil(lug,.105))",
+      "radius": 0.105,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 49,
+      "code": "hood=fil(hood,.23,0,148.95)",
+      "radius": 0.23,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 50,
+      "code": "side('hood','shell',fil(hood,.098))",
+      "radius": 0.098,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 55,
+      "code": "side('heel','shell',fil(tray,.15))",
+      "radius": 0.15,
+      "applied": false
+    },
+    {
+      "file": "side.py",
+      "line": 56,
+      "code": "side('heel_gasket','shell',fil(common(plane(144.11,147.75,[(41.95,z(1719)),(60.4,z(1719)),(60.4,z(1686)),(41.95,z(1686))]),rearPlan),.062))",
+      "radius": 0.062,
+      "applied": false
+    },
+    {
+      "file": "side.py",
+      "line": 59,
+      "code": "lever=fil(lever,.32)",
+      "radius": 0.32,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 63,
+      "code": "side('release','insert',fil(lever,.04,0,148.95))",
+      "radius": 0.04,
+      "applied": false
+    },
+    {
+      "file": "side.py",
+      "line": 69,
+      "code": "side('bottom','shell',fil(base,.12))",
+      "radius": 0.12,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 70,
+      "code": "side('fastener','silver',remove(fil(cylinder(0,a,b,144.99,146.37,1.659),.2),cylinder(0,a,b,145.95,147,.76,6)))",
+      "radius": 0.2,
+      "applied": true
+    },
+    {
+      "file": "side.py",
+      "line": 83,
+      "code": "side('lintel','shell',fil(top,.113))",
+      "radius": 0.113,
+      "applied": true
+    },
+    {
+      "file": "front.py",
+      "line": 36,
+      "code": "face=fil(face,.215,1,rear)",
+      "radius": 0.215,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 37,
+      "code": "push('front','shell',fil(face,.082))",
+      "radius": 0.082,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 47,
+      "code": "push('sill','rose',fil(sill,.068))",
+      "radius": 0.068,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 48,
+      "code": "out[0]=('Apron_front','shell',fil(cut,.083))",
+      "radius": 0.083,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 56,
+      "code": "push('span','shell',fil(centre,.148))",
+      "radius": 0.148,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 58,
+      "code": "both(out,'Apron_end','shell',fil(endpart,.14))",
+      "radius": 0.14,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 60,
+      "code": "both(out,'Apron_splice','rose',fil(joint,.11))",
+      "radius": 0.11,
+      "applied": false
+    },
+    {
+      "file": "front.py",
+      "line": 65,
+      "code": "push('floorstud_'+str(j),'steel',remove(fil(q,.07),notch))",
+      "radius": 0.07,
+      "applied": true
+    },
+    {
+      "file": "front.py",
+      "line": 65,
+      "code": "push('floorstud_'+str(j),'steel',remove(fil(q,.07),notch))",
+      "radius": 0.07,
+      "applied": true
+    }
+  ]
+}

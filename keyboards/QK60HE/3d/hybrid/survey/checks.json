@@ -1,0 +1,929 @@
+{
+  "cameras": {
+    "owner-front": {
+      "source": "front.jpg",
+      "focal_px": 1332.525,
+      "A": {
+        "count": 12,
+        "rms_px": 1.96,
+        "residuals_px": {
+          "frontBaseL": [
+            1.033,
+            1.339
+          ],
+          "frontBaseR": [
+            -1.796,
+            0.782
+          ],
+          "crownEdgeL": [
+            -0.159,
+            -0.463
+          ],
+          "crownEdgeR": [
+            1.129,
+            -0.825
+          ],
+          "frontCornerL": [
+            -2.659,
+            0.496
+          ],
+          "frontCornerR": [
+            0.441,
+            0.094
+          ],
+          "escIcon": [
+            3.516,
+            -0.928
+          ],
+          "backspaceIcon": [
+            -1.151,
+            -1.016
+          ],
+          "keyA": [
+            -0.482,
+            -0.504
+          ],
+          "keyQ": [
+            0.019,
+            -1.565
+          ],
+          "rearCornerR": [
+            1.132,
+            1.029
+          ],
+          "rearCornerL": [
+            -2.038,
+            2.165
+          ]
+        }
+      },
+      "H": {
+        "count": 4,
+        "rms_px": 1.695,
+        "residuals_px": {
+          "wingBreakL": [
+            -2.251,
+            -1.375
+          ],
+          "wingBreakR": [
+            0.505,
+            -1.237
+          ],
+          "keyCtrlL": [
+            1.497,
+            0.539
+          ],
+          "keyFn": [
+            -0.126,
+            0.451
+          ]
+        }
+      },
+      "T": {
+        "count": 9,
+        "rms_px": 3.057,
+        "residuals_px": {
+          "slotL": [
+            -4.505,
+            1.131
+          ],
+          "slotR": [
+            3.081,
+            0.829
+          ],
+          "portL_bevel": [
+            -3.296,
+            0.287
+          ],
+          "portL_upper": [
+            -4.178,
+            0.245
+          ],
+          "portL_lower": [
+            -1.779,
+            -0.301
+          ],
+          "portR_bevel": [
+            1.536,
+            -0.138
+          ],
+          "portR_upper": [
+            2.231,
+            -0.094
+          ],
+          "portR_lower": [
+            -0.463,
+            -0.445
+          ],
+          "portR_inner": [
+            3.55,
+            -0.518
+          ]
+        }
+      }
+    },
+    "handheld": {
+      "source": "front-right.jpg",
+      "focal_px": 1443.125,
+      "A": {
+        "count": 14,
+        "rms_px": 3.54,
+        "residuals_px": {
+          "frontBaseL": [
+            2.1,
+            3.234
+          ],
+          "frontBaseR": [
+            2.415,
+            2.506
+          ],
+          "crownEdgeL": [
+            -1.154,
+            -2.581
+          ],
+          "crownEdgeR": [
+            -0.505,
+            -0.281
+          ],
+          "frontCornerL": [
+            3.407,
+            -2.422
+          ],
+          "frontCornerR": [
+            4.394,
+            -0.152
+          ],
+          "escIcon": [
+            1.375,
+            -1.146
+          ],
+          "backspaceIcon": [
+            -5.424,
+            1.491
+          ],
+          "keyA": [
+            -2.149,
+            0.569
+          ],
+          "keyQ": [
+            -1.118,
+            0.439
+          ],
+          "rearCornerR": [
+            -0.181,
+            0.438
+          ],
+          "heelBack": [
+            6.081,
+            1.55
+          ],
+          "frontScrewR": [
+            -3.307,
+            -1.738
+          ],
+          "middleScrewR": [
+            -2.267,
+            -1.851
+          ]
+        }
+      },
+      "H": {
+        "count": 5,
+        "rms_px": 3.873,
+        "residuals_px": {
+          "wingBreakL": [
+            -1.804,
+            -3.13
+          ],
+          "wingBreakR": [
+            -0.061,
+            -1.491
+          ],
+          "keyCtrlL": [
+            -3.31,
+            1.085
+          ],
+          "keyFn": [
+            5.542,
+            2.85
+          ],
+          "lowerScrewR": [
+            -1.552,
+            -2.518
+          ]
+        }
+      },
+      "T": {
+        "count": 9,
+        "rms_px": 5.076,
+        "residuals_px": {
+          "slotL": [
+            -4.285,
+            1.274
+          ],
+          "slotR": [
+            6.302,
+            2.138
+          ],
+          "portL_bevel": [
+            -1.173,
+            -0.699
+          ],
+          "portL_upper": [
+            -3.888,
+            -1.035
+          ],
+          "portL_lower": [
+            -4.472,
+            1.421
+          ],
+          "portR_bevel": [
+            4.749,
+            1.005
+          ],
+          "portR_upper": [
+            5.278,
+            1.004
+          ],
+          "portR_lower": [
+            4.573,
+            0.13
+          ],
+          "portR_inner": [
+            7.306,
+            0.921
+          ]
+        }
+      }
+    },
+    "owner-deck": {
+      "source": "top.jpg",
+      "focal_px": 1295.729,
+      "A": {
+        "count": 15,
+        "rms_px": 2.935,
+        "residuals_px": {
+          "crownEdgeL": [
+            1.761,
+            0.916
+          ],
+          "crownEdgeR": [
+            1.042,
+            1.83
+          ],
+          "frontCornerL": [
+            -1.565,
+            -1.422
+          ],
+          "frontCornerR": [
+            0.811,
+            -1.681
+          ],
+          "escIcon": [
+            1.449,
+            0.777
+          ],
+          "backspaceIcon": [
+            -3.698,
+            -0.22
+          ],
+          "keyA": [
+            -1.601,
+            -1.778
+          ],
+          "keyQ": [
+            -2.261,
+            -3.004
+          ],
+          "rearCornerR": [
+            1.884,
+            2.63
+          ],
+          "rearCornerL": [
+            -2.385,
+            0.989
+          ],
+          "legend1": [
+            0.381,
+            0.324
+          ],
+          "legend2": [
+            -1.729,
+            1.12
+          ],
+          "legendWin": [
+            2.06,
+            -1.129
+          ],
+          "legendCaps": [
+            4.493,
+            -0.605
+          ],
+          "legendShift": [
+            5.026,
+            -1.917
+          ]
+        }
+      },
+      "H": {
+        "count": 5,
+        "rms_px": 2.486,
+        "residuals_px": {
+          "wingBreakL": [
+            -0.716,
+            0.236
+          ],
+          "wingBreakR": [
+            2.066,
+            0.619
+          ],
+          "keyCtrlL": [
+            1.668,
+            -1.016
+          ],
+          "keyFn": [
+            2.175,
+            -2.375
+          ],
+          "legendTab": [
+            2.655,
+            -2.11
+          ]
+        }
+      },
+      "T": {
+        "count": 7,
+        "rms_px": 3.136,
+        "residuals_px": {
+          "badgeTopBack": [
+            -1.894,
+            -0.137
+          ],
+          "badgeTopFront": [
+            -2.464,
+            1.084
+          ],
+          "badgeFootBack": [
+            0.28,
+            2.811
+          ],
+          "badgeFootFront": [
+            -0.398,
+            0.491
+          ],
+          "badgeLogo": [
+            -2.876,
+            -1.092
+          ],
+          "grooveBack": [
+            -4.405,
+            -0.788
+          ],
+          "grooveFront": [
+            -4.438,
+            -0.644
+          ]
+        }
+      }
+    },
+    "esc": {
+      "source": "esc-detail.jpg",
+      "focal_px": 1364.179,
+      "A": {
+        "count": 18,
+        "rms_px": 7.839,
+        "residuals_px": {
+          "frontCornerL": [
+            -2.078,
+            1.254
+          ],
+          "escIcon": [
+            -0.992,
+            -7.69
+          ],
+          "keyA": [
+            -2.715,
+            1.146
+          ],
+          "keyQ": [
+            -2.931,
+            2.753
+          ],
+          "legend1": [
+            4.301,
+            -3.861
+          ],
+          "legend2": [
+            9.292,
+            1.239
+          ],
+          "legendWin": [
+            -0.273,
+            -7.443
+          ],
+          "legendCaps": [
+            -6.344,
+            -12.48
+          ],
+          "legendShift": [
+            -11.864,
+            -11.088
+          ],
+          "towerBreak": [
+            -1.386,
+            1.279
+          ],
+          "railFront": [
+            8.831,
+            6.692
+          ],
+          "railApex": [
+            -1.91,
+            11.58
+          ],
+          "railFoot": [
+            -0.207,
+            -1.086
+          ],
+          "edgeHeel": [
+            -6.49,
+            -0.195
+          ],
+          "windowBack": [
+            7.0,
+            1.696
+          ],
+          "latchHeel": [
+            1.442,
+            -0.541
+          ],
+          "railReturn": [
+            0.974,
+            3.335
+          ],
+          "frontWindow": [
+            -1.608,
+            -1.596
+          ]
+        }
+      },
+      "H": {
+        "count": 4,
+        "rms_px": 11.596,
+        "residuals_px": {
+          "keyCtrlL": [
+            -6.868,
+            -7.365
+          ],
+          "legendTab": [
+            -7.288,
+            -6.861
+          ],
+          "lowerApex": [
+            -5.902,
+            14.678
+          ],
+          "latchTop": [
+            5.845,
+            7.2
+          ]
+        }
+      },
+      "T": {
+        "count": 10,
+        "rms_px": 7.075,
+        "residuals_px": {
+          "badgeTopBack": [
+            1.643,
+            -1.115
+          ],
+          "badgeTopFront": [
+            -0.308,
+            -1.15
+          ],
+          "badgeFootBack": [
+            10.154,
+            6.454
+          ],
+          "badgeFootFront": [
+            6.008,
+            6.66
+          ],
+          "badgeLogo": [
+            2.748,
+            2.56
+          ],
+          "grooveBack": [
+            5.852,
+            7.06
+          ],
+          "grooveFront": [
+            6.627,
+            6.67
+          ],
+          "upperScrew": [
+            6.84,
+            -1.915
+          ],
+          "lowerScrew": [
+            5.062,
+            -1.658
+          ],
+          "middleScrew": [
+            -2.112,
+            -0.322
+          ]
+        }
+      }
+    },
+    "side-lit": {
+      "source": "side-lit.jpg",
+      "focal_px": 1352.97,
+      "A": {
+        "count": 9,
+        "rms_px": 5.519,
+        "residuals_px": {
+          "towerBreak": [
+            3.487,
+            6.555
+          ],
+          "railFront": [
+            5.978,
+            -1.097
+          ],
+          "railApex": [
+            -3.732,
+            3.599
+          ],
+          "railFoot": [
+            -5.153,
+            -4.407
+          ],
+          "edgeHeel": [
+            -1.637,
+            -4.03
+          ],
+          "windowBack": [
+            5.422,
+            0.158
+          ],
+          "latchHeel": [
+            -7.294,
+            -0.581
+          ],
+          "railReturn": [
+            0.277,
+            2.074
+          ],
+          "frontWindow": [
+            0.696,
+            -1.585
+          ]
+        }
+      },
+      "H": {
+        "count": 2,
+        "rms_px": 8.466,
+        "residuals_px": {
+          "lowerApex": [
+            -8.192,
+            2.563
+          ],
+          "latchTop": [
+            -1.498,
+            8.212
+          ]
+        }
+      },
+      "T": {
+        "count": 5,
+        "rms_px": 5.405,
+        "residuals_px": {
+          "badgeTopBack": [
+            3.066,
+            0.111
+          ],
+          "badgeTopFront": [
+            4.151,
+            0.278
+          ],
+          "upperScrew": [
+            6.98,
+            -2.839
+          ],
+          "lowerScrew": [
+            0.902,
+            -0.68
+          ],
+          "middleScrew": [
+            -6.85,
+            -3.793
+          ]
+        }
+      }
+    },
+    "side-left": {
+      "source": "left.jpg",
+      "focal_px": 1346.06,
+      "A": {
+        "count": 9,
+        "rms_px": 4.746,
+        "residuals_px": {
+          "towerBreak": [
+            6.08,
+            3.936
+          ],
+          "railFront": [
+            5.04,
+            -2.563
+          ],
+          "railApex": [
+            -2.153,
+            2.254
+          ],
+          "railFoot": [
+            -7.654,
+            -3.919
+          ],
+          "edgeHeel": [
+            -1.348,
+            -2.344
+          ],
+          "windowBack": [
+            3.193,
+            0.901
+          ],
+          "latchHeel": [
+            -3.275,
+            2.139
+          ],
+          "railReturn": [
+            -0.558,
+            -0.413
+          ],
+          "frontWindow": [
+            0.588,
+            -0.381
+          ]
+        }
+      },
+      "H": {
+        "count": 2,
+        "rms_px": 7.751,
+        "residuals_px": {
+          "lowerApex": [
+            -5.839,
+            -1.013
+          ],
+          "latchTop": [
+            1.428,
+            9.11
+          ]
+        }
+      },
+      "T": {
+        "count": 3,
+        "rms_px": 5.619,
+        "residuals_px": {
+          "upperScrew": [
+            4.964,
+            -2.734
+          ],
+          "lowerScrew": [
+            -2.129,
+            -3.3
+          ],
+          "middleScrew": [
+            -6.271,
+            -2.805
+          ]
+        }
+      }
+    }
+  },
+  "measurements": {
+    "slot_half_span": {
+      "mm": 110.425,
+      "omit_one_control_min_max_mm": [
+        110.333,
+        110.531
+      ],
+      "pixel_noise_sigma_mm": 0.387,
+      "focal_prior_minus_plus_5_percent_mm": [
+        110.388,
+        110.458
+      ]
+    },
+    "slot_depth_disagreement": {
+      "mm": 1.684,
+      "omit_one_control_min_max_mm": [
+        1.404,
+        2.026
+      ],
+      "pixel_noise_sigma_mm": 0.878,
+      "focal_prior_minus_plus_5_percent_mm": [
+        1.597,
+        1.763
+      ]
+    },
+    "slot_center_y": {
+      "mm": -7.223,
+      "omit_one_control_min_max_mm": [
+        -7.505,
+        -6.988
+      ],
+      "pixel_noise_sigma_mm": 0.391,
+      "focal_prior_minus_plus_5_percent_mm": [
+        -7.273,
+        -7.181
+      ]
+    },
+    "port_height_L": {
+      "mm": 6.948,
+      "omit_one_control_min_max_mm": [
+        6.923,
+        6.966
+      ],
+      "pixel_noise_sigma_mm": 0.889,
+      "focal_prior_minus_plus_5_percent_mm": [
+        6.959,
+        6.938
+      ]
+    },
+    "port_height_R": {
+      "mm": 6.642,
+      "omit_one_control_min_max_mm": [
+        6.625,
+        6.655
+      ],
+      "pixel_noise_sigma_mm": 0.628,
+      "focal_prior_minus_plus_5_percent_mm": [
+        6.624,
+        6.657
+      ]
+    },
+    "port_half_span_upper": {
+      "mm": 140.341,
+      "omit_one_control_min_max_mm": [
+        140.227,
+        140.471
+      ],
+      "pixel_noise_sigma_mm": 0.379,
+      "focal_prior_minus_plus_5_percent_mm": [
+        140.24,
+        140.432
+      ]
+    },
+    "badge_x_overhang": {
+      "mm": 3.47,
+      "omit_one_control_min_max_mm": [
+        3.358,
+        3.545
+      ],
+      "pixel_noise_sigma_mm": 0.316,
+      "focal_prior_minus_plus_5_percent_mm": [
+        3.504,
+        3.437
+      ]
+    },
+    "badge_return_z": {
+      "mm": 1.956,
+      "omit_one_control_min_max_mm": [
+        1.797,
+        2.202
+      ],
+      "pixel_noise_sigma_mm": 0.466,
+      "focal_prior_minus_plus_5_percent_mm": [
+        1.959,
+        1.953
+      ]
+    },
+    "badge_visible_drop": {
+      "mm": 3.303,
+      "omit_one_control_min_max_mm": [
+        2.977,
+        3.534
+      ],
+      "pixel_noise_sigma_mm": 0.416,
+      "focal_prior_minus_plus_5_percent_mm": [
+        3.24,
+        3.361
+      ]
+    },
+    "badge_depth": {
+      "mm": 9.108,
+      "omit_one_control_min_max_mm": [
+        9.067,
+        9.147
+      ],
+      "pixel_noise_sigma_mm": 0.364,
+      "focal_prior_minus_plus_5_percent_mm": [
+        9.093,
+        9.121
+      ]
+    },
+    "groove_pitch": {
+      "mm": 1.017,
+      "omit_one_control_min_max_mm": [
+        1.013,
+        1.02
+      ],
+      "pixel_noise_sigma_mm": 0.179,
+      "focal_prior_minus_plus_5_percent_mm": [
+        1.017,
+        1.018
+      ]
+    },
+    "screw_pitch_y": {
+      "mm": 7.914,
+      "omit_one_control_min_max_mm": [
+        7.854,
+        8.001
+      ],
+      "pixel_noise_sigma_mm": 0.268,
+      "focal_prior_minus_plus_5_percent_mm": [
+        7.922,
+        7.906
+      ]
+    },
+    "screw_offset_z": {
+      "mm": -0.02,
+      "omit_one_control_min_max_mm": [
+        -0.073,
+        0.024
+      ],
+      "pixel_noise_sigma_mm": 0.167,
+      "focal_prior_minus_plus_5_percent_mm": [
+        -0.072,
+        0.028
+      ]
+    }
+  },
+  "third_view_prediction": {
+    "upperScrew": {
+      "test_view": "side-left",
+      "source_views": [
+        "side-lit",
+        "esc"
+      ],
+      "angle_deg": 44.952,
+      "residual_px": [
+        -0.731,
+        -0.364
+      ],
+      "distance_px": 0.817
+    },
+    "lowerScrew": {
+      "test_view": "side-left",
+      "source_views": [
+        "side-lit",
+        "esc"
+      ],
+      "angle_deg": 43.699,
+      "residual_px": [
+        -4.516,
+        -3.137
+      ],
+      "distance_px": 5.499
+    },
+    "middleScrew": {
+      "test_view": "side-left",
+      "source_views": [
+        "side-lit",
+        "esc"
+      ],
+      "angle_deg": 41.513,
+      "residual_px": [
+        -2.751,
+        -0.059
+      ],
+      "distance_px": 2.752
+    },
+    "badgeTopBack": {
+      "test_view": "side-lit",
+      "source_views": [
+        "owner-deck",
+        "esc"
+      ],
+      "angle_deg": 50.76,
+      "residual_px": [
+        1.704,
+        4.717
+      ],
+      "distance_px": 5.016
+    },
+    "badgeTopFront": {
+      "test_view": "side-lit",
+      "source_views": [
+        "owner-deck",
+        "esc"
+      ],
+      "angle_deg": 50.871,
+      "residual_px": [
+        1.726,
+        7.299
+      ],
+      "distance_px": 7.5
+    }
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "units": "mm",
+  "outerX": 146.68,
+  "tolerance": 0.005,
+  "method": "Mesh XZ sections at fixed Y, local rail-normal leg = vertical drop * cos(pitch). Legs extrapolate any tangent blends, flatRunX excludes blends, flatLength is the actual local slant. Each sampled chamfer requires a continuous straight run longer than .04 mm in X with uniform triangle normals. The pass flag checks the requested model dimensions only, not physical accuracy.",
+  "drawing": {
+    "source": "drawing/frame.json",
+    "sha256": "5fcbe4a0ab5ca72c7941747427c9fe348e5fb6b8a87d79a90e0c5a61c5db3cf8",
+    "rails": {
+      "Side_lintel_R": {
+        "targetLeg": 0.36,
+        "nominalSlopeDeg": 5.5,
+        "measuredSlopeDeg": 5.5,
+        "runSpread": 0.0,
+        "passed": false,
+        "sections": [
+          {
+            "y": -42,
+            "outerX": 146.679993,
+            "topZ": 19.421096,
+            "arcSamples": 43,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113008,
+            "maxRadialError": 2.9e-05
+          },
+          {
+            "y": -30,
+            "outerX": 146.679993,
+            "topZ": 20.576564,
+            "arcSamples": 44,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113044,
+            "maxRadialError": 6.9e-05
+          },
+          {
+            "y": -10,
+            "outerX": 146.679993,
+            "topZ": 22.502345,
+            "arcSamples": 42,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113057,
+            "maxRadialError": 8.2e-05
+          },
+          {
+            "y": 0,
+            "outerX": 146.679993,
+            "topZ": 23.465236,
+            "arcSamples": 45,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113042,
+            "maxRadialError": 6.5e-05
+          },
+          {
+            "y": 12,
+            "outerX": 146.679993,
+            "topZ": 24.620704,
+            "arcSamples": 45,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113007,
+            "maxRadialError": 2.4e-05
+          },
+          {
+            "y": 16,
+            "outerX": 146.679993,
+            "topZ": 25.005861,
+            "arcSamples": 47,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.112995,
+            "maxRadialError": 1.1e-05
+          }
+        ]
+      },
+      "Side_bottom_R": {
+        "targetLeg": 0.22,
+        "nominalSlopeDeg": 0.0,
+        "measuredSlopeDeg": 0.0,
+        "runSpread": 0.0,
+        "passed": false,
+        "sections": [
+          {
+            "y": -25,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120059,
+            "maxRadialError": 5.7e-05
+          },
+          {
+            "y": 0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120102,
+            "maxRadialError": 8.8e-05
+          },
+          {
+            "y": 10,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120054,
+            "maxRadialError": 5.2e-05
+          }
+        ]
+      }
+    }
+  },
+  "edge": {
+    "source": "edge/frame.json",
+    "sha256": "cb47e8835df8c60e44b56d37aefb726ec750c8e02460a9aeef5ee707608008fa",
+    "rails": {
+      "Side_lintel_R": {
+        "targetLeg": 0.36,
+        "nominalSlopeDeg": 5.5,
+        "measuredSlopeDeg": 5.5,
+        "runSpread": 0.0,
+        "passed": true,
+        "sections": [
+          {
+            "y": -42,
+            "outerX": 146.679993,
+            "topZ": 19.421095,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.359999,
+            "legX": 0.359985,
+            "legNormal": 0.359999,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                19.05943
+              ],
+              [
+                146.320007,
+                19.421095
+              ]
+            ]
+          },
+          {
+            "y": -30,
+            "outerX": 146.679993,
+            "topZ": 20.576563,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.359999,
+            "legX": 0.359985,
+            "legNormal": 0.359999,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                20.214899
+              ],
+              [
+                146.320007,
+                20.576563
+              ]
+            ]
+          },
+          {
+            "y": -10,
+            "outerX": 146.679993,
+            "topZ": 22.502345,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.36,
+            "legX": 0.359985,
+            "legNormal": 0.36,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                22.14068
+              ],
+              [
+                146.320007,
+                22.502345
+              ]
+            ]
+          },
+          {
+            "y": 0,
+            "outerX": 146.679993,
+            "topZ": 23.465235,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.36,
+            "legX": 0.359986,
+            "legNormal": 0.36,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                23.103571
+              ],
+              [
+                146.320007,
+                23.465235
+              ]
+            ]
+          },
+          {
+            "y": 12,
+            "outerX": 146.679993,
+            "topZ": 24.620704,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.36,
+            "legX": 0.359985,
+            "legNormal": 0.36,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                24.259039
+              ],
+              [
+                146.320007,
+                24.620704
+              ]
+            ]
+          },
+          {
+            "y": 16,
+            "outerX": 146.679993,
+            "topZ": 25.00586,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.36,
+            "legX": 0.359985,
+            "legNormal": 0.36,
+            "angleDeg": 45.0012,
+            "endpointsXZ": [
+              [
+                146.679993,
+                24.644195
+              ],
+              [
+                146.320007,
+                25.00586
+              ]
+            ]
+          }
+        ]
+      },
+      "Side_bottom_R": {
+        "targetLeg": 0.22,
+        "nominalSlopeDeg": 0.0,
+        "measuredSlopeDeg": 0.0,
+        "runSpread": 0.0,
+        "passed": true,
+        "sections": [
+          {
+            "y": -25,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          },
+          {
+            "y": 0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          },
+          {
+            "y": 10,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

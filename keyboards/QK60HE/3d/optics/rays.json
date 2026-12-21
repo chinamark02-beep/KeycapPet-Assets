@@ -1,0 +1,95 @@
+{
+  "meshCount": 651,
+  "regions": {
+    "front": {
+      "Y": [
+        -46,
+        -27
+      ],
+      "offset": [
+        4,
+        6.2
+      ],
+      "count": 2090,
+      "byPart": {
+        "Side_lintel_R / shell": 707,
+        "Skirt, dish and inner return.060 / F / frosted seafoam": 259,
+        "air": 268,
+        "clear.060 / F / polished shell": 773,
+        "Side_clevis_R / shell": 2,
+        "edge.060 / F / lens edges": 39,
+        "edge.052 / F / lens edges": 7,
+        "clear.052 / F / polished shell": 35
+      }
+    },
+    "centre": {
+      "Y": [
+        -9,
+        22
+      ],
+      "offset": [
+        5.2,
+        6.2
+      ],
+      "count": 1550,
+      "byPart": {
+        "Side_lintel_R / shell": 164,
+        "air": 286,
+        "clear.040 / F / polished shell": 155,
+        "Stabilizer guides.001 / F / stabilizer carriage": 414,
+        "edge.040 / F / lens edges": 1,
+        "edge.027 / F / lens edges": 36,
+        "clear.027 / F / polished shell": 494
+      }
+    },
+    "rear": {
+      "Y": [
+        30,
+        42
+      ],
+      "offset": [
+        1.3,
+        6.2
+      ],
+      "count": 2940,
+      "byPart": {
+        "Side_hood_R / shell": 181,
+        "Skirt, dish and inner return.013 / F / frosted blush": 2030,
+        "air": 41,
+        "edge.013 / F / lens edges": 2,
+        "clear.013 / F / polished shell": 96,
+        "Stabilizer guides / F / stabilizer carriage": 590
+      }
+    },
+    "logo": {
+      "Y": [
+        0,
+        22
+      ],
+      "offset": [
+        6.8,
+        13.5
+      ],
+      "count": 7370,
+      "byPart": {
+        "Mount_plate_edge_R / opal": 7368,
+        "Side_lintel_R / shell": 2
+      }
+    },
+    "foam": {
+      "Y": [
+        13,
+        24
+      ],
+      "offset": [
+        13.8,
+        16.78
+      ],
+      "count": 1650,
+      "byPart": {
+        "Mount_cellular_foam / foam": 1622,
+        "Side_lintel_R / shell": 28
+      }
+    }
+  }
+}

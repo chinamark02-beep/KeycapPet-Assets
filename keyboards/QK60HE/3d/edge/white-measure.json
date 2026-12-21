@@ -1,0 +1,417 @@
+{
+  "image_sha256": "862925001e45b543fa14f704e2d168d1497e1396b069387e766c200fcf121a1a",
+  "input_wh": [
+    2200,
+    2200
+  ],
+  "coordinates": "White unit is on left of source. Reading after clockwise 90 degrees, increasing source y points to front (-Y), increasing source x down (-Z).",
+  "baseline_deg": 5.793,
+  "px_mm_depth": 14.0199,
+  "px_mm_vertical": 14.4689,
+  "surface_fits_x_as_function_of_y": {
+    "base": {
+      "n": 1328,
+      "slope": -0.101456,
+      "intercept": 1184.14,
+      "abs_p95_px": 1.808
+    },
+    "land": {
+      "n": 533,
+      "slope": -0.009348,
+      "intercept": 760.074,
+      "abs_p95_px": 0.688
+    },
+    "white_top": {
+      "n": 394,
+      "slope": -0.005601,
+      "intercept": 845.518,
+      "abs_p95_px": 1.657
+    },
+    "white_bottom": {
+      "n": 617,
+      "slope": -0.005365,
+      "intercept": 950.477,
+      "abs_p95_px": 0.541
+    },
+    "foam_bottom": {
+      "n": 181,
+      "slope": -0.001441,
+      "intercept": 992.859,
+      "abs_p95_px": 1.714
+    }
+  },
+  "fitted_boundaries_below_land_mm": {
+    "white_top": {
+      "p05": 5.975,
+      "median": 6.169,
+      "p95": 6.386
+    },
+    "white_bottom": {
+      "p05": 13.46,
+      "median": 13.594,
+      "p95": 13.654
+    },
+    "foam_bottom": {
+      "p05": 16.692,
+      "median": 16.838,
+      "p95": 16.891
+    }
+  },
+  "mark_points": {
+    "X1": {
+      "pixel": [
+        920,
+        760
+      ],
+      "Y": 24.621,
+      "Z": 14.011,
+      "below_land": 11.825
+    },
+    "X2": {
+      "pixel": [
+        920,
+        815
+      ],
+      "Y": 20.718,
+      "Z": 13.627,
+      "below_land": 11.833
+    },
+    "60hz_left": {
+      "pixel": [
+        872,
+        862
+      ],
+      "Y": 17.037,
+      "Z": 16.6,
+      "below_land": 8.506
+    },
+    "60hz_right": {
+      "pixel": [
+        872,
+        744
+      ],
+      "Y": 25.41,
+      "Z": 17.423,
+      "below_land": 8.489
+    },
+    "60hz_mid": {
+      "pixel": [
+        872,
+        803
+      ],
+      "Y": 21.224,
+      "Z": 17.011,
+      "below_land": 8.498
+    },
+    "separator": {
+      "pixel": [
+        869,
+        896
+      ],
+      "Y": 14.602,
+      "Z": 16.569,
+      "below_land": 8.303
+    },
+    "logo_rear_dot": {
+      "pixel": [
+        857,
+        938
+      ],
+      "Y": 11.536,
+      "Z": 17.101,
+      "below_land": 7.475
+    },
+    "logo_S": {
+      "pixel": [
+        872,
+        960
+      ],
+      "Y": 10.082,
+      "Z": 15.916,
+      "below_land": 8.52
+    },
+    "logo_K": {
+      "pixel": [
+        872,
+        1047
+      ],
+      "Y": 3.909,
+      "Z": 15.309,
+      "below_land": 8.533
+    },
+    "logo_front_visible": {
+      "pixel": [
+        865,
+        1200
+      ],
+      "Y": -6.999,
+      "Z": 14.723,
+      "below_land": 8.068
+    },
+    "bar_rear": {
+      "pixel": [
+        918,
+        855
+      ],
+      "Y": 17.865,
+      "Z": 13.485,
+      "below_land": 11.7
+    },
+    "bar_front": {
+      "pixel": [
+        915,
+        1606
+      ],
+      "Y": -35.45,
+      "Z": 8.453,
+      "below_land": 11.599
+    }
+  },
+  "window_manual_rail_then_board_pairs": {
+    "backspace_rear": [
+      {
+        "pixel": [
+          777,
+          492
+        ],
+        "Y": 42.609,
+        "Z": 25.713,
+        "below_land": 1.855
+      },
+      {
+        "pixel": [
+          841,
+          492
+        ],
+        "Y": 43.07,
+        "Z": 21.312,
+        "below_land": 6.3
+      },
+      {
+        "pixel": [
+          778,
+          607
+        ],
+        "Y": 34.456,
+        "Z": 24.842,
+        "below_land": 1.941
+      },
+      {
+        "pixel": [
+          841,
+          607
+        ],
+        "Y": 34.909,
+        "Z": 20.51,
+        "below_land": 6.317
+      },
+      {
+        "pixel": [
+          805,
+          661
+        ],
+        "Y": 30.818,
+        "Z": 22.609,
+        "below_land": 3.824
+      },
+      {
+        "pixel": [
+          840,
+          661
+        ],
+        "Y": 31.07,
+        "Z": 20.202,
+        "below_land": 6.255
+      }
+    ],
+    "mid": [
+      {
+        "pixel": [
+          824,
+          776
+        ],
+        "Y": 22.794,
+        "Z": 20.5,
+        "below_land": 5.16
+      },
+      {
+        "pixel": [
+          840,
+          776
+        ],
+        "Y": 22.909,
+        "Z": 19.4,
+        "below_land": 6.271
+      },
+      {
+        "pixel": [
+          831,
+          904
+        ],
+        "Y": 13.761,
+        "Z": 19.126,
+        "below_land": 5.665
+      },
+      {
+        "pixel": [
+          839,
+          904
+        ],
+        "Y": 13.819,
+        "Z": 18.576,
+        "below_land": 6.22
+      },
+      {
+        "pixel": [
+          827,
+          1200
+        ],
+        "Y": -7.273,
+        "Z": 17.336,
+        "below_land": 5.429
+      },
+      {
+        "pixel": [
+          838,
+          1200
+        ],
+        "Y": -7.194,
+        "Z": 16.579,
+        "below_land": 6.193
+      }
+    ],
+    "front": [
+      {
+        "pixel": [
+          824,
+          1490
+        ],
+        "Y": -27.874,
+        "Z": 15.519,
+        "below_land": 5.262
+      },
+      {
+        "pixel": [
+          836,
+          1490
+        ],
+        "Y": -27.787,
+        "Z": 14.694,
+        "below_land": 6.096
+      },
+      {
+        "pixel": [
+          823,
+          1603
+        ],
+        "Y": -35.9,
+        "Z": 14.799,
+        "below_land": 5.209
+      },
+      {
+        "pixel": [
+          836,
+          1603
+        ],
+        "Y": -35.806,
+        "Z": 13.906,
+        "below_land": 6.112
+      },
+      {
+        "pixel": [
+          804,
+          1650
+        ],
+        "Y": -39.372,
+        "Z": 15.778,
+        "below_land": 3.896
+      },
+      {
+        "pixel": [
+          836,
+          1650
+        ],
+        "Y": -39.141,
+        "Z": 13.578,
+        "below_land": 6.119
+      },
+      {
+        "pixel": [
+          805,
+          1733
+        ],
+        "Y": -45.255,
+        "Z": 15.13,
+        "below_land": 3.977
+      },
+      {
+        "pixel": [
+          836,
+          1733
+        ],
+        "Y": -45.031,
+        "Z": 12.999,
+        "below_land": 6.131
+      }
+    ]
+  },
+  "units": "Model mm, +Y is rear, +Z up. Source pixels use top left origin. No resampling.",
+  "registration": "Base line from source x(y), angle fixed from its gradient. Y is anchored at image centre of the white case (955,1110.5), scale from rows 263 to 1958. Z scales from base 1.15 to CAD land(Y)=29.05+(Y-58)*tan(5.5deg). The known CAD dimensions are priors, not measured here.",
+  "recommended": {
+    "mount_top_below_land": 6.2,
+    "mount_bottom_below_land": 13.6,
+    "foam_bottom_below_land": 16.8,
+    "white_thickness": 7.4,
+    "black_strip_envelope": 3.2,
+    "fraction_of_31mm_case": {
+      "white": 0.239,
+      "strip": 0.103
+    },
+    "fraction_of_land_at_Y0": {
+      "white": 0.315,
+      "strip": 0.136
+    },
+    "limits": "The black strip envelope includes the thin dark backing at its lower edge. Frame masks parts of all three windows. Window pairs measure unobstructed bands above the plate, not independent identification of each hidden switch.",
+    "Y_uncertainty_mm": 1.1,
+    "Z_uncertainty_mm": 0.45,
+    "material_uncertainty_mm": 0.3
+  },
+  "mark_extents": {
+    "shape": "Two X marks side by side below the 60hz line, equal downward offset of 11.83 mm from land.",
+    "X_span_px": 32,
+    "X_span_mm": 2.25,
+    "line_width_mm": 0.75,
+    "text_height_mm": 2.2,
+    "note": "Mark centres manually identified. Front portion of logo obscured by diagonal. Long line partly hidden."
+  },
+  "black_cross_check": {
+    "note": "Opposite unit inspected after conceptual 180 degree rotation from the white unit. Approximate manual locations only.",
+    "X_centres_px": [
+      [
+        1248,
+        1509
+      ],
+      [
+        1248,
+        1454
+      ]
+    ],
+    "bar_rear_px": [
+      1251,
+      1413
+    ],
+    "separator_px": [
+      1299,
+      1369
+    ],
+    "raw_columns_at_row_1445": {
+      "plate_top": 1328,
+      "plate_bottom": 1222,
+      "foam_bottom": 1174
+    },
+    "plate_thickness_px": 106,
+    "foam_envelope_px": 48,
+    "plate_mm": 7.33,
+    "foam_mm": 3.32
+  }
+}

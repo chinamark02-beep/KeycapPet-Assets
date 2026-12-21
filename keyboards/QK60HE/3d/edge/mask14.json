@@ -1,0 +1,23 @@
+{
+ "model": "gemini-nano-banana-3",
+ "config": {
+  "thinkingConfig": {
+   "thinkingLevel": "HIGH"
+  },
+  "responseModalities": [
+   "TEXT",
+   "IMAGE"
+  ],
+  "imageConfig": {
+   "imageSize": "4K",
+   "aspectRatio": "4:3"
+  }
+ },
+ "source": "14-rfTilt.jpg",
+ "sourceHash": "d9ef7724f4cb3f67f8067617ba68123cd01088453a0113f4d1d2607ba70745a3",
+ "imageHash": "4d929ca00d8e61d29cc508609125bab6c5db118015b514da03fda9bc006d345d",
+ "size": [
+  4672,
+  3504
+ ]
+}

@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "invalid": [],
+    "pairs": 300,
+    "exact_intersections": 23,
+    "collisions_mm3": [],
+    "planes45": 587,
+    "cone_patches45": 549,
+    "plane_area_mm2": 2018.7467,
+    "triangles": 96596,
+    "inverted": 0,
+    "volume_mm3": 141933.6498
+  },
+  "parts": {
+    "floor_foundation": {
+      "valid": true,
+      "triangles": 316,
+      "inverted": 0,
+      "volume_mm3": 93996.08913,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_rear_edge": {
+      "valid": true,
+      "triangles": 692,
+      "inverted": 0,
+      "volume_mm3": 988.71817,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 179.8812
+    },
+    "floor_front_edge": {
+      "valid": true,
+      "triangles": 692,
+      "inverted": 0,
+      "volume_mm3": 785.83998,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 163.4039
+    },
+    "floor_lettered_weight": {
+      "valid": true,
+      "triangles": 22238,
+      "inverted": 0,
+      "volume_mm3": 7027.9088,
+      "planes45": 395,
+      "cone_patches45": 395,
+      "plane_area_mm2": 411.4904
+    },
+    "floor_specular_liner": {
+      "valid": true,
+      "triangles": 316,
+      "inverted": 0,
+      "volume_mm3": 1420.34776,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_side_tab_esc": {
+      "valid": true,
+      "triangles": 3356,
+      "inverted": 0,
+      "volume_mm3": 78.66006,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_fluted_link_esc": {
+      "valid": true,
+      "triangles": 716,
+      "inverted": 0,
+      "volume_mm3": 150.43578,
+      "planes45": 18,
+      "cone_patches45": 4,
+      "plane_area_mm2": 5.2227
+    },
+    "floor_side_tab_backspace": {
+      "valid": true,
+      "triangles": 3356,
+      "inverted": 0,
+      "volume_mm3": 78.66006,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_fluted_link_backspace": {
+      "valid": true,
+      "triangles": 716,
+      "inverted": 0,
+      "volume_mm3": 150.43578,
+      "planes45": 18,
+      "cone_patches45": 4,
+      "plane_area_mm2": 5.2227
+    },
+    "floor_oval_patch": {
+      "valid": true,
+      "triangles": 476,
+      "inverted": 0,
+      "volume_mm3": 177.47371,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 48.669
+    },
+    "floor_front_centre": {
+      "valid": true,
+      "triangles": 584,
+      "inverted": 0,
+      "volume_mm3": 663.69968,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 65.2999
+    },
+    "floor_port_ring": {
+      "valid": true,
+      "triangles": 1084,
+      "inverted": 0,
+      "volume_mm3": 191.31084,
+      "planes45": 0,
+      "cone_patches45": 3,
+      "plane_area_mm2": 0
+    },
+    "floor_port_disc": {
+      "valid": true,
+      "triangles": 606,
+      "inverted": 0,
+      "volume_mm3": 314.58078,
+      "planes45": 0,
+      "cone_patches45": 2,
+      "plane_area_mm2": 0
+    },
+    "floor_port_tab": {
+      "valid": true,
+      "triangles": 548,
+      "inverted": 0,
+      "volume_mm3": 6.17143,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 1.4391
+    },
+    "floor_screw_a42": {
+      "valid": true,
+      "triangles": 4064,
+      "inverted": 0,
+      "volume_mm3": 15.73391,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_screw_a137": {
+      "valid": true,
+      "triangles": 4064,
+      "inverted": 0,
+      "volume_mm3": 15.73391,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_tread_back_left": {
+      "valid": true,
+      "triangles": 6876,
+      "inverted": 0,
+      "volume_mm3": 380.83509,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_tread_front_left": {
+      "valid": true,
+      "triangles": 6876,
+      "inverted": 0,
+      "volume_mm3": 380.83509,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_screw_b42": {
+      "valid": true,
+      "triangles": 4064,
+      "inverted": 0,
+      "volume_mm3": 15.73391,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_screw_b137": {
+      "valid": true,
+      "triangles": 4064,
+      "inverted": 0,
+      "volume_mm3": 15.73391,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_tread_back_right": {
+      "valid": true,
+      "triangles": 6876,
+      "inverted": 0,
+      "volume_mm3": 380.83509,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_tread_front_right": {
+      "valid": true,
+      "triangles": 6876,
+      "inverted": 0,
+      "volume_mm3": 380.83509,
+      "planes45": 0,
+      "cone_patches45": 0,
+      "plane_area_mm2": 0
+    },
+    "floor_blank_recess": {
+      "valid": true,
+      "triangles": 476,
+      "inverted": 0,
+      "volume_mm3": 189.57746,
+      "planes45": 4,
+      "cone_patches45": 4,
+      "plane_area_mm2": 15.7204
+    },
+    "floor_front_band": {
+      "valid": true,
+      "triangles": 3148,
+      "inverted": 0,
+      "volume_mm3": 12138.87028,
+      "planes45": 32,
+      "cone_patches45": 24,
+      "plane_area_mm2": 218.3959
+    },
+    "floor_main_plate": {
+      "valid": true,
+      "triangles": 13516,
+      "inverted": 0,
+      "volume_mm3": 21988.59413,
+      "planes45": 100,
+      "cone_patches45": 93,
+      "plane_area_mm2": 904.0015
+    }
+  },
+  "lip_test": {
+    "loops": 16,
+    "trace_samples": 3365,
+    "cad_samples": 3823,
+    "max_bidirectional_sample_error_mm": 1.1782000591893524e-12
+  }
+}

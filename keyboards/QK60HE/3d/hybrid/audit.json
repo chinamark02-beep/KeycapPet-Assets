@@ -1,0 +1,598 @@
+{
+  "units": "mm",
+  "linearDeflection": 0.012,
+  "angularDeflection": 0.145,
+  "stepSha256": "4a4a6bdea2f2acacdf391e1e471119eb71aa520483eb6b8b62714db3a8bcc4a9",
+  "solidsReadBack": 34,
+  "volumeReadBack": 53421.244754433705,
+  "parts": [
+    {
+      "name": "Front wall, two flared ducts and continuous slot",
+      "source": "front",
+      "solidCount": 1,
+      "volume": 20227.082315,
+      "vertices": 10090,
+      "triangles": 16180,
+      "meshVolume": 20226.8816,
+      "bounds": [
+        [
+          -144.14999389648438,
+          -14.949999809265137,
+          54.13999938964844
+        ],
+        [
+          144.14999389648438,
+          0.009999999776482582,
+          60.11000061035156
+        ]
+      ]
+    },
+    {
+      "name": "Right inset behind triangular port",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 110.0723,
+      "vertices": 24,
+      "triangles": 12,
+      "meshVolume": 110.0726,
+      "bounds": [
+        [
+          142.64999389648438,
+          -12.949999809265137,
+          41.79999923706055
+        ],
+        [
+          143.9499969482422,
+          -1.2000000476837158,
+          54.0
+        ]
+      ]
+    },
+    {
+      "name": "Left inset behind triangular port",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 110.0723,
+      "vertices": 24,
+      "triangles": 12,
+      "meshVolume": 110.0726,
+      "bounds": [
+        [
+          -143.9499969482422,
+          -12.949999809265137,
+          41.79999923706055
+        ],
+        [
+          -142.64999389648438,
+          -1.2000000476837158,
+          54.0
+        ]
+      ]
+    },
+    {
+      "name": "Right front clevis with triangular opening",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 951.497903,
+      "vertices": 19316,
+      "triangles": 31620,
+      "meshVolume": 951.5215,
+      "bounds": [
+        [
+          144.14999389648438,
+          -17.20989990234375,
+          34.279998779296875
+        ],
+        [
+          148.9499969482422,
+          2.5899999141693115,
+          60.11000061035156
+        ]
+      ]
+    },
+    {
+      "name": "Left front clevis with triangular opening",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 951.497903,
+      "vertices": 19316,
+      "triangles": 31620,
+      "meshVolume": 951.5215,
+      "bounds": [
+        [
+          -148.9499969482422,
+          -17.20989990234375,
+          34.279998779296875
+        ],
+        [
+          -144.14999389648438,
+          2.5899999141693115,
+          60.11000061035156
+        ]
+      ]
+    },
+    {
+      "name": "Right sculpted upper flange extension",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 163.89787,
+      "vertices": 1325,
+      "triangles": 1774,
+      "meshVolume": 163.8985,
+      "bounds": [
+        [
+          144.14999389648438,
+          -2.975100040435791,
+          39.099998474121094
+        ],
+        [
+          148.9499969482422,
+          2.5899999141693115,
+          51.691898345947266
+        ]
+      ]
+    },
+    {
+      "name": "Left sculpted upper flange extension",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 163.89787,
+      "vertices": 1325,
+      "triangles": 1774,
+      "meshVolume": 163.8985,
+      "bounds": [
+        [
+          -148.9499969482422,
+          -2.975100040435791,
+          39.099998474121094
+        ],
+        [
+          -144.14999389648438,
+          2.5899999141693115,
+          51.691898345947266
+        ]
+      ]
+    },
+    {
+      "name": "Right crown end wing",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 330.979655,
+      "vertices": 588,
+      "triangles": 772,
+      "meshVolume": 330.9788,
+      "bounds": [
+        [
+          125.6500015258789,
+          0.009999999776482582,
+          49.88999938964844
+        ],
+        [
+          144.14999389648438,
+          2.5899999141693115,
+          57.08000183105469
+        ]
+      ]
+    },
+    {
+      "name": "Left crown end wing",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 330.979655,
+      "vertices": 588,
+      "triangles": 772,
+      "meshVolume": 330.9788,
+      "bounds": [
+        [
+          -144.14999389648438,
+          0.009999999776482582,
+          49.88999938964844
+        ],
+        [
+          -125.6500015258789,
+          2.5899999141693115,
+          57.08000183105469
+        ]
+      ]
+    },
+    {
+      "name": "Right rolled apron shoulder",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 131.064731,
+      "vertices": 1203,
+      "triangles": 1824,
+      "meshVolume": 130.9853,
+      "bounds": [
+        [
+          125.6500015258789,
+          0.009999999776482582,
+          54.19960021972656
+        ],
+        [
+          144.14999389648438,
+          2.5899999141693115,
+          60.11000061035156
+        ]
+      ]
+    },
+    {
+      "name": "Left rolled apron shoulder",
+      "source": "cheeks",
+      "solidCount": 1,
+      "volume": 131.064731,
+      "vertices": 1203,
+      "triangles": 1824,
+      "meshVolume": 130.9853,
+      "bounds": [
+        [
+          -144.14999389648438,
+          0.009999999776482582,
+          54.19960021972656
+        ],
+        [
+          -125.6500015258789,
+          2.5899999141693115,
+          60.11000061035156
+        ]
+      ]
+    },
+    {
+      "name": "Machined top badge with four flutes and recessed model mark",
+      "source": "badge",
+      "solidCount": 1,
+      "volume": 2916.533029,
+      "vertices": 10329,
+      "triangles": 10130,
+      "meshVolume": 2916.4529,
+      "bounds": [
+        [
+          -144.47000122070312,
+          2.3399999141693115,
+          -56.9900016784668
+        ],
+        [
+          -76.65959930419922,
+          7.239999771118164,
+          -47.720001220703125
+        ]
+      ]
+    },
+    {
+      "name": "Radiused continuation of rear shelf into badge pocket",
+      "source": "badge",
+      "solidCount": 1,
+      "volume": 69.625568,
+      "vertices": 447,
+      "triangles": 644,
+      "meshVolume": 69.6751,
+      "bounds": [
+        [
+          -83.0,
+          -0.699999988079071,
+          -60.11000061035156
+        ],
+        [
+          -76.5,
+          3.0399999618530273,
+          -54.27730178833008
+        ]
+      ]
+    },
+    {
+      "name": "Clipped support inside the Escape badge pocket",
+      "source": "badge",
+      "solidCount": 1,
+      "volume": 847.337891,
+      "vertices": 707,
+      "triangles": 790,
+      "meshVolume": 847.2942,
+      "bounds": [
+        [
+          -144.13999938964844,
+          0.49000000953674316,
+          -56.63999938964844
+        ],
+        [
+          -77.02999877929688,
+          2.3399999141693115,
+          -48.13999938964844
+        ]
+      ]
+    },
+    {
+      "name": "Shell-matched rear insert with four ball-milled seat apertures",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 4423.627504,
+      "vertices": 7072,
+      "triangles": 9212,
+      "meshVolume": 4424.6904,
+      "bounds": [
+        [
+          -82.37999725341797,
+          -19.489999771118164,
+          -58.630001068115234
+        ],
+        [
+          142.75999450683594,
+          -4.909999847412109,
+          -56.90999984741211
+        ]
+      ]
+    },
+    {
+      "name": "Slightly sunk nickel screw with six-lobe drive",
+      "source": "rearpanel",
+      "solidCount": 4,
+      "volume": 19.048463,
+      "vertices": 19936,
+      "triangles": 28128,
+      "meshVolume": 19.0263,
+      "bounds": [
+        [
+          -77.89900207519531,
+          -18.439699172973633,
+          -58.30500030517578
+        ],
+        [
+          138.25999450683594,
+          -5.950300216674805,
+          -57.52000045776367
+        ]
+      ]
+    },
+    {
+      "name": "Dark socket drive floor",
+      "source": "rearpanel",
+      "solidCount": 4,
+      "volume": 10.512397,
+      "vertices": 1400,
+      "triangles": 1376,
+      "meshVolume": 10.5033,
+      "bounds": [
+        [
+          -78.2686996459961,
+          -18.80970001220703,
+          -57.52000045776367
+        ],
+        [
+          138.6300048828125,
+          -5.5802998542785645,
+          -57.29999923706055
+        ]
+      ]
+    },
+    {
+      "name": "Unfluted rear panel land beside the USB counterbore",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 2878.633817,
+      "vertices": 4392,
+      "triangles": 6072,
+      "meshVolume": 2878.6596,
+      "bounds": [
+        [
+          -143.52999877929688,
+          -20.079999923706055,
+          -58.529998779296875
+        ],
+        [
+          -82.48999786376953,
+          -4.28000020980835,
+          -53.060001373291016
+        ]
+      ]
+    },
+    {
+      "name": "Rounded deeper throat leading to silicone socket",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 317.817561,
+      "vertices": 768,
+      "triangles": 736,
+      "meshVolume": 317.77,
+      "bounds": [
+        [
+          -134.72000122070312,
+          -19.950000762939453,
+          -53.060001373291016
+        ],
+        [
+          -116.11000061035156,
+          -7.449999809265137,
+          -48.59000015258789
+        ]
+      ]
+    },
+    {
+      "name": "Ivory isolation gasket at back of USB tunnel",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 335.681228,
+      "vertices": 3068,
+      "triangles": 4784,
+      "meshVolume": 335.6455,
+      "bounds": [
+        [
+          -134.91000366210938,
+          -20.1200008392334,
+          -48.59000015258789
+        ],
+        [
+          -115.95999908447266,
+          -7.260000228881836,
+          -46.939998626708984
+        ]
+      ]
+    },
+    {
+      "name": "USB-C metal shell",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 14.816255,
+      "vertices": 5368,
+      "triangles": 8832,
+      "meshVolume": 14.8106,
+      "bounds": [
+        [
+          -130.11500549316406,
+          -16.795000076293945,
+          -48.529998779296875
+        ],
+        [
+          -120.92500305175781,
+          -13.305000305175781,
+          -46.369998931884766
+        ]
+      ]
+    },
+    {
+      "name": "USB-C dark internal chamber",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 13.456949,
+      "vertices": 384,
+      "triangles": 364,
+      "meshVolume": 13.4536,
+      "bounds": [
+        [
+          -130.125,
+          -16.80500030517578,
+          -46.369998931884766
+        ],
+        [
+          -120.91500091552734,
+          -13.295000076293945,
+          -45.91999816894531
+        ]
+      ]
+    },
+    {
+      "name": "USB-C centre tongue",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 5.614525,
+      "vertices": 664,
+      "triangles": 708,
+      "meshVolume": 5.6143,
+      "bounds": [
+        [
+          -128.75999450683594,
+          -15.335000038146973,
+          -47.91999816894531
+        ],
+        [
+          -122.27999877929688,
+          -14.765000343322754,
+          -46.369998931884766
+        ]
+      ]
+    },
+    {
+      "name": "Floor of rear pocket, USB opening",
+      "source": "rearpanel",
+      "solidCount": 1,
+      "volume": 2609.157979,
+      "vertices": 384,
+      "triangles": 364,
+      "meshVolume": 2609.1591,
+      "bounds": [
+        [
+          -82.48999786376953,
+          -19.989999771118164,
+          -56.90999984741211
+        ],
+        [
+          143.3699951171875,
+          -4.369999885559082,
+          -56.16999816894531
+        ]
+      ]
+    },
+    {
+      "name": "Rose weight cover with pierced windows and stencil lettering",
+      "source": "weight",
+      "solidCount": 1,
+      "volume": 10388.916614,
+      "vertices": 12725,
+      "triangles": 11628,
+      "meshVolume": 10389.481,
+      "bounds": [
+        [
+          -102.69000244140625,
+          -24.48110008239746,
+          -25.530099868774414
+        ],
+        [
+          102.73999786376953,
+          -19.30030059814453,
+          5.638700008392334
+        ]
+      ]
+    },
+    {
+      "name": "Mirror-polished weight behind stencil and four piercing windows",
+      "source": "weight",
+      "solidCount": 1,
+      "volume": 3919.79886,
+      "vertices": 584,
+      "triangles": 548,
+      "meshVolume": 3919.7796,
+      "bounds": [
+        [
+          -102.55000305175781,
+          -21.991600036621094,
+          -25.47279930114746
+        ],
+        [
+          102.55000305175781,
+          -18.424400329589844,
+          5.332900047302246
+        ]
+      ]
+    },
+    {
+      "name": "Stepped rim around underside weight pocket",
+      "source": "weight",
+      "solidCount": 1,
+      "volume": 954.708723,
+      "vertices": 1168,
+      "triangles": 1104,
+      "meshVolume": 954.665,
+      "bounds": [
+        [
+          -105.79000091552734,
+          -24.153200149536133,
+          -27.534500122070312
+        ],
+        [
+          105.83999633789062,
+          -19.72260093688965,
+          7.989999771118164
+        ]
+      ]
+    },
+    {
+      "name": "Setback reveal between weight and carrier",
+      "source": "weight",
+      "solidCount": 1,
+      "volume": 93.850703,
+      "vertices": 1168,
+      "triangles": 1104,
+      "meshVolume": 93.8467,
+      "bounds": [
+        [
+          -103.02999877929688,
+          -23.71809959411621,
+          -25.812000274658203
+        ],
+        [
+          103.08000183105469,
+          -19.927000045776367,
+          5.9191999435424805
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E · 22 个机位对照</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f3;color:#183332;font:14px 'Segoe UI','Microsoft Yahei',sans-serif;height:100dvh;display:flex;flex-direction:column}
+header,nav,footer,.tools,.views{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+header,footer{padding:16px 2.7vw;justify-content:space-between}header{background:white;border-bottom:1px solid #daddda}header strong{font-size:18px;letter-spacing:-.04em}b{font-size:12px;background:#f1dbd7;color:#7b4541;padding:4px 8px;border-radius:5px}
+a,button,select{border:1px solid transparent;border-radius:7px;background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:none;padding:7px 12px}select,a{border-color:#d4d9d6}
+button:hover,a:hover{background:#e8eeeb}button.sel{background:#204542;color:white}
+main{display:flex;min-height:0;flex:1;gap:12px;padding:14px 2.7vw 0}
+aside{width:155px;overflow:auto}aside button{display:block;width:100%;text-align:left;white-space:nowrap;font-size:13px}em{font:11px ui-monospace,monospace;margin-right:11px;opacity:.72}
+section{flex:1;min-width:0;display:flex;flex-direction:column;background:white;border:1px solid #dce1df;border-radius:12px}
+.tools{justify-content:space-between;padding:9px 14px;border-bottom:1px solid #ecefee}
+#window{flex:1;position:relative;overflow:hidden;cursor:grab;touch-action:none}
+#pic{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform-origin:50% 50%;user-select:none;pointer-events:none}
+#pic img{width:100%;height:100%;object-fit:contain}
+#pic.pair img{width:50%;max-height:100%}
+#pic.pair{gap:8px}
+footer{font-size:13px;color:#536561}summary{cursor:pointer}#mark{display:flex;align-items:center;gap:7px}#mark span:before{display:inline-block;content:'';width:10px;height:10px;border-radius:6px;background:#e46143;margin-right:6px}#mark span+span:before{background:#00879b}
+.bar{padding:10px 14px;border-top:1px solid #e7e9e7;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}#tip{color:#59706b;font-size:12px}#choose{display:none}
+@media(max-width:950px){aside{display:none}#choose{display:block}header strong{font-size:16px}a,button,select{padding:6px 7px;font-size:12px}.tools{padding:7px}header,footer{padding:10px 3vw}#pic.pair{flex-direction:column}#pic.pair img{width:100%;height:49%}footer{font-size:11px}.bar{font-size:12px}#tip{display:none}}
+</style>
+<header><strong>QK60 HE　<b>E</b>　线稿对照</strong><nav><select id="choose" aria-label="机位"></select><a href="../QK60HE-E.html">回到三维模型 ↗</a></nav></header>
+<main><aside></aside><section><div class="tools"><div class="views"></div><nav><button id="minus">−</button><button id="fit">适应</button><button id="plus">＋</button></nav></div>
+<div id="window"><div id="pic"></div></div>
+<div class="bar"><div id="mark"></div><span id="tip">方向键换图　滚轮缩放　拖动平移</span><a id="full" target="_blank">打开原图 ↗</a></div></section></main>
+<footer><span id="note"></span><span>按线稿定位相机 · 模型未经局部变形</span></footer>
+<script>
+const rows=/*VIEWS*/;
+const $=id=>document.getElementById(id),p=$('pic'),q=$('window'),modes=['并排','叠线','原线稿','模型轮廓','材质渲染'];
+let ix=0,mode=0,k=1,x=0,y=0,d;
+function transform(){p.style.transform='translate('+x+'px,'+y+'px) scale('+k+')'}
+function reset(){k=1;x=y=0;transform()}
+function zoom(f,a=q.clientWidth/2,b=q.clientHeight/2){
+ const z=Math.max(1,Math.min(12,k*f));x=(x+q.clientWidth/2-a)*z/k+a-q.clientWidth/2;y=(y+q.clientHeight/2-b)*z/k+b-q.clientHeight/2;
+ k=z;if(k===1)reset();else transform()
+}
+function show(i,j=mode){
+ if(i!==ix||(j===0)!==(mode===0))reset();ix=(i+22)%22;mode=j;const item=rows[ix],no=item.id,src='../QK60HE-Linebook/lines/'+item.file;
+ const list=[[src,'lit'+no+'.png'],['pair'+no+'.png'],[src],['line'+no+'.png'],['lit'+no+'.png']][mode];
+ p.className=mode===0?'pair':'';p.replaceChildren(...list.map(s=>{let img=new Image;img.alt=item.name;img.src=s;return img}));
+ $('mark').innerHTML=mode===1?'<span>原线稿</span><span>E 版轮廓</span>　重合处为深色':mode===0?'原线稿　/　E 版材质渲染':modes[mode];
+ $('note').textContent=no+'　'+item.name+'　·　'+item.note;
+ $('full').href=list[list.length-1];$('choose').value=ix;
+ document.querySelectorAll('aside button').forEach((b,n)=>{b.classList.toggle('sel',n===ix);if(n===ix)b.scrollIntoView({block:'nearest'})});
+ document.querySelectorAll('.views button').forEach((b,n)=>b.classList.toggle('sel',n===mode));history.replaceState(null,'','#'+no+'-'+mode)
+}
+rows.forEach((s,i)=>{let b=document.createElement('button');b.innerHTML='<em>'+s.id+'</em>'+s.name;b.onclick=()=>show(i);document.querySelector('aside').append(b);$('choose').add(new Option(s.id+' '+s.name,i))});
+modes.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>show(ix,i);document.querySelector('.views').append(b)});
+$('choose').onchange=e=>show(+e.target.value);$('plus').onclick=()=>zoom(1.5);$('minus').onclick=()=>zoom(.66667);$('fit').onclick=reset;
+q.onwheel=e=>{e.preventDefault();const b=q.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0015),e.clientX-b.left,e.clientY-b.top)};
+q.onpointerdown=e=>{q.setPointerCapture(e.pointerId);d=[e.clientX-x,e.clientY-y]};
+q.onpointermove=e=>{if(d){x=e.clientX-d[0];y=e.clientY-d[1];transform()}};q.onpointerup=q.onpointercancel=()=>d=null;q.ondblclick=reset;
+onkeydown=e=>{if(['ArrowLeft','ArrowRight','ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();show(ix+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1))}};
+const a=location.hash.slice(1).split('-').map(Number);show(a[0]>=1&&a[0]<=22?a[0]-1:13,a[1]>=0&&a[1]<=4?a[1]:0)
+</script></html>

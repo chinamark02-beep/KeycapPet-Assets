@@ -1,0 +1,5018 @@
+{
+  "sha256": "90e0b64ada00143c855d69147484081403f0d72a0d05263ca8f825ad05a63133",
+  "stepMm": 0.01,
+  "rectXZ": [
+    140.5,
+    147.5,
+    52,
+    57.5
+  ],
+  "missing": 0,
+  "x3mm": {
+    "spanMm": 3,
+    "sampleCount": 220000,
+    "sagMm": 0.12815,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            142.13395,
+            2.58283,
+            54.31627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.63395,
+            1.98841,
+            54.31627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            145.13395,
+            2.11656,
+            54.31627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "chordDeficitMm": 0.36129,
+      "changeMm": [
+        -0.59442,
+        0.12815
+      ]
+    },
+    "maxDeltaMm": 0.9301,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            140.64395,
+            2.55035,
+            56.11627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.14395,
+            1.62227,
+            56.11627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.64395,
+            1.62025,
+            56.11627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        }
+      ],
+      "chordDeficitMm": 0.46303,
+      "changeMm": [
+        -0.92808,
+        -0.00202
+      ]
+    },
+    "maxAdjacentMm": 0.01992,
+    "adjacentAt": {
+      "xyz": [
+        143.71395,
+        2.42904,
+        54.01627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "x1mm": {
+    "spanMm": 1,
+    "sampleCount": 330000,
+    "sagMm": 0.09094,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            143.14395,
+            2.50043,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.64395,
+            1.99248,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.14395,
+            2.08343,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        }
+      ],
+      "chordDeficitMm": 0.29945,
+      "changeMm": [
+        -0.50795,
+        0.09095
+      ]
+    },
+    "maxDeltaMm": 0.92721,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            141.16395,
+            2.55007,
+            55.97627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.66395,
+            2.46349,
+            55.97627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.16395,
+            1.62287,
+            55.97627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        }
+      ],
+      "chordDeficitMm": -0.37702,
+      "changeMm": [
+        -0.08658,
+        -0.84062
+      ]
+    },
+    "maxAdjacentMm": 0.01992,
+    "adjacentAt": {
+      "xyz": [
+        143.71395,
+        2.42904,
+        54.01627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "z3mm": {
+    "spanMm": 3,
+    "sampleCount": 175000,
+    "sagMm": 0,
+    "valley": null,
+    "maxDeltaMm": 0.99628,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.05395,
+            2.6165,
+            53.07627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.05395,
+            2.57689,
+            54.57627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.05395,
+            1.62022,
+            56.07627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        }
+      ],
+      "chordDeficitMm": -0.45853,
+      "changeMm": [
+        -0.03961,
+        -0.95667
+      ]
+    },
+    "maxAdjacentMm": 0.02,
+    "adjacentAt": {
+      "xyz": [
+        143.69395,
+        2.42888,
+        54.03627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "x02mm": {
+    "spanMm": 0.2,
+    "sampleCount": 374000,
+    "sagMm": 0.02358,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            143.54395,
+            2.18771,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.64395,
+            1.99248,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.74395,
+            2.01607,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        }
+      ],
+      "chordDeficitMm": 0.10941,
+      "changeMm": [
+        -0.19523,
+        0.02359
+      ]
+    },
+    "maxDeltaMm": 0.39844,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.29395,
+            2.43795,
+            55.42627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.39395,
+            2.23873,
+            55.42627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.49395,
+            2.03951,
+            55.42627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        }
+      ],
+      "chordDeficitMm": 0,
+      "changeMm": [
+        -0.19922,
+        -0.19922
+      ]
+    },
+    "maxAdjacentMm": 0.01992,
+    "adjacentAt": {
+      "xyz": [
+        143.71395,
+        2.42904,
+        54.01627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "z02mm": {
+    "spanMm": 0.2,
+    "sampleCount": 371000,
+    "sagMm": 0,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            144.73395,
+            2.58688,
+            52.12627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.73395,
+            2.58688,
+            52.22627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.73395,
+            2.58688,
+            52.32627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "chordDeficitMm": 0,
+      "changeMm": [
+        0,
+        0
+      ]
+    },
+    "maxDeltaMm": 0.4,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.17395,
+            2.41701,
+            55.55627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.17395,
+            2.21701,
+            55.65627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.17395,
+            2.01701,
+            55.75627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        }
+      ],
+      "chordDeficitMm": 0,
+      "changeMm": [
+        -0.2,
+        -0.2
+      ]
+    },
+    "maxAdjacentMm": 0.02,
+    "adjacentAt": {
+      "xyz": [
+        143.69395,
+        2.42888,
+        54.03627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "diagonal02mm": {
+    "spanMm": 0.19799,
+    "sampleCount": 367696,
+    "sagMm": 0.01269,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            144.60395,
+            2.57355,
+            52.75627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.67395,
+            2.55777,
+            52.82627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.74395,
+            2.57046,
+            52.89627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "chordDeficitMm": 0.01423,
+      "changeMm": [
+        -0.01578,
+        0.01269
+      ]
+    },
+    "maxDeltaMm": 0.55891,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            141.82395,
+            2.43428,
+            55.89627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.89395,
+            2.15482,
+            55.96627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.96395,
+            1.87537,
+            56.03627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        }
+      ],
+      "chordDeficitMm": 0.00001,
+      "changeMm": [
+        -0.27946,
+        -0.27945
+      ]
+    },
+    "maxAdjacentMm": 0.03992,
+    "adjacentAt": {
+      "xyz": [
+        143.24395,
+        2.32537,
+        54.53627
+      ],
+      "part": "Stepped end wing with eased dogleg and corner mitre"
+    }
+  },
+  "x3mmBroad": {
+    "spanMm": 3,
+    "localMaxRadiusMm": 0.1,
+    "sampleCount": 209000,
+    "sagMm": 0.10357,
+    "valley": {
+      "center": {
+        "xyz": [
+          143.53395,
+          1.90857,
+          54.55627
+        ],
+        "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+      },
+      "maxima": [
+        {
+          "xyz": [
+            141.93395,
+            2.57881,
+            54.55627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.63395,
+            1.91639,
+            54.55627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.93395,
+            2.01997,
+            54.55627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ]
+    }
+  },
+  "land": {
+    "edgeExclusionMm": 0.12,
+    "faces": {
+      "Stepped end wing with eased dogleg and corner mitre": {
+        "samples": 121359,
+        "low": 1.88005,
+        "high": 2.62
+      },
+      "Right front clevis with triangular opening": {
+        "samples": 133078,
+        "low": 1.62,
+        "high": 2.59
+      },
+      "Rounded front apron shoulder and milled land below the clipped end wings": {
+        "samples": 69747,
+        "low": 1.62,
+        "high": 2.42472
+      }
+    },
+    "joins": {
+      "Right front clevis with triangular opening / Stepped end wing with eased dogleg and corner mitre": {
+        "samples": 108,
+        "low": 2.53657,
+        "high": 2.58688
+      },
+      "Rounded front apron shoulder and milled land below the clipped end wings / Stepped end wing with eased dogleg and corner mitre": {
+        "samples": 841,
+        "low": 1.62,
+        "high": 2.54482
+      },
+      "Right front clevis with triangular opening / Rounded front apron shoulder and milled land below the clipped end wings": {
+        "samples": 442,
+        "low": 1.61688,
+        "high": 2.54461
+      }
+    }
+  },
+  "sections": [
+    {
+      "z": 53.49627,
+      "sag3mm": 0.04123,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.84395,
+              2.59626,
+              53.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              144.34395,
+              2.39894,
+              53.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              145.84395,
+              2.44018,
+              53.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.11928,
+        "changeMm": [
+          -0.19732,
+          0.04124
+        ]
+      },
+      "maxDelta02mm": 0.09448,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.61714,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.61714,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.61714,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.61682,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.61644,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.61606,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.61567,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.6152,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.61409,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.61293,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.61177,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.61062,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.60946,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.6083,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.60714,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.60599,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.60483,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.60367,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.60251,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.60136,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.6002,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59904,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59789,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59673,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59502,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.58931,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.58361,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.57791,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.57221,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.5665,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.5608,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.5551,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.54802,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.53074,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.51826,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.50579,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.49569,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.49004,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.45903,
+            53.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.40106,
+            53.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.40285,
+            53.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.41947,
+            53.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.43592,
+            53.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.44018,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              144.33395,
+              2.40873,
+              53.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              144.34395,
+              2.39894,
+              53.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              2.43791,
+              53.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              2.43685,
+              53.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 53.99627,
+      "sag3mm": 0.09705,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.39395,
+              2.58827,
+              53.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.89395,
+              2.14831,
+              53.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              145.39395,
+              2.24536,
+              53.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.2685,
+        "changeMm": [
+          -0.43996,
+          0.09705
+        ]
+      },
+      "maxDelta02mm": 0.30724,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.60439,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.60439,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.60439,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.60407,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.60369,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.60331,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.6029,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.602,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.60088,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59973,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59857,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59741,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59626,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.5951,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59394,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59278,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59163,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59047,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.58931,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.58815,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.587,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.5835,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.5778,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.57209,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.56639,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.56069,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.55499,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.54765,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.52885,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.51006,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.49126,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.47247,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.45368,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.2973,
+            53.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.15084,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.17152,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.18755,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.20444,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.21487,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.22386,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.23254,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.2386,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.24396,
+            53.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.24536,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.88395,
+              2.16318,
+              53.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.89395,
+              2.14831,
+              53.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              2.24504,
+              53.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              2.24199,
+              53.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.30627,
+      "sag3mm": 0.1281,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.14395,
+              2.58298,
+              54.30627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.64395,
+              1.99248,
+              54.30627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              145.14395,
+              2.12059,
+              54.30627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.35931,
+        "changeMm": [
+          -0.5905,
+          0.12811
+        ]
+      },
+      "maxDelta02mm": 0.39844,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59649,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59649,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59649,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59617,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59579,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59541,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59471,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59381,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.5927,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59154,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59038,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.58923,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.58807,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.58691,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.58575,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.5846,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.58344,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.58228,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.58112,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.57716,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.57146,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.56575,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.56005,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.55435,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.54554,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.52674,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.50795,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.48916,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.47036,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.45157,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.2674,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.06818,
+            54.30627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.00766,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.02805,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.05035,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.06311,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.07824,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.08845,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.09691,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.10327,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.11013,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.11544,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.11953,
+            54.30627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.12059,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.63395,
+              2.00841,
+              54.30627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.64395,
+              1.99248,
+              54.30627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              2.12034,
+              54.30627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              2.11722,
+              54.30627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.49627,
+      "sag3mm": 0.12559,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.99395,
+              2.5797,
+              54.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.49395,
+              1.91853,
+              54.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.99395,
+              2.04412,
+              54.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.39338,
+        "changeMm": [
+          -0.66117,
+          0.12559
+        ]
+      },
+      "maxDelta02mm": 0.39844,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59165,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59165,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59165,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59133,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59094,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59056,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.58969,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.5888,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.58768,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.58652,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.58537,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.58421,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.58305,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.58189,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.58074,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.57958,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.57842,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.57726,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.57198,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.56628,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.56058,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.55488,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.54728,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.52848,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.50969,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.4909,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.4721,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.45331,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.28584,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.08662,
+            54.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.50395,
+            1.91964,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.60395,
+            1.93224,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.70395,
+            1.949,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.80395,
+            1.96757,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.90395,
+            1.98409,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            1.99921,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.00759,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.01865,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.02391,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.03078,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.03489,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.03897,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.04305,
+            54.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.04412,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.48395,
+              1.92724,
+              54.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.49395,
+              1.91853,
+              54.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              2.04387,
+              54.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              2.04075,
+              54.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.99627,
+      "sag3mm": 0.10489,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.60395,
+              2.57101,
+              54.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.10395,
+              1.73443,
+              54.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.60395,
+              1.83931,
+              54.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        "chordDeficitMm": 0.47073,
+        "changeMm": [
+          -0.83658,
+          0.10488
+        ]
+      },
+      "maxDelta02mm": 0.39844,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.5789,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.5789,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.5789,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.57858,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.5782,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.57739,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.57649,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.57559,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.57448,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.57332,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.57216,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.57101,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.56985,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.56869,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.56617,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.56047,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.55476,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.54691,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.52812,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.50932,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.49053,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.47173,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.45294,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.28193,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.08271,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.00395,
+            1.88349,
+            54.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            143.10395,
+            1.73443,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.20395,
+            1.75389,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.30395,
+            1.76671,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.40395,
+            1.78217,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.50395,
+            1.78354,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.60395,
+            1.78815,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.70395,
+            1.79712,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.80395,
+            1.80925,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.90395,
+            1.82125,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            1.83471,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            1.83344,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            1.83256,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            1.83328,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            1.83489,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            1.83709,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            1.83931,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            1.84181,
+            54.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            1.84287,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.07395,
+              1.74404,
+              54.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              143.08395,
+              1.73508,
+              54.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              1.84262,
+              54.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              1.8395,
+              54.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 55.49627,
+      "sag3mm": 0.04894,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.12395,
+              2.56311,
+              55.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              142.62395,
+              1.64547,
+              55.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.12395,
+              1.69441,
+              55.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        "chordDeficitMm": 0.48329,
+        "changeMm": [
+          -0.91764,
+          0.04894
+        ]
+      },
+      "maxDelta02mm": 0.39844,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.56615,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.56615,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.56615,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.56583,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.56508,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.56419,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.56329,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.56239,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.56127,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.56012,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.55896,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.55465,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.54654,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.52775,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.50895,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.49016,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.47136,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.45257,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.27803,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.07881,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.50395,
+            1.87959,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.60395,
+            1.68037,
+            55.49627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.70395,
+            1.65022,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.80395,
+            1.66064,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.90395,
+            1.65833,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.00395,
+            1.65991,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.10395,
+            1.6555,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.20395,
+            1.6638,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.30395,
+            1.67585,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.40395,
+            1.6777,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.50395,
+            1.67349,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.60395,
+            1.67416,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.70395,
+            1.6819,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.80395,
+            1.68873,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.90395,
+            1.69093,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            1.70105,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            1.69564,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            1.68949,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            1.68524,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            1.68602,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            1.68681,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            1.68759,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            1.68838,
+            55.49627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            1.68856,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            1.68853,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            1.68849,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            1.68846,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            1.68842,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            1.68838,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            1.68835,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            1.68831,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            1.68828,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            1.68824,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            1.68821,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            1.68817,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            1.68814,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            1.6881,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            1.68807,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            1.68803,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            1.688,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            1.68796,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            1.68793,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            1.68789,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            1.68786,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            1.68783,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            1.68782,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            1.6878,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            1.68778,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            1.68777,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            1.68775,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              142.61395,
+              1.66045,
+              55.49627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              142.62395,
+              1.64547,
+              55.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              1.68853,
+              55.49627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              1.68538,
+              55.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 55.99627,
+      "sag3mm": 0.0111,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.03395,
+              2.55071,
+              55.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              142.53395,
+              1.62149,
+              55.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.03395,
+              1.63259,
+              55.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        "chordDeficitMm": 0.47016,
+        "changeMm": [
+          -0.92922,
+          0.0111
+        ]
+      },
+      "maxDelta02mm": 0.39844,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.55341,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.55341,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.55341,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.55278,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.55188,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.55098,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.55008,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.54419,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.52738,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.50858,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.48979,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.471,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.4522,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.27412,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.0749,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.00395,
+            1.87568,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.10395,
+            1.67646,
+            55.99627
+          ],
+          "part": "Stepped end wing with eased dogleg and corner mitre"
+        },
+        {
+          "xyz": [
+            142.20395,
+            1.62375,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.30395,
+            1.62357,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.40395,
+            1.62346,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.50395,
+            1.62195,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.60395,
+            1.6222,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.70395,
+            1.62657,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.80395,
+            1.62461,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            142.90395,
+            1.62658,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.00395,
+            1.62428,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.10395,
+            1.62216,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.20395,
+            1.62663,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.30395,
+            1.63113,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.40395,
+            1.62704,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.50395,
+            1.62643,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.60395,
+            1.62511,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.70395,
+            1.62872,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.80395,
+            1.63067,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            143.90395,
+            1.6285,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.00395,
+            1.63165,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.10395,
+            1.63067,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.20395,
+            1.62782,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.30395,
+            1.62587,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.40395,
+            1.62535,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.50395,
+            1.62409,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.60395,
+            1.62472,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.70395,
+            1.62443,
+            55.99627
+          ],
+          "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+        },
+        {
+          "xyz": [
+            144.80395,
+            1.62403,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            1.62399,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            1.62395,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            1.62391,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            1.62387,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            1.62383,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            1.62379,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            1.62375,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            1.62371,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            1.62367,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            1.62363,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            1.62359,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            1.62355,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            1.62351,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            1.62347,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            1.62343,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            1.62339,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            1.62335,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            1.62331,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            1.62327,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            1.62323,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            1.62319,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            1.62316,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            1.62315,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            1.62313,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            1.62312,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            1.62311,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              142.12395,
+              1.63662,
+              55.99627
+            ],
+            "part": "Stepped end wing with eased dogleg and corner mitre"
+          },
+          {
+            "xyz": [
+              142.13395,
+              1.62253,
+              55.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.72395,
+              1.62414,
+              55.99627
+            ],
+            "part": "Rounded front apron shoulder and milled land below the clipped end wings"
+          },
+          {
+            "xyz": [
+              144.73395,
+              1.62093,
+              55.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    }
+  ],
+  "failures": [
+    "three coplanar lands",
+    "three distinct edge breaks",
+    "local slope or broad sag"
+  ],
+  "pass": false
+}

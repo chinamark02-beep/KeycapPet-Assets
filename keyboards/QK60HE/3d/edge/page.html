@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QK60 HE · E 版磨边与侧窗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,'Microsoft YaHei',sans-serif;color:#263436;background:#f6f5f2;height:100svh;display:flex;flex-direction:column}button,a,select{font:inherit;color:inherit;text-decoration:none;background:transparent;border:1px solid transparent;border-radius:8px;cursor:pointer;padding:8px 13px;transition:background .15s}
+a:hover,button:hover,select:hover{background:#e0e5e1}button.on{background:#244542;color:white}button:focus-visible{outline:2px solid #338376}
+header,footer,nav,.line{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+header,footer{padding:16px clamp(14px,3.1vw,58px);background:#fbfaf8;justify-content:space-between}header{border-bottom:1px solid #dcdedb}footer{border-top:1px solid #dcdedb}
+.brand{font:700 21px/1.2 Arial;letter-spacing:-.75px}.brand b{font-size:15px;background:#f1dbd7;color:#7b4541;border-radius:5px;padding:4px 8px;margin:0 9px}
+.brand span{font:500 13px system-ui;letter-spacing:.4px;color:#657372}main{flex:1;min-height:0;position:relative;background:radial-gradient(ellipse at 48% 36%,#fdfcfb,#e5e4e1)}
+main>canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}main>canvas:active{cursor:grabbing}.hint,.name{position:absolute;pointer-events:none;left:3.1vw;color:#526562}.name{top:23px;font-size:14px;font-weight:600;letter-spacing:.09em}.hint{bottom:18px;font-size:12px}
+#legend{position:absolute;top:50px;left:3.1vw;color:#374644;font-size:12px;pointer-events:none;padding:5px 9px;border-radius:6px;background:#ffffffd9}
+.tools{position:absolute;bottom:19px;right:3.1vw;display:flex;background:#ffffffb5;box-shadow:0 3px 22px #2033300d;backdrop-filter:blur(12px);border-radius:10px;padding:4px}
+footer .line{gap:3px}select,header a,footer .line+button{border:1px solid #cdd4d1}footer .minor{font-size:12px;color:#5e7570}#status{position:absolute;left:35%;right:35%;top:50%;text-align:center}
+@media(max-width:840px){header,footer{padding:10px 14px;gap:8px}button,a,select{font-size:12px;padding:7px 8px}.brand{font-size:18px}.minor,.hint{display:none}.name{top:12px;left:12px;font-size:12px}.tools{right:12px;bottom:12px}nav{gap:1px}.brand span{font-size:11px}}
+</style>
+<header><div class="brand">QK60 HE <b>E</b><span>超淡粉 · 磨边与侧窗</span></div><nav id="views"></nav><div class="line"><a href="QK60HE-E-Review/index.html">线稿对照 ↗</a><a href="QK60HE-E-Edges.html">侧窗与磨边 ↗</a></div></header>
+<main><div id="status">正在装配…</div><canvas id="scene"></canvas><div class="name" id="name"></div><div class="hint">拖动旋转　滚轮缩放　右键拖动平移　点击或按键试压</div>
+<div id="legend" hidden>橙色　窄斜面候选　　浅青　定位板　　黑色　泡棉　　蓝灰　紧固件与嵌件</div><div class="tools"><button id="zoomout" title="缩小">−</button><button id="zoomin" title="放大">＋</button><button id="reset">复位</button></div></main>
+<footer><div class="line" id="corners"></div><div class="line"><button id="facet" title="基于 CAD 面型、宽度与相邻面计算，仅供定位">窄斜面</button><button id="ink">模型线稿</button><button id="case">仅外壳</button><button id="peel">取下 H</button><button id="pop">分层查看</button></div><span class="minor">297.9 × 120.9 mm　·　61 键</span></footer>
+<script>/*PROGRAM*/</script></html>

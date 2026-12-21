@@ -1,0 +1,54 @@
+{
+  "L": {
+    "step_added_mm3": 0.0,
+    "step_removed_mm3": 1.4226296738575601,
+    "removed_xyz_extents_mm": [
+      -148.95,
+      23.426236,
+      8.983609,
+      -145.468197,
+      26.481912,
+      9.245412
+    ],
+    "old_glb": {
+      "samples": 5445,
+      "missing": 0,
+      "extra_skin": 2501,
+      "max_skin_thickness_mm": 0.26152
+    },
+    "new_glb": {
+      "samples": 5445,
+      "missing": 0,
+      "extra_skin": 0,
+      "max_skin_thickness_mm": 0
+    }
+  },
+  "R": {
+    "step_added_mm3": 0.0,
+    "step_removed_mm3": 1.422629673814846,
+    "removed_xyz_extents_mm": [
+      145.468197,
+      23.426236,
+      8.983609,
+      148.95,
+      26.481912,
+      9.245412
+    ],
+    "old_glb": {
+      "samples": 5445,
+      "missing": 0,
+      "extra_skin": 2501,
+      "max_skin_thickness_mm": 0.26152
+    },
+    "new_glb": {
+      "samples": 5445,
+      "missing": 0,
+      "extra_skin": 0,
+      "max_skin_thickness_mm": 0
+    }
+  },
+  "changed_shell_geometry": [
+    "Side_heel_R",
+    "Side_heel_L"
+  ]
+}

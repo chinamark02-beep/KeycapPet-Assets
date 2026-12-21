@@ -1,0 +1,571 @@
+{
+  "blender": "4.5.9 LTS",
+  "coordinateSystem": "mm, Z up",
+  "drawingHash": "5fcbe4a0ab5ca72c7941747427c9fe348e5fb6b8a87d79a90e0c5a61c5db3cf8",
+  "edgeHash": "cb47e8835df8c60e44b56d37aefb726ec750c8e02460a9aeef5ee707608008fa",
+  "method": "D tangent flats -> fitted sharp strip -> one selected BMesh edge, segments=1, OFFSET. Control welds full D rail within .00002 mm and applies the ANGLE 30 deg Bevel modifier with overlap clamping. Compare exported E and Blender at interior 25%, 50%, 75% stations, in sections normal to each fitted rail. The reference here is E geometry. The physical part and end transitions have not been measured.",
+  "rails": {
+    "Side_lintel_R": {
+      "ends": [
+        {
+          "y": -34,
+          "x": 146.67999267578125,
+          "z": 20.191407883103363,
+          "topSegments": 2,
+          "outerSegments": 1
+        },
+        {
+          "y": -27,
+          "x": 146.67999267578125,
+          "z": 20.8654312244742,
+          "topSegments": 2,
+          "outerSegments": 1
+        }
+      ],
+      "pitch": 5.5000000323429035,
+      "offset": 0.36,
+      "control": {
+        "beforeVertices": 14876,
+        "afterVertices": 11812,
+        "beforeFaces": 23620,
+        "nonManifold": 0,
+        "localEdges": 42,
+        "maxLocalDihedral": 4.48578906288205,
+        "localAbove30": 0,
+        "afterFaces": 23752
+      },
+      "sections": [
+        {
+          "y": -32.25,
+          "drawing": {
+            "y": -32.25,
+            "outerX": 146.679993,
+            "topZ": 20.359914,
+            "arcSamples": 44,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113037,
+            "maxRadialError": 6.3e-05
+          },
+          "edge": {
+            "y": -32.25,
+            "outerX": 146.679993,
+            "topZ": 20.359913,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.359999,
+            "legX": 0.359985,
+            "legNormal": 0.359999,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                19.998249
+              ],
+              [
+                146.320007,
+                20.359913
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": -32.25,
+            "outerX": 146.679993,
+            "topZ": 20.359914,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.360001,
+            "flatLength": 0.509118,
+            "flatRunNormal": 0.360001,
+            "legX": 0.360001,
+            "legNormal": 0.360001,
+            "angleDeg": 45.0,
+            "endpointsXZ": [
+              [
+                146.679993,
+                19.998248
+              ],
+              [
+                146.319992,
+                20.359914
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": -32.25,
+            "outerX": 146.679993,
+            "topZ": 20.359914,
+            "arcSamples": 42,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113034,
+            "maxRadialError": 6.4e-05,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.6e-05,
+            "legNormal": 2e-06,
+            "flatLength": 1.2e-05,
+            "angleDeg": -0.0011
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        },
+        {
+          "y": -30.5,
+          "drawing": {
+            "y": -30.5,
+            "outerX": 146.679993,
+            "topZ": 20.52842,
+            "arcSamples": 47,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113042,
+            "maxRadialError": 6.8e-05
+          },
+          "edge": {
+            "y": -30.5,
+            "outerX": 146.679993,
+            "topZ": 20.528419,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.359999,
+            "legX": 0.359985,
+            "legNormal": 0.359999,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                20.166754
+              ],
+              [
+                146.320007,
+                20.528419
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": -30.5,
+            "outerX": 146.679993,
+            "topZ": 20.528419,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.360001,
+            "flatLength": 0.509118,
+            "flatRunNormal": 0.360001,
+            "legX": 0.360001,
+            "legNormal": 0.360001,
+            "angleDeg": 45.0,
+            "endpointsXZ": [
+              [
+                146.679993,
+                20.166754
+              ],
+              [
+                146.319992,
+                20.528419
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": -30.5,
+            "outerX": 146.679993,
+            "topZ": 20.52842,
+            "arcSamples": 45,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113032,
+            "maxRadialError": 6.8e-05,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.6e-05,
+            "legNormal": 2e-06,
+            "flatLength": 1.2e-05,
+            "angleDeg": -0.0011
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        },
+        {
+          "y": -28.75,
+          "drawing": {
+            "y": -28.75,
+            "outerX": 146.679993,
+            "topZ": 20.696925,
+            "arcSamples": 45,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113047,
+            "maxRadialError": 7.2e-05
+          },
+          "edge": {
+            "y": -28.75,
+            "outerX": 146.679993,
+            "topZ": 20.696925,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.359985,
+            "flatLength": 0.509106,
+            "flatRunNormal": 0.359999,
+            "legX": 0.359985,
+            "legNormal": 0.359999,
+            "angleDeg": 45.0011,
+            "endpointsXZ": [
+              [
+                146.679993,
+                20.33526
+              ],
+              [
+                146.320007,
+                20.696925
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": -28.75,
+            "outerX": 146.679993,
+            "topZ": 20.696925,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.360001,
+            "flatLength": 0.509118,
+            "flatRunNormal": 0.360001,
+            "legX": 0.360001,
+            "legNormal": 0.360001,
+            "angleDeg": 45.0,
+            "endpointsXZ": [
+              [
+                146.679993,
+                20.335259
+              ],
+              [
+                146.319992,
+                20.696925
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": -28.75,
+            "outerX": 146.679993,
+            "topZ": 20.696925,
+            "arcSamples": 43,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.113034,
+            "maxRadialError": 7.1e-05,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.6e-05,
+            "legNormal": 2e-06,
+            "flatLength": 1.2e-05,
+            "angleDeg": -0.0011
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        }
+      ]
+    },
+    "Side_bottom_R": {
+      "ends": [
+        {
+          "y": -15,
+          "x": 146.67999267578125,
+          "z": 5.983608722686768,
+          "topSegments": 2,
+          "outerSegments": 18
+        },
+        {
+          "y": 5,
+          "x": 146.67999267578125,
+          "z": 5.983608722686768,
+          "topSegments": 1,
+          "outerSegments": 19
+        }
+      ],
+      "pitch": 0.0,
+      "offset": 0.22,
+      "control": {
+        "beforeVertices": 6706,
+        "afterVertices": 5680,
+        "beforeFaces": 11356,
+        "nonManifold": 0,
+        "localEdges": 49,
+        "maxLocalDihedral": 4.865564656207685,
+        "localAbove30": 0,
+        "afterFaces": 11356
+      },
+      "sections": [
+        {
+          "y": -10.0,
+          "drawing": {
+            "y": -10.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120113,
+            "maxRadialError": 9.7e-05
+          },
+          "edge": {
+            "y": -10.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": -10.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.220001,
+            "flatLength": 0.311128,
+            "flatRunNormal": 0.22,
+            "legX": 0.220001,
+            "legNormal": 0.22,
+            "angleDeg": 44.9998,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.459991,
+                5.983609
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": -10.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 37,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120227,
+            "maxRadialError": 0.000103,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.5e-05,
+            "legNormal": 0.0,
+            "flatLength": 1.1e-05,
+            "angleDeg": -0.002
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        },
+        {
+          "y": -5.0,
+          "drawing": {
+            "y": -5.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120112,
+            "maxRadialError": 9.6e-05
+          },
+          "edge": {
+            "y": -5.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": -5.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.220001,
+            "flatLength": 0.311128,
+            "flatRunNormal": 0.22,
+            "legX": 0.220001,
+            "legNormal": 0.22,
+            "angleDeg": 44.9998,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.459991,
+                5.983609
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": -5.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 37,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120225,
+            "maxRadialError": 0.000103,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.5e-05,
+            "legNormal": 0.0,
+            "flatLength": 1.1e-05,
+            "angleDeg": -0.002
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        },
+        {
+          "y": 0.0,
+          "drawing": {
+            "y": 0.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 39,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120102,
+            "maxRadialError": 8.8e-05
+          },
+          "edge": {
+            "y": 0.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.219986,
+            "flatLength": 0.311117,
+            "flatRunNormal": 0.22,
+            "legX": 0.219986,
+            "legNormal": 0.22,
+            "angleDeg": 45.0018,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.460007,
+                5.983609
+              ]
+            ]
+          },
+          "sharpThenBevel": {
+            "y": 0.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 0,
+            "kind": "bevel",
+            "passed": true,
+            "flatRunX": 0.220001,
+            "flatLength": 0.311128,
+            "flatRunNormal": 0.22,
+            "legX": 0.220001,
+            "legNormal": 0.22,
+            "angleDeg": 44.9998,
+            "endpointsXZ": [
+              [
+                146.679993,
+                5.763609
+              ],
+              [
+                146.459991,
+                5.983609
+              ]
+            ]
+          },
+          "bevelOnWeldedD": {
+            "y": 0.0,
+            "outerX": 146.679993,
+            "topZ": 5.983609,
+            "arcSamples": 37,
+            "kind": "fillet",
+            "passed": false,
+            "flatRunX": 0.0,
+            "flatLength": 0.0,
+            "radius": 0.120205,
+            "maxRadialError": 9.4e-05,
+            "radiusMethod": "independent geometric fit after Blender normal split"
+          },
+          "blenderMinusEdge": {
+            "legX": 1.5e-05,
+            "legNormal": 0.0,
+            "flatLength": 1.1e-05,
+            "angleDeg": -0.002
+          },
+          "controlVsDrawingMaxVertexToProfile": 0.0
+        }
+      ]
+    }
+  }
+}

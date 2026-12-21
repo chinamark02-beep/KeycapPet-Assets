@@ -1,0 +1,698 @@
+{
+  "photo": {
+    "sha256": "862925001e45b543fa14f704e2d168d1497e1396b069387e766c200fcf121a1a",
+    "method": "Original white unit, native columns 835..995. Centroid of falling luminance gradient at the outside silhouette and the pocket rim. Angles are native-pixel slopes, not world-frame angles.",
+    "silhouette": {
+      "angle_deg": -0.325203,
+      "slope": -0.005675916,
+      "intercept": 268.2290296,
+      "max_abs_residual": 0.2257022,
+      "n": 161
+    },
+    "rim": {
+      "angle_deg": 0.004524,
+      "slope": 7.8958e-05,
+      "intercept": 331.9404179,
+      "max_abs_residual": 0.1992203,
+      "n": 161
+    },
+    "angular_difference_deg": 0.3297,
+    "resolution_deg_per_pixel": 0.3581,
+    "gap_px": {
+      "min": 68.3456376,
+      "median": 68.940451,
+      "max": 69.7407407
+    },
+    "gap_mm_at_fitted_scale": {
+      "min": 4.7726734,
+      "median": 4.8142101,
+      "max": 4.8700954
+    }
+  },
+  "c1": {
+    "sha256": "3f877eff6729c79b3d23d45f5613edf357fc96f581cfb21f9a4013d3db824777",
+    "method": "Legacy render only, rows 232..315. Dark stroke centers on pocket and rear fold. Local windows bracket the four-pixel traces. Antialiasing and the nearby stroke limit image precision.",
+    "rim": {
+      "angle_deg": -0.433644,
+      "slope": -0.007568661,
+      "intercept": 950.9017787,
+      "max_abs_residual": 0.3590618,
+      "n": 84
+    },
+    "fold": {
+      "angle_deg": -5.494393,
+      "slope": -0.096190287,
+      "intercept": 988.5178668,
+      "max_abs_residual": 0.3115418,
+      "n": 84
+    },
+    "separation_px": {
+      "min": 9.2899543,
+      "median": 13.6058803,
+      "max": 16.9937984
+    }
+  },
+  "meshes": {
+    "pre": {
+      "R": {
+        "frame_sha256": "c33bdb176513b477898526d2fe532cebb623e6ba1998fb3760ba5991327493fe",
+        "side": "R",
+        "planes_mm": {
+          "inner": 147.899997,
+          "outer": 148.949987,
+          "back_join": 144.100106
+        },
+        "z_sample_n": 111,
+        "missing_flat_count": 21,
+        "missing_flat_range_mm": [
+          12.0,
+          14.0
+        ],
+        "rear": {
+          "angle_deg": -5.103549,
+          "slope": -0.089310062,
+          "intercept": 61.6126678,
+          "max_abs_residual": 0.1190515,
+          "n": 111
+        },
+        "lip": {
+          "angle_deg": -5.195869,
+          "slope": -0.090934426,
+          "intercept": 55.1763061,
+          "max_abs_residual": 0.0,
+          "n": 90
+        },
+        "throat": {
+          "angle_deg": -5.195881,
+          "slope": -0.090934637,
+          "intercept": 54.9574199,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "corner_tangent": {
+          "angle_deg": -0.0,
+          "slope": -0.0,
+          "intercept": 53.8977398,
+          "max_abs_residual": 0.0,
+          "n": 90
+        },
+        "abs_angle_between_lip_and_rear_deg": 0.09232,
+        "abs_angle_between_lip_and_fold_deg": 5.195869,
+        "normal_distance_rear_to_lip_mm": {
+          "min": 6.4239549,
+          "median": 6.4481166,
+          "max": 6.4722783
+        },
+        "normal_distance_rear_to_lip_px": {
+          "min": 91.9923196,
+          "median": 92.3383199,
+          "max": 92.6843202
+        },
+        "normal_distance_tangent_to_lip_mm": {
+          "min": 0.0035948,
+          "median": 0.4066487,
+          "max": 0.8097027
+        },
+        "bevel_width_mm": {
+          "min": 0.2180214,
+          "median": 0.2180224,
+          "max": 0.2180233
+        },
+        "rear_join": {
+          "n": 478,
+          "max_abs_delta_mm": 0.0281052,
+          "max_at_z_mm": 7.0,
+          "p95_abs_delta_mm": 0.0281052,
+          "max_height_difference_mm": 5.7e-06
+        },
+        "selected_rows": [
+          {
+            "z_mm": 12.0,
+            "rear_y": 60.421896,
+            "pocket_y": 53.866204,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 13.0,
+            "rear_y": 60.421896,
+            "pocket_y": 53.77527,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 14.0,
+            "rear_y": 60.401809,
+            "pocket_y": 53.684335,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 15.0,
+            "rear_y": 60.305423,
+            "pocket_y": 53.5934,
+            "rim_y": 53.81229,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 16.0,
+            "rear_y": 60.209037,
+            "pocket_y": 53.502466,
+            "rim_y": 53.721355,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 17.0,
+            "rear_y": 60.112652,
+            "pocket_y": 53.411531,
+            "rim_y": 53.630421,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 18.0,
+            "rear_y": 60.016266,
+            "pocket_y": 53.320596,
+            "rim_y": 53.539486,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 19.0,
+            "rear_y": 59.919881,
+            "pocket_y": 53.229662,
+            "rim_y": 53.448552,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 20.0,
+            "rear_y": 59.823495,
+            "pocket_y": 53.138727,
+            "rim_y": 53.357618,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 21.0,
+            "rear_y": 59.727109,
+            "pocket_y": 53.047793,
+            "rim_y": 53.266683,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 22.0,
+            "rear_y": 59.630724,
+            "pocket_y": 52.956858,
+            "rim_y": 53.175749,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 23.0,
+            "rear_y": 59.534338,
+            "pocket_y": 52.865923,
+            "rim_y": 53.084814,
+            "tangent_y": 53.89774
+          }
+        ]
+      },
+      "L": {
+        "frame_sha256": "c33bdb176513b477898526d2fe532cebb623e6ba1998fb3760ba5991327493fe",
+        "side": "L",
+        "planes_mm": {
+          "inner": 147.899997,
+          "outer": 148.949987,
+          "back_join": 144.100106
+        },
+        "z_sample_n": 111,
+        "missing_flat_count": 21,
+        "missing_flat_range_mm": [
+          12.0,
+          14.0
+        ],
+        "rear": {
+          "angle_deg": -5.103549,
+          "slope": -0.089310062,
+          "intercept": 61.6126678,
+          "max_abs_residual": 0.1190515,
+          "n": 111
+        },
+        "lip": {
+          "angle_deg": -5.195869,
+          "slope": -0.090934426,
+          "intercept": 55.1763061,
+          "max_abs_residual": 0.0,
+          "n": 90
+        },
+        "throat": {
+          "angle_deg": -5.195881,
+          "slope": -0.090934637,
+          "intercept": 54.9574199,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "corner_tangent": {
+          "angle_deg": -0.0,
+          "slope": -0.0,
+          "intercept": 53.8977398,
+          "max_abs_residual": 0.0,
+          "n": 90
+        },
+        "abs_angle_between_lip_and_rear_deg": 0.09232,
+        "abs_angle_between_lip_and_fold_deg": 5.195869,
+        "normal_distance_rear_to_lip_mm": {
+          "min": 6.4239549,
+          "median": 6.4481166,
+          "max": 6.4722783
+        },
+        "normal_distance_rear_to_lip_px": {
+          "min": 91.9923196,
+          "median": 92.3383199,
+          "max": 92.6843202
+        },
+        "normal_distance_tangent_to_lip_mm": {
+          "min": 0.0035948,
+          "median": 0.4066487,
+          "max": 0.8097027
+        },
+        "bevel_width_mm": {
+          "min": 0.2180214,
+          "median": 0.2180224,
+          "max": 0.2180233
+        },
+        "rear_join": {
+          "n": 478,
+          "max_abs_delta_mm": 0.0281052,
+          "max_at_z_mm": 7.0,
+          "p95_abs_delta_mm": 0.0281052,
+          "max_height_difference_mm": 5.7e-06
+        },
+        "selected_rows": [
+          {
+            "z_mm": 12.0,
+            "rear_y": 60.421896,
+            "pocket_y": 53.866204,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 13.0,
+            "rear_y": 60.421896,
+            "pocket_y": 53.77527,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 14.0,
+            "rear_y": 60.401809,
+            "pocket_y": 53.684335,
+            "rim_y": null,
+            "tangent_y": null
+          },
+          {
+            "z_mm": 15.0,
+            "rear_y": 60.305423,
+            "pocket_y": 53.5934,
+            "rim_y": 53.81229,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 16.0,
+            "rear_y": 60.209037,
+            "pocket_y": 53.502466,
+            "rim_y": 53.721355,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 17.0,
+            "rear_y": 60.112652,
+            "pocket_y": 53.411531,
+            "rim_y": 53.630421,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 18.0,
+            "rear_y": 60.016266,
+            "pocket_y": 53.320596,
+            "rim_y": 53.539486,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 19.0,
+            "rear_y": 59.919881,
+            "pocket_y": 53.229662,
+            "rim_y": 53.448552,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 20.0,
+            "rear_y": 59.823495,
+            "pocket_y": 53.138727,
+            "rim_y": 53.357618,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 21.0,
+            "rear_y": 59.727109,
+            "pocket_y": 53.047793,
+            "rim_y": 53.266683,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 22.0,
+            "rear_y": 59.630724,
+            "pocket_y": 52.956858,
+            "rim_y": 53.175749,
+            "tangent_y": 53.89774
+          },
+          {
+            "z_mm": 23.0,
+            "rear_y": 59.534338,
+            "pocket_y": 52.865923,
+            "rim_y": 53.084814,
+            "tangent_y": 53.89774
+          }
+        ]
+      }
+    },
+    "new": {
+      "R": {
+        "frame_sha256": "042c08ee20ed93a4a784b5f9b3bff2332b4d1729dbf16b70028831a71feb0b50",
+        "side": "R",
+        "planes_mm": {
+          "inner": 147.899997,
+          "outer": 148.949987,
+          "back_join": 144.100106
+        },
+        "z_sample_n": 111,
+        "missing_flat_count": 0,
+        "missing_flat_range_mm": null,
+        "rear": {
+          "angle_deg": -5.500002,
+          "slope": -0.09628909,
+          "intercept": 61.0181068,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "lip": {
+          "angle_deg": -5.499993,
+          "slope": -0.096288917,
+          "intercept": 56.1774383,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "throat": {
+          "angle_deg": -5.499993,
+          "slope": -0.096288917,
+          "intercept": 55.9614558,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "corner_tangent": {
+          "angle_deg": -5.499998,
+          "slope": -0.096289017,
+          "intercept": 56.8664196,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "abs_angle_between_lip_and_rear_deg": 9e-06,
+        "abs_angle_between_lip_and_fold_deg": 5e-06,
+        "normal_distance_rear_to_lip_mm": {
+          "min": 4.8183791,
+          "median": 4.81838,
+          "max": 4.818381
+        },
+        "normal_distance_rear_to_lip_px": {
+          "min": 69.0001521,
+          "median": 69.0001656,
+          "max": 69.0001791
+        },
+        "normal_distance_tangent_to_lip_mm": {
+          "min": 0.6858071,
+          "median": 0.6858077,
+          "max": 0.6858082
+        },
+        "bevel_width_mm": {
+          "min": 0.2149882,
+          "median": 0.2149882,
+          "max": 0.2149882
+        },
+        "rear_join": {
+          "n": 478,
+          "max_abs_delta_mm": 1.5e-06,
+          "max_at_z_mm": 30.85,
+          "p95_abs_delta_mm": 4e-07,
+          "max_height_difference_mm": 0.0
+        },
+        "selected_rows": [
+          {
+            "z_mm": 12.0,
+            "rear_y": 59.862638,
+            "pocket_y": 54.805989,
+            "rim_y": 55.021971,
+            "tangent_y": 55.710951
+          },
+          {
+            "z_mm": 13.0,
+            "rear_y": 59.766349,
+            "pocket_y": 54.7097,
+            "rim_y": 54.925682,
+            "tangent_y": 55.614662
+          },
+          {
+            "z_mm": 14.0,
+            "rear_y": 59.67006,
+            "pocket_y": 54.613411,
+            "rim_y": 54.829393,
+            "tangent_y": 55.518373
+          },
+          {
+            "z_mm": 15.0,
+            "rear_y": 59.57377,
+            "pocket_y": 54.517122,
+            "rim_y": 54.733105,
+            "tangent_y": 55.422084
+          },
+          {
+            "z_mm": 16.0,
+            "rear_y": 59.477481,
+            "pocket_y": 54.420833,
+            "rim_y": 54.636816,
+            "tangent_y": 55.325795
+          },
+          {
+            "z_mm": 17.0,
+            "rear_y": 59.381192,
+            "pocket_y": 54.324544,
+            "rim_y": 54.540527,
+            "tangent_y": 55.229506
+          },
+          {
+            "z_mm": 18.0,
+            "rear_y": 59.284903,
+            "pocket_y": 54.228255,
+            "rim_y": 54.444238,
+            "tangent_y": 55.133217
+          },
+          {
+            "z_mm": 19.0,
+            "rear_y": 59.188614,
+            "pocket_y": 54.131966,
+            "rim_y": 54.347949,
+            "tangent_y": 55.036928
+          },
+          {
+            "z_mm": 20.0,
+            "rear_y": 59.092325,
+            "pocket_y": 54.035677,
+            "rim_y": 54.25166,
+            "tangent_y": 54.940639
+          },
+          {
+            "z_mm": 21.0,
+            "rear_y": 58.996036,
+            "pocket_y": 53.939388,
+            "rim_y": 54.155371,
+            "tangent_y": 54.84435
+          },
+          {
+            "z_mm": 22.0,
+            "rear_y": 58.899747,
+            "pocket_y": 53.8431,
+            "rim_y": 54.059082,
+            "tangent_y": 54.748061
+          },
+          {
+            "z_mm": 23.0,
+            "rear_y": 58.803458,
+            "pocket_y": 53.746811,
+            "rim_y": 53.962793,
+            "tangent_y": 54.651772
+          }
+        ]
+      },
+      "L": {
+        "frame_sha256": "042c08ee20ed93a4a784b5f9b3bff2332b4d1729dbf16b70028831a71feb0b50",
+        "side": "L",
+        "planes_mm": {
+          "inner": 147.899997,
+          "outer": 148.949987,
+          "back_join": 144.100106
+        },
+        "z_sample_n": 111,
+        "missing_flat_count": 0,
+        "missing_flat_range_mm": null,
+        "rear": {
+          "angle_deg": -5.500002,
+          "slope": -0.09628909,
+          "intercept": 61.0181068,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "lip": {
+          "angle_deg": -5.499993,
+          "slope": -0.096288917,
+          "intercept": 56.1774383,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "throat": {
+          "angle_deg": -5.499993,
+          "slope": -0.096288917,
+          "intercept": 55.9614558,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "corner_tangent": {
+          "angle_deg": -5.499998,
+          "slope": -0.096289017,
+          "intercept": 56.8664196,
+          "max_abs_residual": 0.0,
+          "n": 111
+        },
+        "abs_angle_between_lip_and_rear_deg": 9e-06,
+        "abs_angle_between_lip_and_fold_deg": 5e-06,
+        "normal_distance_rear_to_lip_mm": {
+          "min": 4.8183791,
+          "median": 4.81838,
+          "max": 4.818381
+        },
+        "normal_distance_rear_to_lip_px": {
+          "min": 69.0001521,
+          "median": 69.0001656,
+          "max": 69.0001791
+        },
+        "normal_distance_tangent_to_lip_mm": {
+          "min": 0.6858071,
+          "median": 0.6858077,
+          "max": 0.6858082
+        },
+        "bevel_width_mm": {
+          "min": 0.2149882,
+          "median": 0.2149882,
+          "max": 0.2149882
+        },
+        "rear_join": {
+          "n": 478,
+          "max_abs_delta_mm": 1.5e-06,
+          "max_at_z_mm": 30.85,
+          "p95_abs_delta_mm": 4e-07,
+          "max_height_difference_mm": 0.0
+        },
+        "selected_rows": [
+          {
+            "z_mm": 12.0,
+            "rear_y": 59.862638,
+            "pocket_y": 54.805989,
+            "rim_y": 55.021971,
+            "tangent_y": 55.710951
+          },
+          {
+            "z_mm": 13.0,
+            "rear_y": 59.766349,
+            "pocket_y": 54.7097,
+            "rim_y": 54.925682,
+            "tangent_y": 55.614662
+          },
+          {
+            "z_mm": 14.0,
+            "rear_y": 59.67006,
+            "pocket_y": 54.613411,
+            "rim_y": 54.829393,
+            "tangent_y": 55.518373
+          },
+          {
+            "z_mm": 15.0,
+            "rear_y": 59.57377,
+            "pocket_y": 54.517122,
+            "rim_y": 54.733105,
+            "tangent_y": 55.422084
+          },
+          {
+            "z_mm": 16.0,
+            "rear_y": 59.477481,
+            "pocket_y": 54.420833,
+            "rim_y": 54.636816,
+            "tangent_y": 55.325795
+          },
+          {
+            "z_mm": 17.0,
+            "rear_y": 59.381192,
+            "pocket_y": 54.324544,
+            "rim_y": 54.540527,
+            "tangent_y": 55.229506
+          },
+          {
+            "z_mm": 18.0,
+            "rear_y": 59.284903,
+            "pocket_y": 54.228255,
+            "rim_y": 54.444238,
+            "tangent_y": 55.133217
+          },
+          {
+            "z_mm": 19.0,
+            "rear_y": 59.188614,
+            "pocket_y": 54.131966,
+            "rim_y": 54.347949,
+            "tangent_y": 55.036928
+          },
+          {
+            "z_mm": 20.0,
+            "rear_y": 59.092325,
+            "pocket_y": 54.035677,
+            "rim_y": 54.25166,
+            "tangent_y": 54.940639
+          },
+          {
+            "z_mm": 21.0,
+            "rear_y": 58.996036,
+            "pocket_y": 53.939388,
+            "rim_y": 54.155371,
+            "tangent_y": 54.84435
+          },
+          {
+            "z_mm": 22.0,
+            "rear_y": 58.899747,
+            "pocket_y": 53.8431,
+            "rim_y": 54.059082,
+            "tangent_y": 54.748061
+          },
+          {
+            "z_mm": 23.0,
+            "rear_y": 58.803458,
+            "pocket_y": 53.746811,
+            "rim_y": 53.962793,
+            "tangent_y": 54.651772
+          }
+        ]
+      }
+    }
+  },
+  "shoulder_script_sha256": "1d80682540b87bc313a40ff4076ff011c0583aa54e41011fd82bfd1d3a1f5960",
+  "target": {
+    "angle_deg": -5.5,
+    "normal_gap_mm": 4.818368458541082,
+    "lip_run_mm": 0.215
+  },
+  "limits": [
+    "Projection scale 14.3202 px/mm is calibrated, not physical measurement. The 69 px offset was used for fitting, not held out.",
+    "Angles from 111 cross-sections at Z=12..23 are atan(dY/dZ). The old rear has a kink. Flat-land and rim metrics exclude missing flat sections.",
+    "Rear join compares maximum Y from each side of X=+/-144.10 at Z=7..30.85 by 0.05 mm. It excludes the lower seal and end radii. Mesh quantization is not machining tolerance."
+  ]
+}

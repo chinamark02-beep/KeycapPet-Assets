@@ -1,0 +1,27 @@
+{
+  "preserved_E_files": 125,
+  "browser": {
+    "probe": "定位板侧沿与刻字　·　右侧最外平面内 4.90 mm　·　距前端 59.41 mm　·　距桌面 14.41 mm",
+    "model": [
+      83,
+      true
+    ],
+    "views": 22,
+    "displayTests": 132,
+    "failedImages": 0,
+    "errors": []
+  },
+  "files": {
+    "QK60HE-F.blend": "a53da57fd327ee906aed9c458c6fbc261cd36859c1dedda1203806ef857211a2",
+    "QK60HE-F.glb": "423df20b84a53d67cc756c5394c235facd79d4236ef0e2dc63d40460e8e29c43",
+    "QK60HE-F.html": "6fbcc2a77f5d0b49e2ab5ccd93d6ce07e71faf1dc93ffb6603fade7318dfe927",
+    "QK60HE-F.jpg": "db11f8040b72b9c8187253dcb3cd612649ef8df5e1a0e50632657bcba6bb8b18",
+    "QK60HE-F.step": "11e356e0c8e28e932f8b297323aa1a89181faeba143b953999b625e0ac7107b1",
+    "QK60HE-F-Color.zip": "141134532cab3bd0e403a5d56fbd303800ef328aca7d7e55abeed65deb212ba5",
+    "QK60HE-F-Return.png": "09c900f8238a5d23be16d6f2ed5f5218a4c1a89dd7bd6bc3c264d8d3349bf5b1",
+    "QK60HE-F-Latch.png": "3d548172671761fe44aadf24a96458d44962f073d0fe7d727f597654ab84a2e3",
+    "QK60HE-F-Edges.html": "82d0be531202127be21f552a288b1f1e2ee45315208c93ecdaf833faf11401d9",
+    "index.html": "6f7e584a7b17447afff093302a37241314ab4eda65d50abb574341c72b8e3c7e",
+    "latch-check.json": "eb597b586f11e255450171825d44ab7dc74f4e82cc8dc5e6b38f66bee546f1fe"
+  }
+}
