@@ -1,0 +1,36 @@
+{
+  "assemblies": [
+    {
+      "id": "kick75",
+      "name": "NuPhy Kick75 矮轴",
+      "menu": { "model": "NuPhy Kick75 矮轴", "color": "透明 PC", "keycaps": "原配键帽" },
+      "combination": "nsa-stock",
+      "keycaps": "Kick75-nSA",
+      "keyCount": 80,
+      "layout": "2d/runtime/nsa-stock/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "2d",
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off",
+          "rainbow"
+        ]
+      }
+    }
+  ]
+}
