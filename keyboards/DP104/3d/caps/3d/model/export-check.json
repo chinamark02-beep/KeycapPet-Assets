@@ -1,0 +1,20 @@
+{
+  "grey": {
+    "fileSha256": "8da54afe5c976e4d07a731d58f0559464fc0a477660535bf2c7fe28485b350c2",
+    "keyNodes": 104,
+    "embeddedPrints": 103,
+    "transforms": "3187ca7d6ef19048af8dd2c57f112a039342945eff56ace2505f15d464ddef49"
+  },
+  "silver": {
+    "fileSha256": "5eb4772b8719c45d0ad7e1ef0ec1f8a4e4075817ce1fd63898a36eab2a5dbe8d",
+    "keyNodes": 104,
+    "embeddedPrints": 103,
+    "transforms": "3187ca7d6ef19048af8dd2c57f112a039342945eff56ace2505f15d464ddef49"
+  },
+  "blue": {
+    "fileSha256": "ce38a235edbb35f7b71fb318a8b0071d0a84736cff8e5604d7d65de33205ecc2",
+    "keyNodes": 104,
+    "embeddedPrints": 103,
+    "transforms": "3187ca7d6ef19048af8dd2c57f112a039342945eff56ace2505f15d464ddef49"
+  }
+}

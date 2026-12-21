@@ -1,0 +1,235 @@
+{
+  "assemblies": [
+    {
+      "id": "dp104-blue",
+      "name": "DP104 · 波波蓝 · 原配键帽",
+      "menu": {
+        "model": "DP104",
+        "color": "波波蓝",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-blue",
+      "keycaps": "DP104-Blue",
+      "keyCount": 104,
+      "layout": "3d/builds/stock-blue/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-blue-bird",
+      "name": "DP104 · 波波蓝 · 土酱飞鸟",
+      "menu": {
+        "model": "DP104",
+        "color": "波波蓝",
+        "keycaps": "土酱飞鸟"
+      },
+      "combination": "blue-bird",
+      "keycaps": "TUT-Flying-Bird",
+      "keyCount": 104,
+      "layout": "3d/builds/blue-bird/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-blue-calkis",
+      "name": "DP104 · 波波蓝 · 可尔必思",
+      "menu": {
+        "model": "DP104",
+        "color": "波波蓝",
+        "keycaps": "可尔必思"
+      },
+      "combination": "blue-calkis",
+      "keycaps": "PBTFans-Calkis",
+      "keyCount": 104,
+      "layout": "3d/builds/blue-calkis/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-blue-skyline",
+      "name": "DP104 · 波波蓝 · 土酱天际线",
+      "menu": {
+        "model": "DP104",
+        "color": "波波蓝",
+        "keycaps": "土酱天际线"
+      },
+      "combination": "blue-skyline",
+      "keycaps": "TUT-Skyline",
+      "keyCount": 104,
+      "layout": "3d/builds/blue-skyline/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-blue-hardcourt",
+      "name": "DP104 · 波波蓝 · 土酱硬地",
+      "menu": {
+        "model": "DP104",
+        "color": "波波蓝",
+        "keycaps": "土酱硬地"
+      },
+      "combination": "blue-hardcourt",
+      "keycaps": "TUT-Hardcourt",
+      "keyCount": 104,
+      "layout": "3d/builds/blue-hardcourt/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-grey",
+      "name": "DP104 · 魔方灰 · 原配键帽",
+      "menu": {
+        "model": "DP104",
+        "color": "魔方灰",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-grey",
+      "keycaps": "DP104-Grey",
+      "keyCount": 104,
+      "layout": "3d/builds/stock-grey/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "dp104-silver",
+      "name": "DP104 · 暖暖银 · 原配键帽",
+      "menu": {
+        "model": "DP104",
+        "color": "暖暖银",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-silver",
+      "keycaps": "DP104-Silver",
+      "keyCount": 104,
+      "layout": "3d/builds/stock-silver/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

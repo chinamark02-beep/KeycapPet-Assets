@@ -1,0 +1,3771 @@
+{
+  "references": {
+    "blue": "05",
+    "silver": "17",
+    "grey": "16"
+  },
+  "projection": [
+    63.328032788500316,
+    26.794657610469265,
+    88.71360865850514,
+    -30.901440059387546,
+    60.58940248893253,
+    1169.2371318517696,
+    -0.0004488481966,
+    -0.00210807023754,
+    1
+  ],
+  "sides": 55,
+  "values": {
+    "blue": {
+      "Escape": {
+        "center": [
+          256,
+          3371
+        ],
+        "rgb": [
+          233,
+          226,
+          229
+        ],
+        "group": "pink"
+      },
+      "F1": {
+        "center": [
+          621,
+          3195
+        ],
+        "rgb": [
+          230,
+          232,
+          234
+        ],
+        "group": "alpha"
+      },
+      "F2": {
+        "center": [
+          805,
+          3108
+        ],
+        "rgb": [
+          229,
+          231,
+          233
+        ],
+        "group": "alpha"
+      },
+      "F3": {
+        "center": [
+          988,
+          3020
+        ],
+        "rgb": [
+          228,
+          230,
+          232
+        ],
+        "group": "alpha"
+      },
+      "F4": {
+        "center": [
+          1171,
+          2932
+        ],
+        "rgb": [
+          227,
+          229,
+          231
+        ],
+        "group": "alpha"
+      },
+      "F5": {
+        "center": [
+          1447,
+          2800
+        ],
+        "rgb": [
+          217,
+          221,
+          226
+        ],
+        "group": "shell"
+      },
+      "F6": {
+        "center": [
+          1630,
+          2712
+        ],
+        "rgb": [
+          216,
+          219,
+          225
+        ],
+        "group": "shell"
+      },
+      "F7": {
+        "center": [
+          1814,
+          2623
+        ],
+        "rgb": [
+          214,
+          218,
+          224
+        ],
+        "group": "shell"
+      },
+      "F8": {
+        "center": [
+          1999,
+          2535
+        ],
+        "rgb": [
+          213,
+          217,
+          223
+        ],
+        "group": "shell"
+      },
+      "F9": {
+        "center": [
+          2275,
+          2403
+        ],
+        "rgb": [
+          222,
+          226,
+          227
+        ],
+        "group": "alpha"
+      },
+      "F10": {
+        "center": [
+          2460,
+          2314
+        ],
+        "rgb": [
+          221,
+          225,
+          227
+        ],
+        "group": "alpha"
+      },
+      "F11": {
+        "center": [
+          2644,
+          2226
+        ],
+        "rgb": [
+          220,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "F12": {
+        "center": [
+          2829,
+          2137
+        ],
+        "rgb": [
+          220,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "PrintScreen": {
+        "center": [
+          3061,
+          2026
+        ],
+        "rgb": [
+          219,
+          223,
+          225
+        ],
+        "group": "alpha"
+      },
+      "ScrollLock": {
+        "center": [
+          3246,
+          1937
+        ],
+        "rgb": [
+          218,
+          223,
+          225
+        ],
+        "group": "alpha"
+      },
+      "Pause": {
+        "center": [
+          3431,
+          1848
+        ],
+        "rgb": [
+          218,
+          222,
+          225
+        ],
+        "group": "alpha"
+      },
+      "Backquote": {
+        "center": [
+          353,
+          3598
+        ],
+        "rgb": [
+          231,
+          233,
+          235
+        ],
+        "group": "alpha"
+      },
+      "Digit1": {
+        "center": [
+          537,
+          3511
+        ],
+        "rgb": [
+          230,
+          232,
+          234
+        ],
+        "group": "alpha"
+      },
+      "Digit2": {
+        "center": [
+          720,
+          3423
+        ],
+        "rgb": [
+          229,
+          232,
+          233
+        ],
+        "group": "alpha"
+      },
+      "Digit3": {
+        "center": [
+          904,
+          3335
+        ],
+        "rgb": [
+          228,
+          231,
+          232
+        ],
+        "group": "alpha"
+      },
+      "Digit4": {
+        "center": [
+          1087,
+          3247
+        ],
+        "rgb": [
+          227,
+          230,
+          231
+        ],
+        "group": "alpha"
+      },
+      "Digit5": {
+        "center": [
+          1271,
+          3159
+        ],
+        "rgb": [
+          226,
+          229,
+          230
+        ],
+        "group": "alpha"
+      },
+      "Digit6": {
+        "center": [
+          1455,
+          3071
+        ],
+        "rgb": [
+          225,
+          228,
+          230
+        ],
+        "group": "alpha"
+      },
+      "Digit7": {
+        "center": [
+          1640,
+          2983
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "Digit8": {
+        "center": [
+          1824,
+          2894
+        ],
+        "rgb": [
+          223,
+          227,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Digit9": {
+        "center": [
+          2009,
+          2806
+        ],
+        "rgb": [
+          223,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Digit0": {
+        "center": [
+          2194,
+          2718
+        ],
+        "rgb": [
+          222,
+          226,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Minus": {
+        "center": [
+          2378,
+          2629
+        ],
+        "rgb": [
+          221,
+          225,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Equal": {
+        "center": [
+          2564,
+          2540
+        ],
+        "rgb": [
+          220,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Backspace": {
+        "center": [
+          2842,
+          2407
+        ],
+        "rgb": [
+          219,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Tab": {
+        "center": [
+          477,
+          3760
+        ],
+        "rgb": [
+          226,
+          228,
+          231
+        ],
+        "group": "shell"
+      },
+      "KeyQ": {
+        "center": [
+          707,
+          3650
+        ],
+        "rgb": [
+          230,
+          232,
+          234
+        ],
+        "group": "alpha"
+      },
+      "KeyW": {
+        "center": [
+          891,
+          3562
+        ],
+        "rgb": [
+          229,
+          232,
+          233
+        ],
+        "group": "alpha"
+      },
+      "KeyE": {
+        "center": [
+          1075,
+          3474
+        ],
+        "rgb": [
+          228,
+          231,
+          232
+        ],
+        "group": "alpha"
+      },
+      "KeyR": {
+        "center": [
+          1260,
+          3386
+        ],
+        "rgb": [
+          227,
+          230,
+          231
+        ],
+        "group": "alpha"
+      },
+      "KeyT": {
+        "center": [
+          1444,
+          3297
+        ],
+        "rgb": [
+          227,
+          229,
+          231
+        ],
+        "group": "alpha"
+      },
+      "KeyY": {
+        "center": [
+          1629,
+          3209
+        ],
+        "rgb": [
+          226,
+          229,
+          230
+        ],
+        "group": "alpha"
+      },
+      "KeyU": {
+        "center": [
+          1813,
+          3121
+        ],
+        "rgb": [
+          225,
+          228,
+          229
+        ],
+        "group": "alpha"
+      },
+      "KeyI": {
+        "center": [
+          1998,
+          3032
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "KeyO": {
+        "center": [
+          2184,
+          2944
+        ],
+        "rgb": [
+          223,
+          227,
+          228
+        ],
+        "group": "alpha"
+      },
+      "KeyP": {
+        "center": [
+          2369,
+          2855
+        ],
+        "rgb": [
+          222,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "BracketLeft": {
+        "center": [
+          2554,
+          2767
+        ],
+        "rgb": [
+          222,
+          226,
+          227
+        ],
+        "group": "alpha"
+      },
+      "BracketRight": {
+        "center": [
+          2740,
+          2678
+        ],
+        "rgb": [
+          221,
+          225,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Backslash": {
+        "center": [
+          2972,
+          2567
+        ],
+        "rgb": [
+          221,
+          225,
+          227
+        ],
+        "group": "alpha"
+      },
+      "CapsLock": {
+        "center": [
+          579,
+          3932
+        ],
+        "rgb": [
+          225,
+          227,
+          231
+        ],
+        "group": "shell"
+      },
+      "KeyA": {
+        "center": [
+          833,
+          3812
+        ],
+        "rgb": [
+          230,
+          233,
+          234
+        ],
+        "group": "alpha"
+      },
+      "KeyS": {
+        "center": [
+          1017,
+          3723
+        ],
+        "rgb": [
+          229,
+          232,
+          233
+        ],
+        "group": "alpha"
+      },
+      "KeyD": {
+        "center": [
+          1202,
+          3635
+        ],
+        "rgb": [
+          228,
+          231,
+          232
+        ],
+        "group": "alpha"
+      },
+      "KeyF": {
+        "center": [
+          1386,
+          3547
+        ],
+        "rgb": [
+          228,
+          230,
+          232
+        ],
+        "group": "alpha"
+      },
+      "KeyG": {
+        "center": [
+          1571,
+          3459
+        ],
+        "rgb": [
+          227,
+          229,
+          231
+        ],
+        "group": "alpha"
+      },
+      "KeyH": {
+        "center": [
+          1756,
+          3370
+        ],
+        "rgb": [
+          226,
+          229,
+          230
+        ],
+        "group": "alpha"
+      },
+      "KeyJ": {
+        "center": [
+          1942,
+          3282
+        ],
+        "rgb": [
+          225,
+          228,
+          230
+        ],
+        "group": "alpha"
+      },
+      "KeyK": {
+        "center": [
+          2127,
+          3193
+        ],
+        "rgb": [
+          224,
+          228,
+          229
+        ],
+        "group": "alpha"
+      },
+      "KeyL": {
+        "center": [
+          2313,
+          3105
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "Semicolon": {
+        "center": [
+          2498,
+          3016
+        ],
+        "rgb": [
+          223,
+          227,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Quote": {
+        "center": [
+          2684,
+          2927
+        ],
+        "rgb": [
+          222,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Enter": {
+        "center": [
+          2987,
+          2783
+        ],
+        "rgb": [
+          223,
+          213,
+          218
+        ],
+        "group": "pink"
+      },
+      "ShiftLeft": {
+        "center": [
+          705,
+          4095
+        ],
+        "rgb": [
+          225,
+          227,
+          231
+        ],
+        "group": "shell"
+      },
+      "KeyZ": {
+        "center": [
+          1005,
+          3952
+        ],
+        "rgb": [
+          229,
+          232,
+          233
+        ],
+        "group": "alpha"
+      },
+      "KeyX": {
+        "center": [
+          1190,
+          3864
+        ],
+        "rgb": [
+          228,
+          231,
+          232
+        ],
+        "group": "alpha"
+      },
+      "KeyC": {
+        "center": [
+          1375,
+          3775
+        ],
+        "rgb": [
+          228,
+          230,
+          232
+        ],
+        "group": "alpha"
+      },
+      "KeyV": {
+        "center": [
+          1560,
+          3687
+        ],
+        "rgb": [
+          227,
+          230,
+          231
+        ],
+        "group": "alpha"
+      },
+      "KeyB": {
+        "center": [
+          1746,
+          3599
+        ],
+        "rgb": [
+          226,
+          229,
+          230
+        ],
+        "group": "alpha"
+      },
+      "KeyN": {
+        "center": [
+          1931,
+          3510
+        ],
+        "rgb": [
+          225,
+          228,
+          229
+        ],
+        "group": "alpha"
+      },
+      "KeyM": {
+        "center": [
+          2117,
+          3421
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "Comma": {
+        "center": [
+          2303,
+          3333
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "Period": {
+        "center": [
+          2489,
+          3244
+        ],
+        "rgb": [
+          223,
+          227,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Slash": {
+        "center": [
+          2675,
+          3155
+        ],
+        "rgb": [
+          222,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "ShiftRight": {
+        "center": [
+          3025,
+          2988
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "ControlLeft": {
+        "center": [
+          692,
+          4325
+        ],
+        "rgb": [
+          227,
+          229,
+          233
+        ],
+        "group": "shell"
+      },
+      "MetaLeft": {
+        "center": [
+          923,
+          4214
+        ],
+        "rgb": [
+          226,
+          228,
+          232
+        ],
+        "group": "shell"
+      },
+      "AltLeft": {
+        "center": [
+          1155,
+          4104
+        ],
+        "rgb": [
+          225,
+          227,
+          231
+        ],
+        "group": "shell"
+      },
+      "Space": {
+        "center": [
+          1851,
+          3772
+        ],
+        "rgb": [
+          230,
+          223,
+          226
+        ],
+        "group": "pink"
+      },
+      "AltRight": {
+        "center": [
+          2549,
+          3439
+        ],
+        "rgb": [
+          225,
+          228,
+          230
+        ],
+        "group": "alpha"
+      },
+      "MetaRight": {
+        "center": [
+          2783,
+          3328
+        ],
+        "rgb": [
+          224,
+          228,
+          229
+        ],
+        "group": "alpha"
+      },
+      "ContextMenu": {
+        "center": [
+          3017,
+          3217
+        ],
+        "rgb": [
+          224,
+          227,
+          229
+        ],
+        "group": "alpha"
+      },
+      "ControlRight": {
+        "center": [
+          3250,
+          3105
+        ],
+        "rgb": [
+          223,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "Insert": {
+        "center": [
+          3166,
+          2252
+        ],
+        "rgb": [
+          217,
+          222,
+          225
+        ],
+        "group": "alpha"
+      },
+      "Home": {
+        "center": [
+          3352,
+          2163
+        ],
+        "rgb": [
+          217,
+          222,
+          225
+        ],
+        "group": "alpha"
+      },
+      "PageUp": {
+        "center": [
+          3538,
+          2074
+        ],
+        "rgb": [
+          217,
+          222,
+          225
+        ],
+        "group": "alpha"
+      },
+      "Delete": {
+        "center": [
+          3251,
+          2433
+        ],
+        "rgb": [
+          219,
+          223,
+          226
+        ],
+        "group": "alpha"
+      },
+      "End": {
+        "center": [
+          3438,
+          2344
+        ],
+        "rgb": [
+          219,
+          223,
+          226
+        ],
+        "group": "alpha"
+      },
+      "PageDown": {
+        "center": [
+          3624,
+          2255
+        ],
+        "rgb": [
+          218,
+          223,
+          225
+        ],
+        "group": "alpha"
+      },
+      "ArrowUp": {
+        "center": [
+          3609,
+          2709
+        ],
+        "rgb": [
+          210,
+          214,
+          221
+        ],
+        "group": "shell"
+      },
+      "ArrowLeft": {
+        "center": [
+          3508,
+          2983
+        ],
+        "rgb": [
+          210,
+          214,
+          221
+        ],
+        "group": "shell"
+      },
+      "ArrowDown": {
+        "center": [
+          3696,
+          2893
+        ],
+        "rgb": [
+          209,
+          214,
+          221
+        ],
+        "group": "shell"
+      },
+      "ArrowRight": {
+        "center": [
+          3883,
+          2804
+        ],
+        "rgb": [
+          208,
+          213,
+          221
+        ],
+        "group": "shell"
+      },
+      "NumLock": {
+        "center": [
+          3771,
+          1962
+        ],
+        "rgb": [
+          204,
+          209,
+          218
+        ],
+        "group": "shell"
+      },
+      "NumpadDivide": {
+        "center": [
+          3957,
+          1873
+        ],
+        "rgb": [
+          206,
+          211,
+          219
+        ],
+        "group": "shell"
+      },
+      "NumpadMultiply": {
+        "center": [
+          4144,
+          1784
+        ],
+        "rgb": [
+          205,
+          211,
+          220
+        ],
+        "group": "shell"
+      },
+      "NumpadSubtract": {
+        "center": [
+          4331,
+          1695
+        ],
+        "rgb": [
+          206,
+          212,
+          220
+        ],
+        "group": "shell"
+      },
+      "Numpad7": {
+        "center": [
+          3857,
+          2144
+        ],
+        "rgb": [
+          218,
+          223,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Numpad8": {
+        "center": [
+          4044,
+          2054
+        ],
+        "rgb": [
+          218,
+          223,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Numpad9": {
+        "center": [
+          4231,
+          1965
+        ],
+        "rgb": [
+          218,
+          223,
+          226
+        ],
+        "group": "alpha"
+      },
+      "NumpadAdd": {
+        "center": [
+          4462,
+          1966
+        ],
+        "rgb": [
+          219,
+          223,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Numpad4": {
+        "center": [
+          3944,
+          2326
+        ],
+        "rgb": [
+          219,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Numpad5": {
+        "center": [
+          4131,
+          2236
+        ],
+        "rgb": [
+          219,
+          224,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Numpad6": {
+        "center": [
+          4319,
+          2147
+        ],
+        "rgb": [
+          219,
+          224,
+          227
+        ],
+        "group": "alpha"
+      },
+      "Numpad1": {
+        "center": [
+          4031,
+          2508
+        ],
+        "rgb": [
+          219,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Numpad2": {
+        "center": [
+          4219,
+          2419
+        ],
+        "rgb": [
+          219,
+          224,
+          226
+        ],
+        "group": "alpha"
+      },
+      "Numpad3": {
+        "center": [
+          4407,
+          2329
+        ],
+        "rgb": [
+          219,
+          224,
+          227
+        ],
+        "group": "alpha"
+      },
+      "NumpadEnter": {
+        "center": [
+          4639,
+          2331
+        ],
+        "rgb": [
+          224,
+          213,
+          219
+        ],
+        "group": "pink"
+      },
+      "Numpad0": {
+        "center": [
+          4212,
+          2647
+        ],
+        "rgb": [
+          222,
+          226,
+          228
+        ],
+        "group": "alpha"
+      },
+      "NumpadDecimal": {
+        "center": [
+          4495,
+          2512
+        ],
+        "rgb": [
+          219,
+          223,
+          226
+        ],
+        "group": "alpha"
+      }
+    },
+    "silver": {
+      "Escape": {
+        "center": [
+          256,
+          3371
+        ],
+        "rgb": [
+          228,
+          195,
+          138
+        ],
+        "group": "tan"
+      },
+      "F1": {
+        "center": [
+          621,
+          3195
+        ],
+        "rgb": [
+          226,
+          225,
+          224
+        ],
+        "group": "alpha"
+      },
+      "F2": {
+        "center": [
+          805,
+          3108
+        ],
+        "rgb": [
+          224,
+          223,
+          222
+        ],
+        "group": "alpha"
+      },
+      "F3": {
+        "center": [
+          988,
+          3020
+        ],
+        "rgb": [
+          222,
+          221,
+          220
+        ],
+        "group": "alpha"
+      },
+      "F4": {
+        "center": [
+          1171,
+          2932
+        ],
+        "rgb": [
+          220,
+          219,
+          218
+        ],
+        "group": "alpha"
+      },
+      "F5": {
+        "center": [
+          1447,
+          2800
+        ],
+        "rgb": [
+          218,
+          217,
+          216
+        ],
+        "group": "alpha"
+      },
+      "F6": {
+        "center": [
+          1630,
+          2712
+        ],
+        "rgb": [
+          216,
+          215,
+          214
+        ],
+        "group": "alpha"
+      },
+      "F7": {
+        "center": [
+          1814,
+          2623
+        ],
+        "rgb": [
+          215,
+          214,
+          213
+        ],
+        "group": "alpha"
+      },
+      "F8": {
+        "center": [
+          1999,
+          2535
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "F9": {
+        "center": [
+          2275,
+          2403
+        ],
+        "rgb": [
+          212,
+          210,
+          210
+        ],
+        "group": "alpha"
+      },
+      "F10": {
+        "center": [
+          2460,
+          2314
+        ],
+        "rgb": [
+          210,
+          209,
+          208
+        ],
+        "group": "alpha"
+      },
+      "F11": {
+        "center": [
+          2644,
+          2226
+        ],
+        "rgb": [
+          209,
+          208,
+          207
+        ],
+        "group": "alpha"
+      },
+      "F12": {
+        "center": [
+          2829,
+          2137
+        ],
+        "rgb": [
+          208,
+          206,
+          206
+        ],
+        "group": "alpha"
+      },
+      "PrintScreen": {
+        "center": [
+          3061,
+          2026
+        ],
+        "rgb": [
+          206,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "ScrollLock": {
+        "center": [
+          3246,
+          1937
+        ],
+        "rgb": [
+          205,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Pause": {
+        "center": [
+          3431,
+          1848
+        ],
+        "rgb": [
+          205,
+          203,
+          203
+        ],
+        "group": "alpha"
+      },
+      "Backquote": {
+        "center": [
+          353,
+          3598
+        ],
+        "rgb": [
+          199,
+          189,
+          179
+        ],
+        "group": "shell"
+      },
+      "Digit1": {
+        "center": [
+          537,
+          3511
+        ],
+        "rgb": [
+          226,
+          225,
+          224
+        ],
+        "group": "alpha"
+      },
+      "Digit2": {
+        "center": [
+          720,
+          3423
+        ],
+        "rgb": [
+          224,
+          223,
+          222
+        ],
+        "group": "alpha"
+      },
+      "Digit3": {
+        "center": [
+          904,
+          3335
+        ],
+        "rgb": [
+          222,
+          221,
+          220
+        ],
+        "group": "alpha"
+      },
+      "Digit4": {
+        "center": [
+          1087,
+          3247
+        ],
+        "rgb": [
+          220,
+          219,
+          218
+        ],
+        "group": "alpha"
+      },
+      "Digit5": {
+        "center": [
+          1271,
+          3159
+        ],
+        "rgb": [
+          219,
+          218,
+          217
+        ],
+        "group": "alpha"
+      },
+      "Digit6": {
+        "center": [
+          1455,
+          3071
+        ],
+        "rgb": [
+          217,
+          216,
+          215
+        ],
+        "group": "alpha"
+      },
+      "Digit7": {
+        "center": [
+          1640,
+          2983
+        ],
+        "rgb": [
+          216,
+          215,
+          214
+        ],
+        "group": "alpha"
+      },
+      "Digit8": {
+        "center": [
+          1824,
+          2894
+        ],
+        "rgb": [
+          214,
+          213,
+          212
+        ],
+        "group": "alpha"
+      },
+      "Digit9": {
+        "center": [
+          2009,
+          2806
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "Digit0": {
+        "center": [
+          2194,
+          2718
+        ],
+        "rgb": [
+          212,
+          211,
+          210
+        ],
+        "group": "alpha"
+      },
+      "Minus": {
+        "center": [
+          2378,
+          2629
+        ],
+        "rgb": [
+          210,
+          209,
+          208
+        ],
+        "group": "alpha"
+      },
+      "Equal": {
+        "center": [
+          2564,
+          2540
+        ],
+        "rgb": [
+          209,
+          208,
+          207
+        ],
+        "group": "alpha"
+      },
+      "Backspace": {
+        "center": [
+          2842,
+          2407
+        ],
+        "rgb": [
+          208,
+          206,
+          206
+        ],
+        "group": "alpha"
+      },
+      "Tab": {
+        "center": [
+          477,
+          3760
+        ],
+        "rgb": [
+          197,
+          187,
+          176
+        ],
+        "group": "shell"
+      },
+      "KeyQ": {
+        "center": [
+          707,
+          3650
+        ],
+        "rgb": [
+          225,
+          224,
+          223
+        ],
+        "group": "alpha"
+      },
+      "KeyW": {
+        "center": [
+          891,
+          3562
+        ],
+        "rgb": [
+          223,
+          223,
+          222
+        ],
+        "group": "alpha"
+      },
+      "KeyE": {
+        "center": [
+          1075,
+          3474
+        ],
+        "rgb": [
+          222,
+          221,
+          220
+        ],
+        "group": "alpha"
+      },
+      "KeyR": {
+        "center": [
+          1260,
+          3386
+        ],
+        "rgb": [
+          220,
+          219,
+          218
+        ],
+        "group": "alpha"
+      },
+      "KeyT": {
+        "center": [
+          1444,
+          3297
+        ],
+        "rgb": [
+          219,
+          218,
+          217
+        ],
+        "group": "alpha"
+      },
+      "KeyY": {
+        "center": [
+          1629,
+          3209
+        ],
+        "rgb": [
+          218,
+          216,
+          216
+        ],
+        "group": "alpha"
+      },
+      "KeyU": {
+        "center": [
+          1813,
+          3121
+        ],
+        "rgb": [
+          216,
+          215,
+          214
+        ],
+        "group": "alpha"
+      },
+      "KeyI": {
+        "center": [
+          1998,
+          3032
+        ],
+        "rgb": [
+          215,
+          214,
+          213
+        ],
+        "group": "alpha"
+      },
+      "KeyO": {
+        "center": [
+          2184,
+          2944
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "KeyP": {
+        "center": [
+          2369,
+          2855
+        ],
+        "rgb": [
+          212,
+          211,
+          210
+        ],
+        "group": "alpha"
+      },
+      "BracketLeft": {
+        "center": [
+          2554,
+          2767
+        ],
+        "rgb": [
+          211,
+          210,
+          209
+        ],
+        "group": "alpha"
+      },
+      "BracketRight": {
+        "center": [
+          2740,
+          2678
+        ],
+        "rgb": [
+          210,
+          209,
+          208
+        ],
+        "group": "alpha"
+      },
+      "Backslash": {
+        "center": [
+          2972,
+          2567
+        ],
+        "rgb": [
+          209,
+          208,
+          207
+        ],
+        "group": "alpha"
+      },
+      "CapsLock": {
+        "center": [
+          579,
+          3932
+        ],
+        "rgb": [
+          202,
+          194,
+          185
+        ],
+        "group": "shell"
+      },
+      "KeyA": {
+        "center": [
+          833,
+          3812
+        ],
+        "rgb": [
+          225,
+          224,
+          224
+        ],
+        "group": "alpha"
+      },
+      "KeyS": {
+        "center": [
+          1017,
+          3723
+        ],
+        "rgb": [
+          224,
+          223,
+          222
+        ],
+        "group": "alpha"
+      },
+      "KeyD": {
+        "center": [
+          1202,
+          3635
+        ],
+        "rgb": [
+          222,
+          221,
+          220
+        ],
+        "group": "alpha"
+      },
+      "KeyF": {
+        "center": [
+          1386,
+          3547
+        ],
+        "rgb": [
+          221,
+          220,
+          219
+        ],
+        "group": "alpha"
+      },
+      "KeyG": {
+        "center": [
+          1571,
+          3459
+        ],
+        "rgb": [
+          219,
+          218,
+          217
+        ],
+        "group": "alpha"
+      },
+      "KeyH": {
+        "center": [
+          1756,
+          3370
+        ],
+        "rgb": [
+          218,
+          217,
+          216
+        ],
+        "group": "alpha"
+      },
+      "KeyJ": {
+        "center": [
+          1942,
+          3282
+        ],
+        "rgb": [
+          216,
+          215,
+          214
+        ],
+        "group": "alpha"
+      },
+      "KeyK": {
+        "center": [
+          2127,
+          3193
+        ],
+        "rgb": [
+          215,
+          214,
+          213
+        ],
+        "group": "alpha"
+      },
+      "KeyL": {
+        "center": [
+          2313,
+          3105
+        ],
+        "rgb": [
+          214,
+          213,
+          212
+        ],
+        "group": "alpha"
+      },
+      "Semicolon": {
+        "center": [
+          2498,
+          3016
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "Quote": {
+        "center": [
+          2684,
+          2927
+        ],
+        "rgb": [
+          212,
+          211,
+          210
+        ],
+        "group": "alpha"
+      },
+      "Enter": {
+        "center": [
+          2987,
+          2783
+        ],
+        "rgb": [
+          217,
+          170,
+          103
+        ],
+        "group": "tan"
+      },
+      "ShiftLeft": {
+        "center": [
+          705,
+          4095
+        ],
+        "rgb": [
+          196,
+          186,
+          174
+        ],
+        "group": "shell"
+      },
+      "KeyZ": {
+        "center": [
+          1005,
+          3952
+        ],
+        "rgb": [
+          224,
+          223,
+          222
+        ],
+        "group": "alpha"
+      },
+      "KeyX": {
+        "center": [
+          1190,
+          3864
+        ],
+        "rgb": [
+          222,
+          221,
+          221
+        ],
+        "group": "alpha"
+      },
+      "KeyC": {
+        "center": [
+          1375,
+          3775
+        ],
+        "rgb": [
+          221,
+          220,
+          219
+        ],
+        "group": "alpha"
+      },
+      "KeyV": {
+        "center": [
+          1560,
+          3687
+        ],
+        "rgb": [
+          219,
+          218,
+          217
+        ],
+        "group": "alpha"
+      },
+      "KeyB": {
+        "center": [
+          1746,
+          3599
+        ],
+        "rgb": [
+          218,
+          217,
+          216
+        ],
+        "group": "alpha"
+      },
+      "KeyN": {
+        "center": [
+          1931,
+          3510
+        ],
+        "rgb": [
+          216,
+          215,
+          214
+        ],
+        "group": "alpha"
+      },
+      "KeyM": {
+        "center": [
+          2117,
+          3421
+        ],
+        "rgb": [
+          215,
+          214,
+          213
+        ],
+        "group": "alpha"
+      },
+      "Comma": {
+        "center": [
+          2303,
+          3333
+        ],
+        "rgb": [
+          214,
+          213,
+          212
+        ],
+        "group": "alpha"
+      },
+      "Period": {
+        "center": [
+          2489,
+          3244
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "Slash": {
+        "center": [
+          2675,
+          3155
+        ],
+        "rgb": [
+          211,
+          210,
+          209
+        ],
+        "group": "alpha"
+      },
+      "ShiftRight": {
+        "center": [
+          3025,
+          2988
+        ],
+        "rgb": [
+          214,
+          213,
+          212
+        ],
+        "group": "alpha"
+      },
+      "ControlLeft": {
+        "center": [
+          692,
+          4325
+        ],
+        "rgb": [
+          204,
+          196,
+          187
+        ],
+        "group": "shell"
+      },
+      "MetaLeft": {
+        "center": [
+          923,
+          4214
+        ],
+        "rgb": [
+          198,
+          188,
+          178
+        ],
+        "group": "shell"
+      },
+      "AltLeft": {
+        "center": [
+          1155,
+          4104
+        ],
+        "rgb": [
+          193,
+          182,
+          170
+        ],
+        "group": "shell"
+      },
+      "Space": {
+        "center": [
+          1851,
+          3772
+        ],
+        "rgb": [
+          219,
+          218,
+          217
+        ],
+        "group": "alpha"
+      },
+      "AltRight": {
+        "center": [
+          2549,
+          3439
+        ],
+        "rgb": [
+          215,
+          214,
+          214
+        ],
+        "group": "alpha"
+      },
+      "MetaRight": {
+        "center": [
+          2783,
+          3328
+        ],
+        "rgb": [
+          214,
+          213,
+          213
+        ],
+        "group": "alpha"
+      },
+      "ContextMenu": {
+        "center": [
+          3017,
+          3217
+        ],
+        "rgb": [
+          213,
+          212,
+          211
+        ],
+        "group": "alpha"
+      },
+      "ControlRight": {
+        "center": [
+          3250,
+          3105
+        ],
+        "rgb": [
+          212,
+          210,
+          210
+        ],
+        "group": "alpha"
+      },
+      "Insert": {
+        "center": [
+          3166,
+          2252
+        ],
+        "rgb": [
+          204,
+          203,
+          202
+        ],
+        "group": "alpha"
+      },
+      "Home": {
+        "center": [
+          3352,
+          2163
+        ],
+        "rgb": [
+          204,
+          202,
+          202
+        ],
+        "group": "alpha"
+      },
+      "PageUp": {
+        "center": [
+          3538,
+          2074
+        ],
+        "rgb": [
+          203,
+          201,
+          201
+        ],
+        "group": "alpha"
+      },
+      "Delete": {
+        "center": [
+          3251,
+          2433
+        ],
+        "rgb": [
+          205,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "End": {
+        "center": [
+          3438,
+          2344
+        ],
+        "rgb": [
+          205,
+          204,
+          203
+        ],
+        "group": "alpha"
+      },
+      "PageDown": {
+        "center": [
+          3624,
+          2255
+        ],
+        "rgb": [
+          204,
+          202,
+          202
+        ],
+        "group": "alpha"
+      },
+      "ArrowUp": {
+        "center": [
+          3609,
+          2709
+        ],
+        "rgb": [
+          147,
+          131,
+          116
+        ],
+        "group": "shell"
+      },
+      "ArrowLeft": {
+        "center": [
+          3508,
+          2983
+        ],
+        "rgb": [
+          146,
+          130,
+          115
+        ],
+        "group": "shell"
+      },
+      "ArrowDown": {
+        "center": [
+          3696,
+          2893
+        ],
+        "rgb": [
+          144,
+          128,
+          113
+        ],
+        "group": "shell"
+      },
+      "ArrowRight": {
+        "center": [
+          3883,
+          2804
+        ],
+        "rgb": [
+          142,
+          126,
+          111
+        ],
+        "group": "shell"
+      },
+      "NumLock": {
+        "center": [
+          3771,
+          1962
+        ],
+        "rgb": [
+          148,
+          132,
+          116
+        ],
+        "group": "shell"
+      },
+      "NumpadDivide": {
+        "center": [
+          3957,
+          1873
+        ],
+        "rgb": [
+          145,
+          129,
+          111
+        ],
+        "group": "shell"
+      },
+      "NumpadMultiply": {
+        "center": [
+          4144,
+          1784
+        ],
+        "rgb": [
+          145,
+          129,
+          111
+        ],
+        "group": "shell"
+      },
+      "NumpadSubtract": {
+        "center": [
+          4331,
+          1695
+        ],
+        "rgb": [
+          141,
+          125,
+          109
+        ],
+        "group": "shell"
+      },
+      "Numpad7": {
+        "center": [
+          3857,
+          2144
+        ],
+        "rgb": [
+          204,
+          202,
+          202
+        ],
+        "group": "alpha"
+      },
+      "Numpad8": {
+        "center": [
+          4044,
+          2054
+        ],
+        "rgb": [
+          203,
+          202,
+          202
+        ],
+        "group": "alpha"
+      },
+      "Numpad9": {
+        "center": [
+          4231,
+          1965
+        ],
+        "rgb": [
+          203,
+          202,
+          202
+        ],
+        "group": "alpha"
+      },
+      "NumpadAdd": {
+        "center": [
+          4462,
+          1966
+        ],
+        "rgb": [
+          204,
+          203,
+          203
+        ],
+        "group": "alpha"
+      },
+      "Numpad4": {
+        "center": [
+          3944,
+          2326
+        ],
+        "rgb": [
+          205,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Numpad5": {
+        "center": [
+          4131,
+          2236
+        ],
+        "rgb": [
+          205,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Numpad6": {
+        "center": [
+          4319,
+          2147
+        ],
+        "rgb": [
+          205,
+          203,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Numpad1": {
+        "center": [
+          4031,
+          2508
+        ],
+        "rgb": [
+          205,
+          204,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Numpad2": {
+        "center": [
+          4219,
+          2419
+        ],
+        "rgb": [
+          205,
+          203,
+          204
+        ],
+        "group": "alpha"
+      },
+      "Numpad3": {
+        "center": [
+          4407,
+          2329
+        ],
+        "rgb": [
+          204,
+          203,
+          204
+        ],
+        "group": "alpha"
+      },
+      "NumpadEnter": {
+        "center": [
+          4639,
+          2331
+        ],
+        "rgb": [
+          201,
+          138,
+          68
+        ],
+        "group": "tan"
+      },
+      "Numpad0": {
+        "center": [
+          4212,
+          2647
+        ],
+        "rgb": [
+          209,
+          208,
+          208
+        ],
+        "group": "alpha"
+      },
+      "NumpadDecimal": {
+        "center": [
+          4495,
+          2512
+        ],
+        "rgb": [
+          203,
+          202,
+          202
+        ],
+        "group": "alpha"
+      }
+    },
+    "grey": {
+      "Escape": {
+        "center": [
+          256,
+          3371
+        ],
+        "rgb": [
+          225,
+          54,
+          48
+        ],
+        "group": "red"
+      },
+      "F1": {
+        "center": [
+          621,
+          3195
+        ],
+        "rgb": [
+          174,
+          173,
+          171
+        ],
+        "group": "alpha"
+      },
+      "F2": {
+        "center": [
+          805,
+          3108
+        ],
+        "rgb": [
+          172,
+          171,
+          169
+        ],
+        "group": "alpha"
+      },
+      "F3": {
+        "center": [
+          988,
+          3020
+        ],
+        "rgb": [
+          168,
+          167,
+          165
+        ],
+        "group": "alpha"
+      },
+      "F4": {
+        "center": [
+          1171,
+          2932
+        ],
+        "rgb": [
+          164,
+          163,
+          160
+        ],
+        "group": "alpha"
+      },
+      "F5": {
+        "center": [
+          1447,
+          2800
+        ],
+        "rgb": [
+          125,
+          122,
+          129
+        ],
+        "group": "shell"
+      },
+      "F6": {
+        "center": [
+          1630,
+          2712
+        ],
+        "rgb": [
+          122,
+          119,
+          126
+        ],
+        "group": "shell"
+      },
+      "F7": {
+        "center": [
+          1814,
+          2623
+        ],
+        "rgb": [
+          118,
+          115,
+          122
+        ],
+        "group": "shell"
+      },
+      "F8": {
+        "center": [
+          1999,
+          2535
+        ],
+        "rgb": [
+          116,
+          114,
+          121
+        ],
+        "group": "shell"
+      },
+      "F9": {
+        "center": [
+          2275,
+          2403
+        ],
+        "rgb": [
+          147,
+          145,
+          144
+        ],
+        "group": "alpha"
+      },
+      "F10": {
+        "center": [
+          2460,
+          2314
+        ],
+        "rgb": [
+          146,
+          144,
+          143
+        ],
+        "group": "alpha"
+      },
+      "F11": {
+        "center": [
+          2644,
+          2226
+        ],
+        "rgb": [
+          142,
+          141,
+          139
+        ],
+        "group": "alpha"
+      },
+      "F12": {
+        "center": [
+          2829,
+          2137
+        ],
+        "rgb": [
+          141,
+          139,
+          138
+        ],
+        "group": "alpha"
+      },
+      "PrintScreen": {
+        "center": [
+          3061,
+          2026
+        ],
+        "rgb": [
+          103,
+          101,
+          109
+        ],
+        "group": "shell"
+      },
+      "ScrollLock": {
+        "center": [
+          3246,
+          1937
+        ],
+        "rgb": [
+          101,
+          100,
+          107
+        ],
+        "group": "shell"
+      },
+      "Pause": {
+        "center": [
+          3431,
+          1848
+        ],
+        "rgb": [
+          100,
+          98,
+          106
+        ],
+        "group": "shell"
+      },
+      "Backquote": {
+        "center": [
+          353,
+          3598
+        ],
+        "rgb": [
+          180,
+          179,
+          177
+        ],
+        "group": "alpha"
+      },
+      "Digit1": {
+        "center": [
+          537,
+          3511
+        ],
+        "rgb": [
+          176,
+          175,
+          173
+        ],
+        "group": "alpha"
+      },
+      "Digit2": {
+        "center": [
+          720,
+          3423
+        ],
+        "rgb": [
+          174,
+          173,
+          171
+        ],
+        "group": "alpha"
+      },
+      "Digit3": {
+        "center": [
+          904,
+          3335
+        ],
+        "rgb": [
+          170,
+          169,
+          167
+        ],
+        "group": "alpha"
+      },
+      "Digit4": {
+        "center": [
+          1087,
+          3247
+        ],
+        "rgb": [
+          165,
+          164,
+          162
+        ],
+        "group": "alpha"
+      },
+      "Digit5": {
+        "center": [
+          1271,
+          3159
+        ],
+        "rgb": [
+          162,
+          161,
+          159
+        ],
+        "group": "alpha"
+      },
+      "Digit6": {
+        "center": [
+          1455,
+          3071
+        ],
+        "rgb": [
+          156,
+          155,
+          153
+        ],
+        "group": "alpha"
+      },
+      "Digit7": {
+        "center": [
+          1640,
+          2983
+        ],
+        "rgb": [
+          157,
+          155,
+          153
+        ],
+        "group": "alpha"
+      },
+      "Digit8": {
+        "center": [
+          1824,
+          2894
+        ],
+        "rgb": [
+          152,
+          151,
+          149
+        ],
+        "group": "alpha"
+      },
+      "Digit9": {
+        "center": [
+          2009,
+          2806
+        ],
+        "rgb": [
+          148,
+          147,
+          145
+        ],
+        "group": "alpha"
+      },
+      "Digit0": {
+        "center": [
+          2194,
+          2718
+        ],
+        "rgb": [
+          145,
+          144,
+          142
+        ],
+        "group": "alpha"
+      },
+      "Minus": {
+        "center": [
+          2378,
+          2629
+        ],
+        "rgb": [
+          143,
+          141,
+          140
+        ],
+        "group": "alpha"
+      },
+      "Equal": {
+        "center": [
+          2564,
+          2540
+        ],
+        "rgb": [
+          141,
+          139,
+          138
+        ],
+        "group": "alpha"
+      },
+      "Backspace": {
+        "center": [
+          2842,
+          2407
+        ],
+        "rgb": [
+          107,
+          105,
+          113
+        ],
+        "group": "shell"
+      },
+      "Tab": {
+        "center": [
+          477,
+          3760
+        ],
+        "rgb": [
+          152,
+          150,
+          155
+        ],
+        "group": "shell"
+      },
+      "KeyQ": {
+        "center": [
+          707,
+          3650
+        ],
+        "rgb": [
+          177,
+          176,
+          174
+        ],
+        "group": "alpha"
+      },
+      "KeyW": {
+        "center": [
+          891,
+          3562
+        ],
+        "rgb": [
+          172,
+          171,
+          169
+        ],
+        "group": "alpha"
+      },
+      "KeyE": {
+        "center": [
+          1075,
+          3474
+        ],
+        "rgb": [
+          169,
+          167,
+          165
+        ],
+        "group": "alpha"
+      },
+      "KeyR": {
+        "center": [
+          1260,
+          3386
+        ],
+        "rgb": [
+          165,
+          163,
+          161
+        ],
+        "group": "alpha"
+      },
+      "KeyT": {
+        "center": [
+          1444,
+          3297
+        ],
+        "rgb": [
+          161,
+          160,
+          158
+        ],
+        "group": "alpha"
+      },
+      "KeyY": {
+        "center": [
+          1629,
+          3209
+        ],
+        "rgb": [
+          159,
+          157,
+          155
+        ],
+        "group": "alpha"
+      },
+      "KeyU": {
+        "center": [
+          1813,
+          3121
+        ],
+        "rgb": [
+          156,
+          155,
+          153
+        ],
+        "group": "alpha"
+      },
+      "KeyI": {
+        "center": [
+          1998,
+          3032
+        ],
+        "rgb": [
+          151,
+          150,
+          148
+        ],
+        "group": "alpha"
+      },
+      "KeyO": {
+        "center": [
+          2184,
+          2944
+        ],
+        "rgb": [
+          151,
+          150,
+          147
+        ],
+        "group": "alpha"
+      },
+      "KeyP": {
+        "center": [
+          2369,
+          2855
+        ],
+        "rgb": [
+          148,
+          146,
+          144
+        ],
+        "group": "alpha"
+      },
+      "BracketLeft": {
+        "center": [
+          2554,
+          2767
+        ],
+        "rgb": [
+          144,
+          143,
+          141
+        ],
+        "group": "alpha"
+      },
+      "BracketRight": {
+        "center": [
+          2740,
+          2678
+        ],
+        "rgb": [
+          142,
+          141,
+          139
+        ],
+        "group": "alpha"
+      },
+      "Backslash": {
+        "center": [
+          2972,
+          2567
+        ],
+        "rgb": [
+          141,
+          140,
+          138
+        ],
+        "group": "alpha"
+      },
+      "CapsLock": {
+        "center": [
+          579,
+          3932
+        ],
+        "rgb": [
+          163,
+          161,
+          166
+        ],
+        "group": "shell"
+      },
+      "KeyA": {
+        "center": [
+          833,
+          3812
+        ],
+        "rgb": [
+          177,
+          176,
+          174
+        ],
+        "group": "alpha"
+      },
+      "KeyS": {
+        "center": [
+          1017,
+          3723
+        ],
+        "rgb": [
+          174,
+          173,
+          171
+        ],
+        "group": "alpha"
+      },
+      "KeyD": {
+        "center": [
+          1202,
+          3635
+        ],
+        "rgb": [
+          170,
+          169,
+          167
+        ],
+        "group": "alpha"
+      },
+      "KeyF": {
+        "center": [
+          1386,
+          3547
+        ],
+        "rgb": [
+          165,
+          164,
+          162
+        ],
+        "group": "alpha"
+      },
+      "KeyG": {
+        "center": [
+          1571,
+          3459
+        ],
+        "rgb": [
+          164,
+          162,
+          160
+        ],
+        "group": "alpha"
+      },
+      "KeyH": {
+        "center": [
+          1756,
+          3370
+        ],
+        "rgb": [
+          160,
+          158,
+          156
+        ],
+        "group": "alpha"
+      },
+      "KeyJ": {
+        "center": [
+          1942,
+          3282
+        ],
+        "rgb": [
+          158,
+          156,
+          154
+        ],
+        "group": "alpha"
+      },
+      "KeyK": {
+        "center": [
+          2127,
+          3193
+        ],
+        "rgb": [
+          155,
+          153,
+          151
+        ],
+        "group": "alpha"
+      },
+      "KeyL": {
+        "center": [
+          2313,
+          3105
+        ],
+        "rgb": [
+          152,
+          151,
+          149
+        ],
+        "group": "alpha"
+      },
+      "Semicolon": {
+        "center": [
+          2498,
+          3016
+        ],
+        "rgb": [
+          148,
+          147,
+          145
+        ],
+        "group": "alpha"
+      },
+      "Quote": {
+        "center": [
+          2684,
+          2927
+        ],
+        "rgb": [
+          147,
+          146,
+          144
+        ],
+        "group": "alpha"
+      },
+      "Enter": {
+        "center": [
+          2987,
+          2783
+        ],
+        "rgb": [
+          136,
+          134,
+          140
+        ],
+        "group": "shell"
+      },
+      "ShiftLeft": {
+        "center": [
+          705,
+          4095
+        ],
+        "rgb": [
+          153,
+          151,
+          156
+        ],
+        "group": "shell"
+      },
+      "KeyZ": {
+        "center": [
+          1005,
+          3952
+        ],
+        "rgb": [
+          175,
+          173,
+          171
+        ],
+        "group": "alpha"
+      },
+      "KeyX": {
+        "center": [
+          1190,
+          3864
+        ],
+        "rgb": [
+          170,
+          169,
+          167
+        ],
+        "group": "alpha"
+      },
+      "KeyC": {
+        "center": [
+          1375,
+          3775
+        ],
+        "rgb": [
+          167,
+          166,
+          164
+        ],
+        "group": "alpha"
+      },
+      "KeyV": {
+        "center": [
+          1560,
+          3687
+        ],
+        "rgb": [
+          164,
+          162,
+          160
+        ],
+        "group": "alpha"
+      },
+      "KeyB": {
+        "center": [
+          1746,
+          3599
+        ],
+        "rgb": [
+          161,
+          159,
+          157
+        ],
+        "group": "alpha"
+      },
+      "KeyN": {
+        "center": [
+          1931,
+          3510
+        ],
+        "rgb": [
+          157,
+          156,
+          154
+        ],
+        "group": "alpha"
+      },
+      "KeyM": {
+        "center": [
+          2117,
+          3421
+        ],
+        "rgb": [
+          155,
+          154,
+          152
+        ],
+        "group": "alpha"
+      },
+      "Comma": {
+        "center": [
+          2303,
+          3333
+        ],
+        "rgb": [
+          151,
+          150,
+          148
+        ],
+        "group": "alpha"
+      },
+      "Period": {
+        "center": [
+          2489,
+          3244
+        ],
+        "rgb": [
+          150,
+          148,
+          146
+        ],
+        "group": "alpha"
+      },
+      "Slash": {
+        "center": [
+          2675,
+          3155
+        ],
+        "rgb": [
+          147,
+          146,
+          144
+        ],
+        "group": "alpha"
+      },
+      "ShiftRight": {
+        "center": [
+          3025,
+          2988
+        ],
+        "rgb": [
+          119,
+          116,
+          124
+        ],
+        "group": "shell"
+      },
+      "ControlLeft": {
+        "center": [
+          692,
+          4325
+        ],
+        "rgb": [
+          165,
+          164,
+          168
+        ],
+        "group": "shell"
+      },
+      "MetaLeft": {
+        "center": [
+          923,
+          4214
+        ],
+        "rgb": [
+          158,
+          156,
+          160
+        ],
+        "group": "shell"
+      },
+      "AltLeft": {
+        "center": [
+          1155,
+          4104
+        ],
+        "rgb": [
+          152,
+          149,
+          154
+        ],
+        "group": "shell"
+      },
+      "Space": {
+        "center": [
+          1851,
+          3772
+        ],
+        "rgb": [
+          163,
+          161,
+          159
+        ],
+        "group": "alpha"
+      },
+      "AltRight": {
+        "center": [
+          2549,
+          3439
+        ],
+        "rgb": [
+          124,
+          121,
+          128
+        ],
+        "group": "shell"
+      },
+      "MetaRight": {
+        "center": [
+          2783,
+          3328
+        ],
+        "rgb": [
+          122,
+          120,
+          127
+        ],
+        "group": "shell"
+      },
+      "ContextMenu": {
+        "center": [
+          3017,
+          3217
+        ],
+        "rgb": [
+          118,
+          116,
+          123
+        ],
+        "group": "shell"
+      },
+      "ControlRight": {
+        "center": [
+          3250,
+          3105
+        ],
+        "rgb": [
+          118,
+          115,
+          122
+        ],
+        "group": "shell"
+      },
+      "Insert": {
+        "center": [
+          3166,
+          2252
+        ],
+        "rgb": [
+          102,
+          101,
+          108
+        ],
+        "group": "shell"
+      },
+      "Home": {
+        "center": [
+          3352,
+          2163
+        ],
+        "rgb": [
+          101,
+          99,
+          107
+        ],
+        "group": "shell"
+      },
+      "PageUp": {
+        "center": [
+          3538,
+          2074
+        ],
+        "rgb": [
+          100,
+          98,
+          106
+        ],
+        "group": "shell"
+      },
+      "Delete": {
+        "center": [
+          3251,
+          2433
+        ],
+        "rgb": [
+          105,
+          103,
+          111
+        ],
+        "group": "shell"
+      },
+      "End": {
+        "center": [
+          3438,
+          2344
+        ],
+        "rgb": [
+          103,
+          101,
+          109
+        ],
+        "group": "shell"
+      },
+      "PageDown": {
+        "center": [
+          3624,
+          2255
+        ],
+        "rgb": [
+          102,
+          100,
+          108
+        ],
+        "group": "shell"
+      },
+      "ArrowUp": {
+        "center": [
+          3609,
+          2709
+        ],
+        "rgb": [
+          102,
+          102,
+          109
+        ],
+        "group": "shell"
+      },
+      "ArrowLeft": {
+        "center": [
+          3508,
+          2983
+        ],
+        "rgb": [
+          104,
+          102,
+          109
+        ],
+        "group": "shell"
+      },
+      "ArrowDown": {
+        "center": [
+          3696,
+          2893
+        ],
+        "rgb": [
+          100,
+          100,
+          109
+        ],
+        "group": "shell"
+      },
+      "ArrowRight": {
+        "center": [
+          3883,
+          2804
+        ],
+        "rgb": [
+          100,
+          98,
+          106
+        ],
+        "group": "shell"
+      },
+      "NumLock": {
+        "center": [
+          3771,
+          1962
+        ],
+        "rgb": [
+          195,
+          25,
+          25
+        ],
+        "group": "red"
+      },
+      "NumpadDivide": {
+        "center": [
+          3957,
+          1873
+        ],
+        "rgb": [
+          223,
+          116,
+          55
+        ],
+        "group": "orange"
+      },
+      "NumpadMultiply": {
+        "center": [
+          4144,
+          1784
+        ],
+        "rgb": [
+          228,
+          196,
+          75
+        ],
+        "group": "apricot"
+      },
+      "NumpadSubtract": {
+        "center": [
+          4331,
+          1695
+        ],
+        "rgb": [
+          229,
+          203,
+          117
+        ],
+        "group": "yellow"
+      },
+      "Numpad7": {
+        "center": [
+          3857,
+          2144
+        ],
+        "rgb": [
+          137,
+          135,
+          134
+        ],
+        "group": "alpha"
+      },
+      "Numpad8": {
+        "center": [
+          4044,
+          2054
+        ],
+        "rgb": [
+          136,
+          134,
+          134
+        ],
+        "group": "alpha"
+      },
+      "Numpad9": {
+        "center": [
+          4231,
+          1965
+        ],
+        "rgb": [
+          135,
+          134,
+          133
+        ],
+        "group": "alpha"
+      },
+      "NumpadAdd": {
+        "center": [
+          4462,
+          1966
+        ],
+        "rgb": [
+          100,
+          98,
+          107
+        ],
+        "group": "shell"
+      },
+      "Numpad4": {
+        "center": [
+          3944,
+          2326
+        ],
+        "rgb": [
+          142,
+          140,
+          140
+        ],
+        "group": "alpha"
+      },
+      "Numpad5": {
+        "center": [
+          4131,
+          2236
+        ],
+        "rgb": [
+          139,
+          137,
+          137
+        ],
+        "group": "alpha"
+      },
+      "Numpad6": {
+        "center": [
+          4319,
+          2147
+        ],
+        "rgb": [
+          137,
+          136,
+          136
+        ],
+        "group": "alpha"
+      },
+      "Numpad1": {
+        "center": [
+          4031,
+          2508
+        ],
+        "rgb": [
+          138,
+          136,
+          136
+        ],
+        "group": "alpha"
+      },
+      "Numpad2": {
+        "center": [
+          4219,
+          2419
+        ],
+        "rgb": [
+          139,
+          138,
+          138
+        ],
+        "group": "alpha"
+      },
+      "Numpad3": {
+        "center": [
+          4407,
+          2329
+        ],
+        "rgb": [
+          138,
+          137,
+          137
+        ],
+        "group": "alpha"
+      },
+      "NumpadEnter": {
+        "center": [
+          4639,
+          2331
+        ],
+        "rgb": [
+          43,
+          163,
+          212
+        ],
+        "group": "aqua"
+      },
+      "Numpad0": {
+        "center": [
+          4212,
+          2647
+        ],
+        "rgb": [
+          144,
+          143,
+          142
+        ],
+        "group": "alpha"
+      },
+      "NumpadDecimal": {
+        "center": [
+          4495,
+          2512
+        ],
+        "rgb": [
+          133,
+          132,
+          133
+        ],
+        "group": "alpha"
+      }
+    }
+  }
+}

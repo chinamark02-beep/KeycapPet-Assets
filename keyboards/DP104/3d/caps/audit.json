@@ -1,0 +1,49 @@
+{
+  "shape": "Cherry CAD",
+  "keysSha256": "92d697b5a74e38fb6e6cad9d59dc7122dd97fbe6044bbfb36ddcb44bd049cad5",
+  "variants": {
+    "grey": {
+      "count": 104,
+      "printed": 103,
+      "blankSpacebars": 1,
+      "geometryCount": 16,
+      "groups": {
+        "red": 2,
+        "alpha": 67,
+        "shell": 31,
+        "orange": 1,
+        "apricot": 1,
+        "yellow": 1,
+        "aqua": 1
+      },
+      "minSkirtClearanceMm": 0.949993896484358,
+      "minPrintedInsetPx": 23
+    },
+    "silver": {
+      "count": 104,
+      "printed": 103,
+      "blankSpacebars": 1,
+      "geometryCount": 16,
+      "groups": {
+        "tan": 3,
+        "alpha": 86,
+        "shell": 15
+      },
+      "minSkirtClearanceMm": 0.949993896484358,
+      "minPrintedInsetPx": 24
+    },
+    "blue": {
+      "count": 104,
+      "printed": 103,
+      "blankSpacebars": 1,
+      "geometryCount": 16,
+      "groups": {
+        "pink": 4,
+        "alpha": 82,
+        "shell": 18
+      },
+      "minSkirtClearanceMm": 0.949993896484358,
+      "minPrintedInsetPx": 24
+    }
+  }
+}

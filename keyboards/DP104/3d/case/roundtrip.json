@@ -1,0 +1,283 @@
+{
+  "source": {
+    "s14.jpg": "00e6bacc5672af3364a159b4dc934c70bf232a0b986a5619a43ff991a3c5a6a0",
+    "s3.jpg": "49d448c5396c6b3496a5b8a142e44d5cfc8082f7567c55dd3134ecdb7bedf0c2",
+    "s18.jpg": "10afd784bc91ea2eeeb529582faf79d4db2654a8b40a03ca4fa77d9935979dea",
+    "s22.jpg": "dc701a7f205fb7672414ae553fc0fb921d419eec5d784b09fcb3390041dda235",
+    "16.png": "07af08b0a5b13384e87eb68aae736ca3b21f4004bb1b19af65d44dcd29054406",
+    "17.png": "4af20d3d76be77348e08d15d499f0a89a704966a9305fb9e46c50c2d39f1f939",
+    "05.png": "7336857990c46d28085267805f43db7dca8c760573e8d1a7432f7f9287247d5e"
+  },
+  "meshAudit": "fe56de7a50e4dd99a51e3b5424e187ab414c7213366037f79be46a11e4176d70",
+  "series": {
+    "grey": {
+      "glb": "a376e849a1c634056c3047425b49058af9fd3775a593df9039780fcd1919d9b3",
+      "caseGeometryHash": "2de54986c401e90e76dd1180b5c5b1598520186c6b6088c29dbe8fe54bffe958",
+      "meshCount": 39,
+      "triangleCount": 42017,
+      "frontHeightMm": 19.600001987830197,
+      "footClearanceMm": [
+        0.0,
+        1.0936317060838974e-06,
+        0.0,
+        1.0936317060838974e-06
+      ],
+      "checkPixelResiduals": {
+        "s14KeyOpeningCount": 6,
+        "meanAbsPx": 0.7581521303423221,
+        "maximumAbsPx": 1.9684818497090646,
+        "rearXErrorsPx": [
+          0.730133056640625,
+          0.35760498046875,
+          0.0
+        ],
+        "outsideBevelVsApertureMaximumAbsPx": 2.34924194866295,
+        "initialHandpickedRearXErrorsPx": [
+          1.130126953125,
+          0.1576080322265625,
+          0.0
+        ]
+      },
+      "enclosedBackgroundPixels": {
+        "angleid.png": 0,
+        "corner2id.png": 0,
+        "corner3id.png": 0,
+        "corner4id.png": 0,
+        "cornerid.png": 0,
+        "frontid.png": 0,
+        "hardwareid.png": 0,
+        "leftid.png": 0,
+        "rearid.png": 0,
+        "sideid.png": 0,
+        "socketid.png": 0,
+        "topid.png": 0,
+        "underid.png": 0
+      },
+      "probeSha256": {
+        "angle.png": "3e681c1d223b08af6767e6040e613d9f85e3082116fb4438c681a4019fa9f6e0",
+        "angleid.png": "b4a22bab84ceeb5eddd69948334287481545fc3720a58b2822ae83f82923e28a",
+        "anglenormal.png": "ee4f580026d767e206c36b4beb40efc277130d353a56339897ca5664ce58d68f",
+        "corner.png": "9608dc81bc1d5d8d82051d7e5e1b70bf65fed30ad0b1c68c9f4f08e605ad06f1",
+        "corner2.png": "8d5b7d57cd6ef1212e035ca2340f0dd203bf2eb2dee6bc4788fa1f184413edb3",
+        "corner2id.png": "e77e7fe79b37702859323a6205259fb04d7fead34e67d0562c519b7932f7a239",
+        "corner2normal.png": "e351b609d9f9b0dcbeb3954f730ad5ab681c105ac9fdd0fbc411e73c6b5396d4",
+        "corner3.png": "15914b5746bfcb47a1aeb2e2cc8dff80891b778cd3ca8525f1b8e9937ff05ef9",
+        "corner3id.png": "5389483cd75e10aecb80be5c9864cb8e1bf6b77edcfc34844a8d5da4fdbeab59",
+        "corner3normal.png": "a3e708f6f83383ad2ea4a8d3fc3e8cd0eaaf95c18e07a29ed6a855d7789bb9e4",
+        "corner4.png": "42992d350faea2e5a03101b6d0d67fd6c811f028e9ec89567cbc992f07fb2e3b",
+        "corner4id.png": "63465cb547e8bf195674af17e185799a9d74c5bc20da944605f15ca5b1a60824",
+        "corner4normal.png": "e2ae2a90b5ff84741293ede940a3f30313576733d633d877a049e512b3e3f646",
+        "cornerid.png": "fd9b53e0f16f5a66bbd7fb4d91133f71ab7df7016694e56a3855ef8ec88e88ce",
+        "cornernormal.png": "87500ec75beb15c78ab4fafd042e11f0db58c67ec634fb5502bd05e856a8b5c5",
+        "front.png": "84424b5d50ed1b994974fb53893309f5b2d4b1393ea335c52f51e1e720807900",
+        "frontid.png": "e74aa1b80b6bfa6902c7d68c931aecc74d36d3ff6758efaad35967485f9912f5",
+        "frontnormal.png": "982ca996fefe82b32c51aed90a56aaa8a8bd64b84d8f31098440cd9237ee0c1b",
+        "hardware.png": "88e9430457d5ba9bd299cdfff46f065b9d716731c0b5ff5a9e3c378f744b50f1",
+        "hardwareid.png": "4f3a6b7cdeeebf28fff7f923bda71bfe8c57546b7bc5b0956771e4c249aabcaa",
+        "hardwarenormal.png": "e24148d6524b09799132878a9064e613b3b89ce16ef711afc4870b41c6db43ea",
+        "left.png": "8ae75d85dadeaa14fbbca3f4a2d483a148df0c8a7dfdbd49e58b8b1473463a25",
+        "leftid.png": "f85ca5c865d555a55e1d3f37b9c63c930e6b86e0fd6c5a680365936c78c85d3d",
+        "leftnormal.png": "a7e4299fcdd717dd43cf5fa69da52ab4f38784d4faf36514a517de3b9b7e8d39",
+        "rear.png": "43892ebab2f3cbe6f71cb6658a55c06c69523c7149c8b6376e41023eee517ac4",
+        "rearid.png": "e6253e461d078f0988f8f63c0ce7ae80e92b80bfdbc3cbb5be653146120b8ef8",
+        "rearnormal.png": "5f934b7248878b0882e09b9a53b24c76dee56c01cc36768fec88d9a1ff4ac49c",
+        "side.png": "f89a95307c02ed6f0074e46bebb6603950d475819996a3c3587bdb95442d6a70",
+        "sideid.png": "550127ef1c799d280ee952ec1bdb05fd4246c2b05a78deace35a6b8787215e67",
+        "sidenormal.png": "fef29b2ab16f6ee1804ac1da29e358de62b301ba410501e4a780e0ce7bda7247",
+        "socket.png": "b6253850bf0a85d13c5ceed1c2c35e52676cf1fae2d8acf7bcc91e73ef479f6d",
+        "socketid.png": "2e921f2c756c3312421e5e004554b7da1f4708f3d782ade16d99d3305611cc32",
+        "socketnormal.png": "4372b512d626598baa03cd597add1fb3931505b19ac99a0eae3e74bc111696ab",
+        "top.png": "640089f1d07f7aab52d725b0932040bd91c22b685b796c5d4e41037c0d480041",
+        "topid.png": "6dc1d8634c4aed48b7d73ba376802cee4e8cf41aae892f65d3b742748f7fd622",
+        "topnormal.png": "9973236d50944a902393431dc2520e1fc90393a848aaf2139a9929fd5920a46d",
+        "under.png": "fbad2f9943d83728aaaadf6187703bb9ec4d5f8fa80129bf30604f1163512f50",
+        "underid.png": "13811b4aabb84fabe1c8588127d7ce46820369cd6f06805fa71758a690364cf9",
+        "undernormal.png": "3d725bed4b6103c3afd51284fce01c780a5038d0ca78f53e3606874d49f8a7f3"
+      }
+    },
+    "silver": {
+      "glb": "1957dd1a7841d2a8651c384464ca8e5a2c661b55d1946b1549f59f996e973d45",
+      "caseGeometryHash": "2de54986c401e90e76dd1180b5c5b1598520186c6b6088c29dbe8fe54bffe958",
+      "meshCount": 39,
+      "triangleCount": 42017,
+      "frontHeightMm": 19.600001987830197,
+      "footClearanceMm": [
+        0.0,
+        1.0936317060838974e-06,
+        0.0,
+        1.0936317060838974e-06
+      ],
+      "checkPixelResiduals": {
+        "s14KeyOpeningCount": 6,
+        "meanAbsPx": 0.7581521303423221,
+        "maximumAbsPx": 1.9684818497090646,
+        "rearXErrorsPx": [
+          0.730133056640625,
+          0.35760498046875,
+          0.0
+        ],
+        "outsideBevelVsApertureMaximumAbsPx": 2.34924194866295,
+        "initialHandpickedRearXErrorsPx": [
+          1.130126953125,
+          0.1576080322265625,
+          0.0
+        ]
+      },
+      "enclosedBackgroundPixels": {
+        "angleid.png": 0,
+        "corner2id.png": 0,
+        "corner3id.png": 0,
+        "corner4id.png": 0,
+        "cornerid.png": 0,
+        "frontid.png": 0,
+        "hardwareid.png": 0,
+        "leftid.png": 0,
+        "rearid.png": 0,
+        "sideid.png": 0,
+        "socketid.png": 0,
+        "topid.png": 0,
+        "underid.png": 0
+      },
+      "probeSha256": {
+        "angle.png": "ab714c6d2a6a317d5228dc9573b9eedb8ab8f0db6193920f3741c86337cb306c",
+        "angleid.png": "b4a22bab84ceeb5eddd69948334287481545fc3720a58b2822ae83f82923e28a",
+        "anglenormal.png": "ee4f580026d767e206c36b4beb40efc277130d353a56339897ca5664ce58d68f",
+        "corner.png": "9160ff97aae653b3ece0fb53d863e0bbdcdcca4ebfbc328d678200cfa27bb3e3",
+        "corner2.png": "cc45f3624cc290b2aa92feddeb3307e4a12b3826ebaa8342a6e3dcec04110292",
+        "corner2id.png": "e77e7fe79b37702859323a6205259fb04d7fead34e67d0562c519b7932f7a239",
+        "corner2normal.png": "e351b609d9f9b0dcbeb3954f730ad5ab681c105ac9fdd0fbc411e73c6b5396d4",
+        "corner3.png": "d1b431aa3ba51229af100da3578e6216b708e6a72d274c3ae35c5a7be4dfa463",
+        "corner3id.png": "5389483cd75e10aecb80be5c9864cb8e1bf6b77edcfc34844a8d5da4fdbeab59",
+        "corner3normal.png": "a3e708f6f83383ad2ea4a8d3fc3e8cd0eaaf95c18e07a29ed6a855d7789bb9e4",
+        "corner4.png": "780253c8ba3cdf6982eec8347bb8dcfb5bea3e30b6e45e38f673620a1161776b",
+        "corner4id.png": "63465cb547e8bf195674af17e185799a9d74c5bc20da944605f15ca5b1a60824",
+        "corner4normal.png": "e2ae2a90b5ff84741293ede940a3f30313576733d633d877a049e512b3e3f646",
+        "cornerid.png": "fd9b53e0f16f5a66bbd7fb4d91133f71ab7df7016694e56a3855ef8ec88e88ce",
+        "cornernormal.png": "87500ec75beb15c78ab4fafd042e11f0db58c67ec634fb5502bd05e856a8b5c5",
+        "front.png": "dd37ca2a0d6b9343f8783dc3280da299156042bef2d760f1d9b0655a3b888ff8",
+        "frontid.png": "e74aa1b80b6bfa6902c7d68c931aecc74d36d3ff6758efaad35967485f9912f5",
+        "frontnormal.png": "982ca996fefe82b32c51aed90a56aaa8a8bd64b84d8f31098440cd9237ee0c1b",
+        "hardware.png": "342cb80c1d9e63c85a5fcb1b4adfea50f1bae55f47ecb752a99d4c9e46bbd99e",
+        "hardwareid.png": "4f3a6b7cdeeebf28fff7f923bda71bfe8c57546b7bc5b0956771e4c249aabcaa",
+        "hardwarenormal.png": "e24148d6524b09799132878a9064e613b3b89ce16ef711afc4870b41c6db43ea",
+        "left.png": "6da47818c5f3c2bfee4819484336fe7e3b0859a04dc65f026ed2c89bd7f0a9af",
+        "leftid.png": "f85ca5c865d555a55e1d3f37b9c63c930e6b86e0fd6c5a680365936c78c85d3d",
+        "leftnormal.png": "a7e4299fcdd717dd43cf5fa69da52ab4f38784d4faf36514a517de3b9b7e8d39",
+        "rear.png": "7442fb1807bd9dd40e1be058b454836f5d46330dc6d308bd2e9a21dfd9ed2034",
+        "rearid.png": "e6253e461d078f0988f8f63c0ce7ae80e92b80bfdbc3cbb5be653146120b8ef8",
+        "rearnormal.png": "5f934b7248878b0882e09b9a53b24c76dee56c01cc36768fec88d9a1ff4ac49c",
+        "side.png": "978460e708ba6f97940200ec2ab9ae4432929803c93c3f3ff2fc52e21dc08033",
+        "sideid.png": "550127ef1c799d280ee952ec1bdb05fd4246c2b05a78deace35a6b8787215e67",
+        "sidenormal.png": "fef29b2ab16f6ee1804ac1da29e358de62b301ba410501e4a780e0ce7bda7247",
+        "socket.png": "7cabda20c7df0bc89ba7b9cfa1008e8e969c6da06f25dcdf64db716a1aea82d8",
+        "socketid.png": "2e921f2c756c3312421e5e004554b7da1f4708f3d782ade16d99d3305611cc32",
+        "socketnormal.png": "4372b512d626598baa03cd597add1fb3931505b19ac99a0eae3e74bc111696ab",
+        "top.png": "dde8756e6a8cb9d65eee311ffefda9d8c32963c13953f15973d12c65478f8e33",
+        "topid.png": "6dc1d8634c4aed48b7d73ba376802cee4e8cf41aae892f65d3b742748f7fd622",
+        "topnormal.png": "9973236d50944a902393431dc2520e1fc90393a848aaf2139a9929fd5920a46d",
+        "under.png": "8d9d8e79491585dbe1adbc3cd04f246e8145710293a016a811d4bb1cf761578e",
+        "underid.png": "13811b4aabb84fabe1c8588127d7ce46820369cd6f06805fa71758a690364cf9",
+        "undernormal.png": "3d725bed4b6103c3afd51284fce01c780a5038d0ca78f53e3606874d49f8a7f3"
+      }
+    },
+    "blue": {
+      "glb": "98dfdbc070ca38eb2d0aae3eddf8aa6aa1cde0c9fa6e0995db1f98f944a35625",
+      "caseGeometryHash": "2de54986c401e90e76dd1180b5c5b1598520186c6b6088c29dbe8fe54bffe958",
+      "meshCount": 39,
+      "triangleCount": 42017,
+      "frontHeightMm": 19.600001987830197,
+      "footClearanceMm": [
+        0.0,
+        1.0936317060838974e-06,
+        0.0,
+        1.0936317060838974e-06
+      ],
+      "checkPixelResiduals": {
+        "s14KeyOpeningCount": 6,
+        "meanAbsPx": 0.7581521303423221,
+        "maximumAbsPx": 1.9684818497090646,
+        "rearXErrorsPx": [
+          0.730133056640625,
+          0.35760498046875,
+          0.0
+        ],
+        "outsideBevelVsApertureMaximumAbsPx": 2.34924194866295,
+        "initialHandpickedRearXErrorsPx": [
+          1.130126953125,
+          0.1576080322265625,
+          0.0
+        ]
+      },
+      "enclosedBackgroundPixels": {
+        "angleid.png": 0,
+        "corner2id.png": 0,
+        "corner3id.png": 0,
+        "corner4id.png": 0,
+        "cornerid.png": 0,
+        "frontid.png": 0,
+        "hardwareid.png": 0,
+        "leftid.png": 0,
+        "rearid.png": 0,
+        "sideid.png": 0,
+        "socketid.png": 0,
+        "topid.png": 0,
+        "underid.png": 0
+      },
+      "probeSha256": {
+        "angle.png": "6f09f6d5e12ab0dd0c4d333dcf1c9416fe8af202b9347ffa6978680d1419c49e",
+        "angleid.png": "b4a22bab84ceeb5eddd69948334287481545fc3720a58b2822ae83f82923e28a",
+        "anglenormal.png": "ee4f580026d767e206c36b4beb40efc277130d353a56339897ca5664ce58d68f",
+        "corner.png": "c43a498178bfa3b47a20b832ec557310242dbf3eed459dd8149a58944cab37fd",
+        "corner2.png": "fbe0d18b00508c8b4a29ed76f8f70b78f1de38c43f107aabb231401e9e75ff47",
+        "corner2id.png": "e77e7fe79b37702859323a6205259fb04d7fead34e67d0562c519b7932f7a239",
+        "corner2normal.png": "e351b609d9f9b0dcbeb3954f730ad5ab681c105ac9fdd0fbc411e73c6b5396d4",
+        "corner3.png": "5aebefa2f2a09daae0b45bc2ca99fad59f541121b48626ed299c0e7d3cf4597b",
+        "corner3id.png": "5389483cd75e10aecb80be5c9864cb8e1bf6b77edcfc34844a8d5da4fdbeab59",
+        "corner3normal.png": "a3e708f6f83383ad2ea4a8d3fc3e8cd0eaaf95c18e07a29ed6a855d7789bb9e4",
+        "corner4.png": "ec0e3f5c758a8a70501b959ed45b1927b0a5f0b67a13f1e02951a69f03025f13",
+        "corner4id.png": "63465cb547e8bf195674af17e185799a9d74c5bc20da944605f15ca5b1a60824",
+        "corner4normal.png": "e2ae2a90b5ff84741293ede940a3f30313576733d633d877a049e512b3e3f646",
+        "cornerid.png": "fd9b53e0f16f5a66bbd7fb4d91133f71ab7df7016694e56a3855ef8ec88e88ce",
+        "cornernormal.png": "87500ec75beb15c78ab4fafd042e11f0db58c67ec634fb5502bd05e856a8b5c5",
+        "front.png": "36026d40d391a09071dd5970131ffd80fa574a830b91431f57b0f904168cde9b",
+        "frontid.png": "e74aa1b80b6bfa6902c7d68c931aecc74d36d3ff6758efaad35967485f9912f5",
+        "frontnormal.png": "982ca996fefe82b32c51aed90a56aaa8a8bd64b84d8f31098440cd9237ee0c1b",
+        "hardware.png": "8792b0585a59f125d162f5551d3512b7a6edff8665d81d577231c5d07dcecbb8",
+        "hardwareid.png": "4f3a6b7cdeeebf28fff7f923bda71bfe8c57546b7bc5b0956771e4c249aabcaa",
+        "hardwarenormal.png": "e24148d6524b09799132878a9064e613b3b89ce16ef711afc4870b41c6db43ea",
+        "left.png": "785002dbfe727e38223cfe5e8a6b87b8d4b02461ee3c42564f7ac120ae7d1311",
+        "leftid.png": "f85ca5c865d555a55e1d3f37b9c63c930e6b86e0fd6c5a680365936c78c85d3d",
+        "leftnormal.png": "a7e4299fcdd717dd43cf5fa69da52ab4f38784d4faf36514a517de3b9b7e8d39",
+        "rear.png": "050b091e44816e00a7232cb9eaae9dd57d5b653273e6b0a8c7539480406b135d",
+        "rearid.png": "e6253e461d078f0988f8f63c0ce7ae80e92b80bfdbc3cbb5be653146120b8ef8",
+        "rearnormal.png": "5f934b7248878b0882e09b9a53b24c76dee56c01cc36768fec88d9a1ff4ac49c",
+        "side.png": "fa31d799f34d1ea33fd8dec60f841273a22e66e7ebdf485a2e5f8865bf2830aa",
+        "sideid.png": "550127ef1c799d280ee952ec1bdb05fd4246c2b05a78deace35a6b8787215e67",
+        "sidenormal.png": "fef29b2ab16f6ee1804ac1da29e358de62b301ba410501e4a780e0ce7bda7247",
+        "socket.png": "e4ddd0d3439444edcc571a2082fd324a9cb92d32a874e01668216fce2854e1a6",
+        "socketid.png": "2e921f2c756c3312421e5e004554b7da1f4708f3d782ade16d99d3305611cc32",
+        "socketnormal.png": "4372b512d626598baa03cd597add1fb3931505b19ac99a0eae3e74bc111696ab",
+        "top.png": "c1f160679da7ddff20d57bd5d3ea54c92e0d22abc97e2e94d1e020e710068c37",
+        "topid.png": "6dc1d8634c4aed48b7d73ba376802cee4e8cf41aae892f65d3b742748f7fd622",
+        "topnormal.png": "9973236d50944a902393431dc2520e1fc90393a848aaf2139a9929fd5920a46d",
+        "under.png": "3751dea5731fe14cefa279015f938d968ee8af3fe053d22530d890b18632ca8a",
+        "underid.png": "13811b4aabb84fabe1c8588127d7ce46820369cd6f06805fa71758a690364cf9",
+        "undernormal.png": "3d725bed4b6103c3afd51284fce01c780a5038d0ca78f53e3606874d49f8a7f3"
+      }
+    }
+  },
+  "negativeControls": {
+    "v4/rearid.png": {
+      "pixels": 1598,
+      "sha256": "d117a7546c43e2dccfe9845737d38e8984998d4bd9d9c02dfebc1806c897fbb2"
+    },
+    "v5/corner3id.png": {
+      "pixels": 817,
+      "sha256": "82dce6011ebe68d2b047e2b739d121e956bd7dbd87bba5a2337a1b2e22f75a48"
+    },
+    "v5/corner4id.png": {
+      "pixels": 778,
+      "sha256": "1ea761394d4fa658e5b2be8fbdfb14a63c2c6ce07d60966b2b5d1be61a339dbf"
+    }
+  }
+}
