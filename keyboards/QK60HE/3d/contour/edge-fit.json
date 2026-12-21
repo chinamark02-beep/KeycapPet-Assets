@@ -1,0 +1,48 @@
+{
+  "description": "Overlay both CAD lips in a single plane. Run from the project root with\npython 3d/contour/weight-review.py work/qk-c/weight. Requires OpenCV and OCP.\nThe metric is the distance to the nearest intensity edge in the fitted image.\nA bevel, reflection or occluding side wall can be closer than the actual lip.\nNo part of this test implies an independently measured machining tolerance.\n",
+  "pixelsPerMm": 14,
+  "B": {
+    "all": {
+      "n": 11888,
+      "median": 2.615,
+      "p90": 5.824
+    },
+    "lettering": {
+      "n": 8132,
+      "median": 2.293,
+      "p90": 5.156
+    },
+    "left": {
+      "n": 1872,
+      "median": 2.374,
+      "p90": 16.662
+    },
+    "right": {
+      "n": 1884,
+      "median": 3.064,
+      "p90": 6.7
+    }
+  },
+  "C": {
+    "all": {
+      "n": 11883,
+      "median": 1.0,
+      "p90": 3.875
+    },
+    "lettering": {
+      "n": 8113,
+      "median": 0.983,
+      "p90": 3.781
+    },
+    "left": {
+      "n": 1885,
+      "median": 1.0,
+      "p90": 16.72
+    },
+    "right": {
+      "n": 1885,
+      "median": 1.0,
+      "p90": 1.919
+    }
+  }
+}

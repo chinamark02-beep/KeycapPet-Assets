@@ -1,0 +1,133 @@
+{
+  "rear": {
+    "photo": "owner/rear.jpg",
+    "screwsXY": [
+      [
+        481,
+        1734
+      ],
+      [
+        476,
+        1853
+      ],
+      [
+        3135,
+        1708
+      ],
+      [
+        3143,
+        1825
+      ]
+    ],
+    "portXYZpx_px_mm": {
+      "throat": [
+        3770,
+        1785,
+        -54.16
+      ],
+      "socket": [
+        3740,
+        1805,
+        -48.59
+      ]
+    },
+    "factory": "au26.raw",
+    "factoryPx": {
+      "screwX": [
+        381,
+        1411
+      ],
+      "throat": 1660,
+      "socket": 1657
+    },
+    "fit": {
+      "throat": {
+        "ownerX": -127.415,
+        "officialX": -127.812,
+        "modelX": -127.61,
+        "ownerY": -13.944
+      },
+      "socket": {
+        "ownerX": -126.468,
+        "officialX": -127.192,
+        "modelX": -126.83,
+        "ownerY": -15.202
+      }
+    },
+    "comment": "The two angle views ask-07 and ask-15 confirm three separate boundaries. Depth remains inferred."
+  },
+  "badge": {
+    "marksPx": {
+      "LB-0.jpeg": [
+        640,
+        3810,
+        2042,
+        3804,
+        603,
+        1058,
+        789,
+        940
+      ],
+      "LB0.png": [
+        87,
+        522,
+        279,
+        522,
+        81,
+        145,
+        108,
+        128
+      ],
+      "LB1.png": [
+        92,
+        532,
+        288,
+        532,
+        87,
+        151,
+        111,
+        132
+      ],
+      "owner/top.jpg": [
+        279,
+        1021,
+        606,
+        1021,
+        1034,
+        1139,
+        1080,
+        1115
+      ]
+    },
+    "normalizedRunInsetPitchOffsetMm": {
+      "LB-0.jpeg": [
+        34.233,
+        0.116,
+        1.025,
+        3.789
+      ],
+      "LB0.png": [
+        34.288,
+        0.0,
+        0.966,
+        3.911
+      ],
+      "LB1.png": [
+        34.038,
+        0.0,
+        1.014,
+        3.476
+      ],
+      "owner/top.jpg": [
+        34.33,
+        0.0,
+        1.03,
+        4.061
+      ]
+    },
+    "run": 34.26,
+    "pitch": 1.02,
+    "offset": 3.85,
+    "comment": "Slot depth and wall chamfer are model assumptions. Tiny visible clearance at the sloped termination is limited by sampling."
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "oldFilesChanged": [],
+ "baselineCount": 151,
+ "inputFiles": [
+  "01-top.jpg",
+  "02-under.jpg",
+  "03-front.jpg",
+  "04-rear.jpg",
+  "05-left.jpg",
+  "06-SIDE.jpg",
+  "07-LB.jpg",
+  "08-RB.jpg",
+  "09-LF.jpg",
+  "10-RF.jpg",
+  "11-lbTilt.jpg",
+  "12-rbTilt.jpg",
+  "13-lfTilt.jpg",
+  "14-rfTilt.jpg",
+  "15-B4.jpg",
+  "16-B3.jpg",
+  "17-B2.jpg",
+  "18-B1.jpg",
+  "19-socket.jpg",
+  "20-catch.jpg",
+  "21-stem.jpg",
+  "22-logo.jpg"
+ ],
+ "results": {
+  "side-marks.json": {
+   "delivered": "ed3381db6f81ac74545fb02efa56929f2119197ba34c34e84348f1775f4d51af",
+   "standalone": "ed3381db6f81ac74545fb02efa56929f2119197ba34c34e84348f1775f4d51af"
+  },
+  "left-marks.json": {
+   "delivered": "609f0298b19469a1dfdb9b8158004cbcb56088a56d6216485d9464bfd70a4c03",
+   "standalone": "609f0298b19469a1dfdb9b8158004cbcb56088a56d6216485d9464bfd70a4c03"
+  },
+  "rear.json": {
+   "delivered": "4ef424b96cc5ac95a64c5d0b3d7e3bcfc7b9f11b83caf94554cf3421f123d887",
+   "standalone": "4ef424b96cc5ac95a64c5d0b3d7e3bcfc7b9f11b83caf94554cf3421f123d887"
+  },
+  "floor_trace.json": {
+   "delivered": "6b1e168907aa04d3400deb022f4746e7a1b29ac0ed0283279573a7536ed92fc7",
+   "standalone": "6b1e168907aa04d3400deb022f4746e7a1b29ac0ed0283279573a7536ed92fc7"
+  },
+  "frame.json": {
+   "delivered": "5fcbe4a0ab5ca72c7941747427c9fe348e5fb6b8a87d79a90e0c5a61c5db3cf8",
+   "standalone": "5fcbe4a0ab5ca72c7941747427c9fe348e5fb6b8a87d79a90e0c5a61c5db3cf8"
+  },
+  "QK60HE-D.html": {
+   "delivered": "f12f759276e673409826cdc1e2c4ec747a8e83a6f97dc6ddba4cccc7562057f9",
+   "standalone": "f12f759276e673409826cdc1e2c4ec747a8e83a6f97dc6ddba4cccc7562057f9"
+  }
+ }
+}

@@ -1,0 +1,4992 @@
+{
+  "sha256": "8c53a327c95c697bb5e0a66cd420c4fb60d920b21f6c31d020d0476b00b269f5",
+  "stepMm": 0.01,
+  "rectXZ": [
+    140.5,
+    147.5,
+    52,
+    57.5
+  ],
+  "missing": 0,
+  "x3mm": {
+    "spanMm": 3,
+    "sampleCount": 220000,
+    "sagMm": 0.09686,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            141.79395,
+            2.59,
+            55.02627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.29395,
+            2.49314,
+            55.02627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.79395,
+            2.59,
+            55.02627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "chordDeficitMm": 0.09686,
+      "changeMm": [
+        -0.09686,
+        0.09686
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.05395,
+            2.56699,
+            55.67627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            145.55395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "chordDeficitMm": -0.02581,
+      "changeMm": [
+        0.07462,
+        0.02301
+      ]
+    },
+    "maxAdjacentMm": 0.03496,
+    "adjacentAt": {
+      "xyz": [
+        142.55395,
+        2.49237,
+        55.67627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "x1mm": {
+    "spanMm": 1,
+    "sampleCount": 330000,
+    "sagMm": 0.09763,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            142.05395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.05395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right rolled apron shoulder"
+        }
+      ],
+      "chordDeficitMm": 0.09763,
+      "changeMm": [
+        -0.09763,
+        0.09763
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            141.55395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.05395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        }
+      ],
+      "chordDeficitMm": -0.04881,
+      "changeMm": [
+        0,
+        -0.09763
+      ]
+    },
+    "maxAdjacentMm": 0.03496,
+    "adjacentAt": {
+      "xyz": [
+        142.55395,
+        2.49237,
+        55.67627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "z3mm": {
+    "spanMm": 3,
+    "sampleCount": 175000,
+    "sagMm": 0.09763,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            142.55395,
+            2.59,
+            54.17627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.59,
+            57.17627
+          ],
+          "part": "Right rolled apron shoulder"
+        }
+      ],
+      "chordDeficitMm": 0.09763,
+      "changeMm": [
+        -0.09763,
+        0.09763
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.55395,
+            2.59,
+            52.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.59,
+            54.17627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        }
+      ],
+      "chordDeficitMm": -0.04881,
+      "changeMm": [
+        0,
+        -0.09763
+      ]
+    },
+    "maxAdjacentMm": 0.03721,
+    "adjacentAt": {
+      "xyz": [
+        142.55395,
+        2.49237,
+        55.67627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "x02mm": {
+    "spanMm": 0.2,
+    "sampleCount": 374000,
+    "sagMm": 0.09211,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            142.45395,
+            2.5846,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.65395,
+            2.58448,
+            55.67627
+          ],
+          "part": "Right rolled apron shoulder"
+        }
+      ],
+      "chordDeficitMm": 0.09217,
+      "changeMm": [
+        -0.09223,
+        0.09211
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.35395,
+            2.59,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.45395,
+            2.5846,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        }
+      ],
+      "chordDeficitMm": -0.04341,
+      "changeMm": [
+        -0.0054,
+        -0.09223
+      ]
+    },
+    "maxAdjacentMm": 0.03496,
+    "adjacentAt": {
+      "xyz": [
+        142.55395,
+        2.49237,
+        55.67627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "z02mm": {
+    "spanMm": 0.2,
+    "sampleCount": 371000,
+    "sagMm": 0.09614,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            140.76395,
+            2.58976,
+            57.08627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.76395,
+            2.49362,
+            57.18627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.76395,
+            2.58979,
+            57.28627
+          ],
+          "part": "Right rolled apron shoulder"
+        }
+      ],
+      "chordDeficitMm": 0.09615,
+      "changeMm": [
+        -0.09614,
+        0.09617
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.55395,
+            2.59,
+            55.47627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.58727,
+            55.57627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        }
+      ],
+      "chordDeficitMm": -0.04609,
+      "changeMm": [
+        -0.00273,
+        -0.0949
+      ]
+    },
+    "maxAdjacentMm": 0.03995,
+    "adjacentAt": {
+      "xyz": [
+        140.76395,
+        2.49362,
+        57.18627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "diagonal02mm": {
+    "spanMm": 0.19799,
+    "sampleCount": 367696,
+    "sagMm": 0.09763,
+    "valley": {
+      "points": [
+        {
+          "xyz": [
+            142.48395,
+            2.59,
+            55.60627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.62395,
+            2.59,
+            55.74627
+          ],
+          "part": "Right rolled apron shoulder"
+        }
+      ],
+      "chordDeficitMm": 0.09763,
+      "changeMm": [
+        -0.09763,
+        0.09763
+      ]
+    },
+    "maxDeltaMm": 0.09763,
+    "steepest": {
+      "points": [
+        {
+          "xyz": [
+            142.41395,
+            2.59,
+            55.53627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.48395,
+            2.59,
+            55.60627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.55395,
+            2.49237,
+            55.67627
+          ],
+          "part": "Right crown end wing"
+        }
+      ],
+      "chordDeficitMm": -0.04881,
+      "changeMm": [
+        0,
+        -0.09763
+      ]
+    },
+    "maxAdjacentMm": 0.05025,
+    "adjacentAt": {
+      "xyz": [
+        142.55395,
+        2.49237,
+        55.67627
+      ],
+      "part": "Right crown end wing"
+    }
+  },
+  "x3mmBroad": {
+    "spanMm": 3,
+    "localMaxRadiusMm": 0.1,
+    "sampleCount": 209000,
+    "sagMm": 0.0172,
+    "valley": {
+      "center": {
+        "xyz": [
+          144.02395,
+          2.55543,
+          54.41627
+        ],
+        "part": "Right rolled apron shoulder"
+      },
+      "maxima": [
+        {
+          "xyz": [
+            142.42395,
+            2.59,
+            54.41627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.92395,
+            2.5728,
+            54.41627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            145.42395,
+            2.59,
+            54.41627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ]
+    }
+  },
+  "land": {
+    "edgeExclusionMm": 0.12,
+    "faces": {
+      "Right crown end wing": {
+        "samples": 119122,
+        "low": 2.59,
+        "high": 2.59
+      },
+      "Right front clevis with triangular opening": {
+        "samples": 166742,
+        "low": 2.59,
+        "high": 2.59
+      },
+      "Right rolled apron shoulder": {
+        "samples": 42335,
+        "low": 2.59,
+        "high": 2.59
+      }
+    },
+    "joins": {
+      "Right crown end wing / Right front clevis with triangular opening": {
+        "samples": 233,
+        "low": 2.52163,
+        "high": 2.52265
+      },
+      "Right crown end wing / Right rolled apron shoulder": {
+        "samples": 651,
+        "low": 2.49237,
+        "high": 2.52258
+      },
+      "Right front clevis with triangular opening / Right rolled apron shoulder": {
+        "samples": 317,
+        "low": 2.51556,
+        "high": 2.52264
+      }
+    }
+  },
+  "sections": [
+    {
+      "z": 53.49627,
+      "sag3mm": 0.06737,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.59395,
+              2.59,
+              53.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52263,
+              53.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          },
+          {
+            "xyz": [
+              145.59395,
+              2.59,
+              53.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.06737,
+        "changeMm": [
+          -0.06737,
+          0.06737
+        ]
+      },
+      "maxDelta02mm": 0.06737,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58912,
+            53.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54398,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            53.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52302,
+              53.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52263,
+              53.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 53.99627,
+      "sag3mm": 0.06735,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.59395,
+              2.59,
+              53.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52265,
+              53.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          },
+          {
+            "xyz": [
+              145.59395,
+              2.59,
+              53.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.06735,
+        "changeMm": [
+          -0.06735,
+          0.06735
+        ]
+      },
+      "maxDelta02mm": 0.06735,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58913,
+            53.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54398,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            53.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52301,
+              53.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52265,
+              53.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.30627,
+      "sag3mm": 0.06736,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.59395,
+              2.59,
+              54.30627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52264,
+              54.30627
+            ],
+            "part": "Right front clevis with triangular opening"
+          },
+          {
+            "xyz": [
+              145.59395,
+              2.59,
+              54.30627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.06736,
+        "changeMm": [
+          -0.06736,
+          0.06736
+        ]
+      },
+      "maxDelta02mm": 0.06736,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.5866,
+            54.30627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54397,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            54.30627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52301,
+              54.30627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52264,
+              54.30627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.49627,
+      "sag3mm": 0.07713,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              142.39395,
+              2.59,
+              54.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              143.89395,
+              2.51287,
+              54.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              145.39395,
+              2.59,
+              54.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.07713,
+        "changeMm": [
+          -0.07713,
+          0.07713
+        ]
+      },
+      "maxDelta02mm": 0.07713,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.58299,
+            54.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.52069,
+            54.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58587,
+            54.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54397,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            54.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.89395,
+              2.51287,
+              54.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              143.90395,
+              2.52069,
+              54.49627
+            ],
+            "part": "Right rolled apron shoulder"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52298,
+              54.49627
+            ],
+            "part": "Right rolled apron shoulder"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52263,
+              54.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 54.99627,
+      "sag3mm": 0.075,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.82395,
+              2.59,
+              54.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              143.32395,
+              2.515,
+              54.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.82395,
+              2.59,
+              54.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.075,
+        "changeMm": [
+          -0.075,
+          0.075
+        ]
+      },
+      "maxDelta02mm": 0.075,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.58863,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.5456,
+            54.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.57741,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58914,
+            54.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54397,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            54.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              143.32395,
+              2.515,
+              54.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              143.33395,
+              2.51906,
+              54.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52298,
+              54.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52262,
+              54.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 55.49627,
+      "sag3mm": 0.07302,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              141.25395,
+              2.59,
+              55.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              142.75395,
+              2.51698,
+              55.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              144.25395,
+              2.59,
+              55.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ],
+        "chordDeficitMm": 0.07302,
+        "changeMm": [
+          -0.07302,
+          0.07302
+        ]
+      },
+      "maxDelta02mm": 0.07302,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.56805,
+            55.49627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.56225,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.58992,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58913,
+            55.49627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54397,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            55.49627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              142.75395,
+              2.51698,
+              55.49627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              142.76395,
+              2.51723,
+              55.49627
+            ],
+            "part": "Right rolled apron shoulder"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52297,
+              55.49627
+            ],
+            "part": "Right rolled apron shoulder"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.5226,
+              55.49627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    },
+    {
+      "z": 55.99627,
+      "sag3mm": 0.07472,
+      "valley": {
+        "points": [
+          {
+            "xyz": [
+              140.69395,
+              2.59,
+              55.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              142.19395,
+              2.51528,
+              55.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          },
+          {
+            "xyz": [
+              143.69395,
+              2.59,
+              55.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          }
+        ],
+        "chordDeficitMm": 0.07472,
+        "changeMm": [
+          -0.07472,
+          0.07472
+        ]
+      },
+      "maxDelta02mm": 0.07472,
+      "samples": [
+        {
+          "xyz": [
+            140.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            140.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.10395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            141.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.10395,
+            2.58079,
+            55.99627
+          ],
+          "part": "Right crown end wing"
+        },
+        {
+          "xyz": [
+            142.20395,
+            2.53393,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.30395,
+            2.58733,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            142.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.10395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            143.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.00395,
+            2.58913,
+            55.99627
+          ],
+          "part": "Right rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.10395,
+            2.54397,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.10395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            145.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.10395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.50395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.60395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.70395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.80395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            146.90395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.00395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.10395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.20395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.30395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            147.40395,
+            2.59,
+            55.99627
+          ],
+          "part": "Right front clevis with triangular opening"
+        }
+      ],
+      "join": [
+        [
+          {
+            "xyz": [
+              142.18395,
+              2.51883,
+              55.99627
+            ],
+            "part": "Right crown end wing"
+          },
+          {
+            "xyz": [
+              142.19395,
+              2.51528,
+              55.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          }
+        ],
+        [
+          {
+            "xyz": [
+              144.08395,
+              2.52294,
+              55.99627
+            ],
+            "part": "Right rolled apron shoulder"
+          },
+          {
+            "xyz": [
+              144.09395,
+              2.52259,
+              55.99627
+            ],
+            "part": "Right front clevis with triangular opening"
+          }
+        ]
+      ]
+    }
+  ],
+  "failures": [],
+  "pass": true
+}

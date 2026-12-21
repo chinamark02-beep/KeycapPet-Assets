@@ -1,0 +1,1140 @@
+{
+ "bounds": [
+  -148.95,
+  -60.45,
+  -0.0,
+  148.95,
+  60.45,
+  33.337583
+ ],
+ "solids": 80,
+ "pairs": 3160,
+ "exact": 103,
+ "clashes": [],
+ "triangles": 535186,
+ "unmatchedNormals": 0,
+ "step": 80,
+ "stepValid": 80,
+ "parts": [
+  {
+   "id": "Side_bolt0_R",
+   "bounds": [
+    145.54,
+    -57.964122,
+    10.428249,
+    146.73,
+    -54.424122,
+    13.968249
+   ],
+   "material": "silver",
+   "volume": 10.77803,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_bolt0_L",
+   "bounds": [
+    -146.73,
+    -57.964122,
+    10.428249,
+    -145.54,
+    -54.424122,
+    13.968249
+   ],
+   "material": "silver",
+   "volume": 10.77803,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_hex0_R",
+   "bounds": [
+    146.31,
+    -57.044122,
+    11.462127,
+    146.335,
+    -55.344122,
+    12.93437
+   ],
+   "material": "steel",
+   "volume": 0.04693,
+   "triangles": 20
+  },
+  {
+   "id": "Side_hex0_L",
+   "bounds": [
+    -146.335,
+    -57.044122,
+    11.462127,
+    -146.31,
+    -55.344122,
+    12.93437
+   ],
+   "material": "steel",
+   "volume": 0.04693,
+   "triangles": 20
+  },
+  {
+   "id": "Side_bolt1_R",
+   "bounds": [
+    145.54,
+    -57.220376,
+    2.674746,
+    146.73,
+    -53.680376,
+    6.214746
+   ],
+   "material": "silver",
+   "volume": 10.77803,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_bolt1_L",
+   "bounds": [
+    -146.73,
+    -57.220376,
+    2.674746,
+    -145.54,
+    -53.680376,
+    6.214746
+   ],
+   "material": "silver",
+   "volume": 10.77803,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_hex1_R",
+   "bounds": [
+    146.31,
+    -56.300376,
+    3.708624,
+    146.335,
+    -54.600376,
+    5.180867
+   ],
+   "material": "steel",
+   "volume": 0.04693,
+   "triangles": 20
+  },
+  {
+   "id": "Side_hex1_L",
+   "bounds": [
+    -146.335,
+    -56.300376,
+    3.708624,
+    -146.31,
+    -54.600376,
+    5.180867
+   ],
+   "material": "steel",
+   "volume": 0.04693,
+   "triangles": 20
+  },
+  {
+   "id": "Side_clevis_R",
+   "bounds": [
+    144.1,
+    -60.45,
+    1.15,
+    148.95,
+    -33.438287,
+    18.463184
+   ],
+   "material": "shell",
+   "volume": 833.98061,
+   "triangles": 49070
+  },
+  {
+   "id": "Side_clevis_L",
+   "bounds": [
+    -148.95,
+    -60.45,
+    1.15,
+    -144.1,
+    -33.438287,
+    18.463184
+   ],
+   "material": "shell",
+   "volume": 833.9806,
+   "triangles": 49070
+  },
+  {
+   "id": "Side_hood_R",
+   "bounds": [
+    144.1,
+    23.727007,
+    6.674124,
+    148.95,
+    60.362982,
+    30.90781
+   ],
+   "material": "shell",
+   "volume": 2050.83903,
+   "triangles": 22722
+  },
+  {
+   "id": "Side_hood_L",
+   "bounds": [
+    -148.95,
+    23.727007,
+    6.674124,
+    -144.1,
+    60.362982,
+    30.90781
+   ],
+   "material": "shell",
+   "volume": 2050.83903,
+   "triangles": 22722
+  },
+  {
+   "id": "Side_heel_R",
+   "bounds": [
+    144.1,
+    18.025839,
+    1.15,
+    148.95,
+    60.421931,
+    9.245412
+   ],
+   "material": "shell",
+   "volume": 1004.808,
+   "triangles": 486
+  },
+  {
+   "id": "Side_heel_L",
+   "bounds": [
+    -148.95,
+    18.025839,
+    1.15,
+    -144.1,
+    60.421931,
+    9.245412
+   ],
+   "material": "shell",
+   "volume": 1004.808,
+   "triangles": 486
+  },
+  {
+   "id": "Side_heel_gasket_R",
+   "bounds": [
+    144.11,
+    41.95,
+    6.003338,
+    147.75,
+    60.4,
+    6.654395
+   ],
+   "material": "shell",
+   "volume": 38.7231,
+   "triangles": 40
+  },
+  {
+   "id": "Side_heel_gasket_L",
+   "bounds": [
+    -147.75,
+    41.95,
+    6.003338,
+    -144.11,
+    60.4,
+    6.654395
+   ],
+   "material": "shell",
+   "volume": 38.7231,
+   "triangles": 40
+  },
+  {
+   "id": "Side_release_R",
+   "bounds": [
+    144.16,
+    27.796555,
+    6.713582,
+    148.95,
+    41.343269,
+    18.451596
+   ],
+   "material": "insert",
+   "volume": 575.03934,
+   "triangles": 6972
+  },
+  {
+   "id": "Side_release_L",
+   "bounds": [
+    -148.95,
+    27.796555,
+    6.713582,
+    -144.16,
+    41.343269,
+    18.451596
+   ],
+   "material": "insert",
+   "volume": 575.03934,
+   "triangles": 6972
+  },
+  {
+   "id": "Side_bottom_R",
+   "bounds": [
+    144.1,
+    -34.646749,
+    1.15,
+    146.68,
+    18.832816,
+    5.983609
+   ],
+   "material": "shell",
+   "volume": 627.20421,
+   "triangles": 11356
+  },
+  {
+   "id": "Side_bottom_L",
+   "bounds": [
+    -146.68,
+    -34.646749,
+    1.15,
+    -144.1,
+    18.832816,
+    5.983609
+   ],
+   "material": "shell",
+   "volume": 627.20421,
+   "triangles": 11356
+  },
+  {
+   "id": "Side_fastener_R",
+   "bounds": [
+    144.99,
+    13.98032,
+    1.917669,
+    146.37,
+    17.29832,
+    5.235669
+   ],
+   "material": "silver",
+   "volume": 11.12782,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_fastener_L",
+   "bounds": [
+    -146.37,
+    13.98032,
+    1.917669,
+    -144.99,
+    17.29832,
+    5.235669
+   ],
+   "material": "silver",
+   "volume": 11.12782,
+   "triangles": 5940
+  },
+  {
+   "id": "Side_socket_R",
+   "bounds": [
+    145.95,
+    14.88932,
+    2.92715,
+    145.96,
+    16.38932,
+    4.226188
+   ],
+   "material": "steel",
+   "volume": 0.01461,
+   "triangles": 20
+  },
+  {
+   "id": "Side_socket_L",
+   "bounds": [
+    -145.96,
+    14.88932,
+    2.92715,
+    -145.95,
+    16.38932,
+    4.226188
+   ],
+   "material": "steel",
+   "volume": 0.01461,
+   "triangles": 20
+  },
+  {
+   "id": "Side_lintel_R",
+   "bounds": [
+    144.1,
+    -51.730363,
+    6.080571,
+    147.53,
+    25.111532,
+    25.875128
+   ],
+   "material": "shell",
+   "volume": 1602.89588,
+   "triangles": 23620
+  },
+  {
+   "id": "Side_lintel_L",
+   "bounds": [
+    -147.53,
+    -51.730363,
+    6.080571,
+    -144.1,
+    25.111532,
+    25.875128
+   ],
+   "material": "shell",
+   "volume": 1602.89589,
+   "triangles": 23620
+  },
+  {
+   "id": "Apron_front",
+   "bounds": [
+    -144.1,
+    -60.45,
+    1.15,
+    144.1,
+    -49.96,
+    18.214718
+   ],
+   "material": "shell",
+   "volume": 17161.3927,
+   "triangles": 1686
+  },
+  {
+   "id": "Apron_lining",
+   "bounds": [
+    -110.905261,
+    -51.84,
+    6.03,
+    110.905261,
+    -51.8,
+    8.22
+   ],
+   "material": "steel",
+   "volume": 19.4306,
+   "triangles": 12
+  },
+  {
+   "id": "Apron_sill",
+   "bounds": [
+    -124.041367,
+    -59.1,
+    11.67,
+    124.041367,
+    -59.03,
+    16.141083
+   ],
+   "material": "rose",
+   "volume": 76.42158,
+   "triangles": 156
+  },
+  {
+   "id": "Apron_span",
+   "bounds": [
+    -93.685477,
+    -58.765,
+    12.66,
+    93.685477,
+    -49.96,
+    18.639497
+   ],
+   "material": "shell",
+   "volume": 8642.74202,
+   "triangles": 124
+  },
+  {
+   "id": "Apron_end_R",
+   "bounds": [
+    96.878049,
+    -58.765,
+    12.66,
+    144.1,
+    -49.96,
+    18.639497
+   ],
+   "material": "shell",
+   "volume": 2010.16178,
+   "triangles": 460
+  },
+  {
+   "id": "Apron_end_L",
+   "bounds": [
+    -144.1,
+    -58.765,
+    12.66,
+    -96.878049,
+    -49.96,
+    18.639497
+   ],
+   "material": "shell",
+   "volume": 2010.16178,
+   "triangles": 460
+  },
+  {
+   "id": "Apron_splice_R",
+   "bounds": [
+    93.718477,
+    -58.765,
+    12.66,
+    96.845049,
+    -49.96,
+    18.639497
+   ],
+   "material": "rose",
+   "volume": 144.21742,
+   "triangles": 124
+  },
+  {
+   "id": "Apron_splice_L",
+   "bounds": [
+    -96.845049,
+    -58.765,
+    12.66,
+    -93.718477,
+    -49.96,
+    18.639497
+   ],
+   "material": "rose",
+   "volume": 144.21742,
+   "triangles": 124
+  },
+  {
+   "id": "Apron_floorstud_1",
+   "bounds": [
+    136.41,
+    -55.87,
+    4.53,
+    138.19,
+    -54.09,
+    4.98
+   ],
+   "material": "steel",
+   "volume": 1.00495,
+   "triangles": 5940
+  },
+  {
+   "id": "Apron_floorstud_-1",
+   "bounds": [
+    -138.19,
+    -55.87,
+    4.53,
+    -136.41,
+    -54.09,
+    4.98
+   ],
+   "material": "steel",
+   "volume": 1.00495,
+   "triangles": 5940
+  },
+  {
+   "id": "floor_foundation",
+   "bounds": [
+    -144.1,
+    -59.3,
+    2.9,
+    144.1,
+    59.3,
+    5.65
+   ],
+   "material": "shell",
+   "volume": 93542.71007,
+   "triangles": 652
+  },
+  {
+   "id": "floor_rear_edge",
+   "bounds": [
+    -144.1,
+    56.9,
+    1.45,
+    144.1,
+    59.3,
+    2.9
+   ],
+   "material": "shell",
+   "volume": 996.72948,
+   "triangles": 2636
+  },
+  {
+   "id": "floor_front_edge",
+   "bounds": [
+    -144.1,
+    -59.3,
+    1.53,
+    144.1,
+    -57.28,
+    2.9
+   ],
+   "material": "shell",
+   "volume": 792.45361,
+   "triangles": 2636
+  },
+  {
+   "id": "floor_lettered_weight",
+   "bounds": [
+    -102.89,
+    -6.895,
+    1.15,
+    102.89,
+    23.995,
+    2.68
+   ],
+   "material": "rose",
+   "volume": 6864.6087,
+   "triangles": 16324
+  },
+  {
+   "id": "floor_specular_liner",
+   "bounds": [
+    -103.1,
+    -7.14,
+    2.68,
+    103.1,
+    24.24,
+    2.9
+   ],
+   "material": "mirror",
+   "volume": 1420.34776,
+   "triangles": 316
+  },
+  {
+   "id": "floor_side_tab_esc",
+   "bounds": [
+    -137.43,
+    -0.83,
+    1.33,
+    -133.37,
+    11.93,
+    2.9
+   ],
+   "material": "light",
+   "volume": 78.66006,
+   "triangles": 3356
+  },
+  {
+   "id": "floor_fluted_link_esc",
+   "bounds": [
+    -98.09,
+    -27.55,
+    1.25,
+    -92.11,
+    -8.81,
+    2.9
+   ],
+   "material": "rose",
+   "volume": 165.01374,
+   "triangles": 4532
+  },
+  {
+   "id": "floor_side_tab_backspace",
+   "bounds": [
+    133.37,
+    -0.83,
+    1.33,
+    137.43,
+    11.93,
+    2.9
+   ],
+   "material": "light",
+   "volume": 78.66006,
+   "triangles": 3356
+  },
+  {
+   "id": "floor_fluted_link_backspace",
+   "bounds": [
+    92.11,
+    -27.55,
+    1.25,
+    98.09,
+    -8.81,
+    2.9
+   ],
+   "material": "rose",
+   "volume": 165.01374,
+   "triangles": 4532
+  },
+  {
+   "id": "floor_oval_patch",
+   "bounds": [
+    -33.48,
+    44.125,
+    1.74,
+    36.02,
+    50.075,
+    2.19
+   ],
+   "material": "shell",
+   "volume": 180.49392,
+   "triangles": 3356
+  },
+  {
+   "id": "floor_front_centre",
+   "bounds": [
+    -71.91,
+    -27.54,
+    1.41,
+    72.81,
+    -20.62,
+    2.08
+   ],
+   "material": "shell",
+   "volume": 660.95046,
+   "triangles": 2156
+  },
+  {
+   "id": "floor_port_ring",
+   "bounds": [
+    -134.19,
+    22.3,
+    1.16,
+    -114.31,
+    42.18,
+    2.9
+   ],
+   "material": "steel",
+   "volume": 194.61303,
+   "triangles": 5092
+  },
+  {
+   "id": "floor_port_disc",
+   "bounds": [
+    -132.03,
+    24.46,
+    1.21,
+    -116.47,
+    40.02,
+    2.9
+   ],
+   "material": "silver",
+   "volume": 315.26998,
+   "triangles": 3888
+  },
+  {
+   "id": "floor_port_tab",
+   "bounds": [
+    -132.8,
+    31.05,
+    1.18,
+    -128.96,
+    33.43,
+    1.91
+   ],
+   "material": "rose",
+   "volume": 6.24973,
+   "triangles": 3356
+  },
+  {
+   "id": "floor_screw_a42",
+   "bounds": [
+    -44.38,
+    -56.9,
+    1.35,
+    -40.54,
+    -53.06,
+    2.9
+   ],
+   "material": "steel",
+   "volume": 15.73391,
+   "triangles": 4064
+  },
+  {
+   "id": "floor_screw_a137",
+   "bounds": [
+    -139.22,
+    -56.9,
+    1.35,
+    -135.38,
+    -53.06,
+    2.9
+   ],
+   "material": "steel",
+   "volume": 15.73391,
+   "triangles": 4064
+  },
+  {
+   "id": "floor_tread_back_left",
+   "bounds": [
+    -134.67,
+    51.075,
+    -0.0,
+    -103.43,
+    55.445,
+    2.9
+   ],
+   "material": "rubber",
+   "volume": 379.05271,
+   "triangles": 4852
+  },
+  {
+   "id": "floor_tread_front_left",
+   "bounds": [
+    -134.27,
+    -54.285,
+    -0.0,
+    -103.03,
+    -49.915,
+    2.9
+   ],
+   "material": "rubber",
+   "volume": 379.05271,
+   "triangles": 4852
+  },
+  {
+   "id": "floor_screw_b42",
+   "bounds": [
+    40.54,
+    -56.9,
+    1.35,
+    44.38,
+    -53.06,
+    2.9
+   ],
+   "material": "steel",
+   "volume": 15.73391,
+   "triangles": 4064
+  },
+  {
+   "id": "floor_screw_b137",
+   "bounds": [
+    135.38,
+    -56.9,
+    1.35,
+    139.22,
+    -53.06,
+    2.9
+   ],
+   "material": "steel",
+   "volume": 15.73391,
+   "triangles": 4064
+  },
+  {
+   "id": "floor_tread_back_right",
+   "bounds": [
+    104.53,
+    50.315,
+    -0.0,
+    135.77,
+    54.685,
+    2.9
+   ],
+   "material": "rubber",
+   "volume": 379.05271,
+   "triangles": 4852
+  },
+  {
+   "id": "floor_tread_front_right",
+   "bounds": [
+    103.03,
+    -54.285,
+    -0.0,
+    134.27,
+    -49.915,
+    2.9
+   ],
+   "material": "rubber",
+   "volume": 379.05271,
+   "triangles": 4852
+  },
+  {
+   "id": "floor_blank_recess",
+   "bounds": [
+    97.91,
+    -48.69,
+    1.26,
+    140.17,
+    -32.01,
+    1.53
+   ],
+   "material": "shell",
+   "volume": 189.90902,
+   "triangles": 3356
+  },
+  {
+   "id": "floor_front_band",
+   "bounds": [
+    -144.1,
+    -57.15,
+    1.15,
+    144.1,
+    -31.12,
+    2.9
+   ],
+   "material": "shell",
+   "volume": 12148.70097,
+   "triangles": 20544
+  },
+  {
+   "id": "floor_main_plate",
+   "bounds": [
+    -144.1,
+    -30.86,
+    1.15,
+    144.1,
+    56.8,
+    2.9
+   ],
+   "material": "shell",
+   "volume": 22001.81399,
+   "triangles": 42198
+  },
+  {
+   "id": "rear_bridge",
+   "bounds": [
+    -144.1,
+    46.6,
+    5.9,
+    144.1,
+    60.45,
+    30.918
+   ],
+   "material": "shell",
+   "volume": 67205.13331,
+   "triangles": 804
+  },
+  {
+   "id": "rear_nameplate",
+   "bounds": [
+    -143.49,
+    47.257798,
+    26.918974,
+    -77.243511,
+    57.000246,
+    33.337583
+   ],
+   "material": "rose",
+   "volume": 3215.0988,
+   "triangles": 7466
+  },
+  {
+   "id": "rear_hex_00",
+   "bounds": [
+    134.09719,
+    57.474207,
+    16.843259,
+    137.987191,
+    59.028915,
+    20.786274
+   ],
+   "material": "steel",
+   "volume": 12.89254,
+   "triangles": 5940
+  },
+  {
+   "id": "rear_hex_01",
+   "bounds": [
+    134.09719,
+    58.350861,
+    7.738851,
+    137.98719,
+    59.90557,
+    11.681866
+   ],
+   "material": "steel",
+   "volume": 12.89254,
+   "triangles": 5940
+  },
+  {
+   "id": "rear_hex_10",
+   "bounds": [
+    -75.999093,
+    57.474207,
+    16.843259,
+    -72.109093,
+    59.028915,
+    20.786274
+   ],
+   "material": "steel",
+   "volume": 12.89254,
+   "triangles": 5940
+  },
+  {
+   "id": "rear_hex_11",
+   "bounds": [
+    -75.999093,
+    58.350861,
+    7.738851,
+    -72.109093,
+    59.90557,
+    11.681866
+   ],
+   "material": "steel",
+   "volume": 12.89254,
+   "triangles": 5940
+  },
+  {
+   "id": "rear_cooling_plate",
+   "bounds": [
+    -80.198412,
+    54.173478,
+    6.656541,
+    141.382244,
+    60.066359,
+    21.76931
+   ],
+   "material": "shell",
+   "volume": 13334.66567,
+   "triangles": 8740
+  },
+  {
+   "id": "rear_cover",
+   "bounds": [
+    -108.67202,
+    54.169828,
+    6.652891,
+    -80.353412,
+    59.701712,
+    21.737497
+   ],
+   "material": "shell",
+   "volume": 1735.35951,
+   "triangles": 6396
+  },
+  {
+   "id": "rear_socket_bezel",
+   "bounds": [
+    -141.356734,
+    54.172109,
+    6.655172,
+    -108.82202,
+    60.067727,
+    21.770679
+   ],
+   "material": "shell",
+   "volume": 1480.51984,
+   "triangles": 6880
+  },
+  {
+   "id": "rear_type_c_shell",
+   "bounds": [
+    -128.645223,
+    54.9269,
+    9.780534,
+    -119.460223,
+    55.84071,
+    13.28505
+   ],
+   "material": "silver",
+   "volume": 3.58839,
+   "triangles": 6720
+  },
+  {
+   "id": "rear_type_c_shadow",
+   "bounds": [
+    -128.342723,
+    54.948606,
+    10.085599,
+    -119.762723,
+    55.400937,
+    12.93973
+   ],
+   "material": "dark",
+   "volume": 4.14041,
+   "triangles": 316
+  },
+  {
+   "id": "rear_type_c_tongue",
+   "bounds": [
+    -127.402723,
+    55.234745,
+    11.152098,
+    -120.702723,
+    55.542819,
+    11.914445
+   ],
+   "material": "steel",
+   "volume": 1.21706,
+   "triangles": 6396
+  },
+  {
+   "id": "Tray_rear",
+   "bounds": [
+    -144.1,
+    59.3,
+    1.505383,
+    144.1,
+    60.45,
+    5.65
+   ],
+   "material": "shell",
+   "volume": 1203.61311,
+   "triangles": 3312
+  },
+  {
+   "id": "Tray_ribbon",
+   "bounds": [
+    -144.08,
+    46.6,
+    5.65,
+    144.08,
+    59.66,
+    5.9
+   ],
+   "material": "rose",
+   "volume": 940.8424,
+   "triangles": 12
+  },
+  {
+   "id": "Mount_cutouts",
+   "bounds": [
+    -143.59,
+    -49.639892,
+    8.891442,
+    143.59,
+    45.664492,
+    19.350228
+   ],
+   "material": "silver",
+   "volume": 18690.24412,
+   "triangles": 23320
+  },
+  {
+   "id": "Mount_lightguide",
+   "bounds": [
+    -143.59,
+    -49.515293,
+    6.412906,
+    143.59,
+    45.903148,
+    18.056213
+   ],
+   "material": "light",
+   "volume": 68373.19119,
+   "triangles": 316
+  },
+  {
+   "id": "Mount_pcb",
+   "bounds": [
+    -143.59,
+    -49.276637,
+    5.865438,
+    143.59,
+    45.955863,
+    15.577676
+   ],
+   "material": "dark",
+   "volume": 15102.51211,
+   "triangles": 316
+  },
+  {
+   "id": "Mount_applique_L",
+   "bounds": [
+    -144.05,
+    -49.74,
+    5.8,
+    -143.6,
+    45.3,
+    21.830196
+   ],
+   "material": "light",
+   "volume": 511.69201,
+   "triangles": 1808
+  },
+  {
+   "id": "Mount_applique_R",
+   "bounds": [
+    143.6,
+    -49.74,
+    5.8,
+    144.05,
+    45.3,
+    21.830196
+   ],
+   "material": "light",
+   "volume": 512.6503,
+   "triangles": 1356
+  }
+ ]
+}

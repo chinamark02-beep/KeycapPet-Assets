@@ -1,0 +1,567 @@
+{
+  "sha256": "8c53a327c95c697bb5e0a66cd420c4fb60d920b21f6c31d020d0476b00b269f5",
+  "sideName": "left",
+  "mirroredX": true,
+  "stepMm": 0.005,
+  "triangles": 43515,
+  "top": {
+    "axes": "XZ / depth Y",
+    "bounds": [
+      146.6,
+      147.95,
+      48,
+      51.1
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.01204,
+      "count": 166780,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            147.94198,
+            2.46537,
+            48.00314
+          ],
+          "part": "Left sculpted upper flange extension"
+        },
+        {
+          "xyz": [
+            147.94698,
+            2.45333,
+            48.00314
+          ],
+          "part": "Left sculpted upper flange extension"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Z",
+      "peakMm": 0.0047,
+      "count": 167130,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            147.94698,
+            2.45333,
+            48.00314
+          ],
+          "part": "Left sculpted upper flange extension"
+        },
+        {
+          "xyz": [
+            147.94698,
+            2.45803,
+            48.00814
+          ],
+          "part": "Left sculpted upper flange extension"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "spanMm": 0,
+        "pair": [
+          {
+            "xyz": [
+              147.33198,
+              2.59,
+              48.00314
+            ],
+            "part": "Left sculpted upper flange extension"
+          },
+          {
+            "xyz": [
+              147.35198,
+              2.59,
+              48.00314
+            ],
+            "part": "Left sculpted upper flange extension"
+          }
+        ]
+      },
+      {
+        "spanMm": 0,
+        "pair": [
+          {
+            "xyz": [
+              147.33198,
+              2.59,
+              48.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          },
+          {
+            "xyz": [
+              147.35198,
+              2.59,
+              48.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          }
+        ]
+      },
+      {
+        "spanMm": 0,
+        "pair": [
+          {
+            "xyz": [
+              147.33198,
+              2.59,
+              49.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          },
+          {
+            "xyz": [
+              147.35198,
+              2.59,
+              49.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          }
+        ]
+      },
+      {
+        "spanMm": 0,
+        "pair": [
+          {
+            "xyz": [
+              147.33198,
+              2.59,
+              50.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          },
+          {
+            "xyz": [
+              147.35198,
+              2.59,
+              50.99814
+            ],
+            "part": "Left sculpted upper flange extension"
+          }
+        ]
+      }
+    ]
+  },
+  "frontLower": {
+    "axes": "XY / depth Z",
+    "bounds": [
+      143.67,
+      145.1,
+      -14.8,
+      -13.4
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.04348,
+      "count": 79800,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.08198,
+            -14.79686,
+            59.43552
+          ],
+          "part": "Front wall, two flared ducts and continuous slot"
+        },
+        {
+          "xyz": [
+            144.08698,
+            -14.79686,
+            59.39204
+          ],
+          "part": "Front wall, two flared ducts and continuous slot"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Y",
+      "peakMm": 0.01207,
+      "count": 79794,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.08698,
+            -14.79187,
+            59.40411
+          ],
+          "part": "Front wall, two flared ducts and continuous slot"
+        },
+        {
+          "xyz": [
+            144.08698,
+            -14.78686,
+            59.41618
+          ],
+          "part": "Front wall, two flared ducts and continuous slot"
+        }
+      ]
+    }
+  },
+  "frontUpper": {
+    "axes": "XY / depth Z",
+    "bounds": [
+      143.67,
+      145.1,
+      1.25,
+      1.61
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.02137,
+      "count": 20520,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.08198,
+            1.60814,
+            59.49519
+          ],
+          "part": "Left rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.08698,
+            1.60814,
+            59.47381
+          ],
+          "part": "Left rolled apron shoulder"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Y",
+      "peakMm": 0.00403,
+      "count": 20306,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.08698,
+            1.53314,
+            59.53425
+          ],
+          "part": "Left rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.08698,
+            1.53814,
+            59.53023
+          ],
+          "part": "Left rolled apron shoulder"
+        }
+      ]
+    }
+  },
+  "side": {
+    "axes": "ZY / depth X",
+    "bounds": [
+      47.9,
+      51.9,
+      -1.9,
+      2.4
+    ],
+    "horizontal": {
+      "along": "Z",
+      "peakMm": 0.00475,
+      "count": 687140,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            148.91976,
+            1.11814,
+            50.74198
+          ],
+          "part": "Left front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            148.92452,
+            1.11814,
+            50.74698
+          ],
+          "part": "Left front clevis with triangular opening"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Y",
+      "peakMm": 0.00273,
+      "count": 687200,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            148.94549,
+            2.38813,
+            51.14698
+          ],
+          "part": "Left sculpted upper flange extension"
+        },
+        {
+          "xyz": [
+            148.94822,
+            2.39313,
+            51.14698
+          ],
+          "part": "Left sculpted upper flange extension"
+        }
+      ]
+    }
+  },
+  "fn": {
+    "axes": "XZ / depth Y",
+    "bounds": [
+      143.89,
+      145.25,
+      49.94,
+      52.1
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.06244,
+      "count": 117072,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.09198,
+            2.46825,
+            51.62314
+          ],
+          "part": "Left front clevis with triangular opening"
+        },
+        {
+          "xyz": [
+            144.09698,
+            2.53069,
+            51.62314
+          ],
+          "part": "Left sculpted upper flange extension"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Z",
+      "peakMm": 0.04715,
+      "count": 117232,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.09198,
+            2.51539,
+            51.61813
+          ],
+          "part": "Left sculpted upper flange extension"
+        },
+        {
+          "xyz": [
+            144.09198,
+            2.46825,
+            51.62314
+          ],
+          "part": "Left front clevis with triangular opening"
+        }
+      ]
+    }
+  },
+  "handoff": {
+    "axes": "XZ / depth Y",
+    "bounds": [
+      144.79,
+      147.12,
+      37.95,
+      40
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0,
+      "count": 190650,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.79198,
+            2.59,
+            37.95314
+          ],
+          "part": "Left sculpted upper flange with stepped heel and lower chamfer"
+        },
+        {
+          "xyz": [
+            144.79698,
+            2.59,
+            37.95314
+          ],
+          "part": "Left sculpted upper flange with stepped heel and lower chamfer"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Z",
+      "peakMm": 0,
+      "count": 190594,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.79198,
+            2.59,
+            37.95314
+          ],
+          "part": "Left sculpted upper flange with stepped heel and lower chamfer"
+        },
+        {
+          "xyz": [
+            144.79198,
+            2.59,
+            37.95814
+          ],
+          "part": "Left sculpted upper flange with stepped heel and lower chamfer"
+        }
+      ]
+    }
+  },
+  "shoulder": {
+    "axes": "XZ / depth Y",
+    "bounds": [
+      144,
+      145.1,
+      52.1,
+      59.5
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.02652,
+      "count": 324120,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.08198,
+            1.67273,
+            59.44314
+          ],
+          "part": "Left rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.08698,
+            1.6462,
+            59.44314
+          ],
+          "part": "Left rolled apron shoulder"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Z",
+      "peakMm": 0.02423,
+      "count": 325380,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            144.03198,
+            2.49473,
+            54.37814
+          ],
+          "part": "Left rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            144.03198,
+            2.51895,
+            54.38314
+          ],
+          "part": "Left rolled apron shoulder"
+        }
+      ]
+    }
+  },
+  "mitre": {
+    "axes": "XZ / depth Y",
+    "bounds": [
+      140.1,
+      144.58,
+      53.32,
+      57.9
+    ],
+    "horizontal": {
+      "along": "X",
+      "peakMm": 0.02501,
+      "count": 819820,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            142.13698,
+            2.51707,
+            56.03814
+          ],
+          "part": "Left crown end wing"
+        },
+        {
+          "xyz": [
+            142.14198,
+            2.49206,
+            56.03814
+          ],
+          "part": "Left crown end wing"
+        }
+      ]
+    },
+    "vertical": {
+      "along": "Z",
+      "peakMm": 0.03042,
+      "count": 819840,
+      "missing": 0,
+      "above025": 0,
+      "pair": [
+        {
+          "xyz": [
+            140.50698,
+            2.49224,
+            57.25314
+          ],
+          "part": "Left rolled apron shoulder"
+        },
+        {
+          "xyz": [
+            140.50698,
+            2.52265,
+            57.25814
+          ],
+          "part": "Left rolled apron shoulder"
+        }
+      ]
+    }
+  },
+  "failures": [],
+  "pass": true
+}

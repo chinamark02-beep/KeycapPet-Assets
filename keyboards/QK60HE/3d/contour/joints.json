@@ -1,0 +1,257 @@
+{
+  "step": 0.05,
+  "absent": [],
+  "results": [
+    {
+      "id": "lf",
+      "label": "apron",
+      "axis": "X",
+      "peak": 0,
+      "at": [
+        -144.35,
+        59
+      ],
+      "samples": 1515,
+      "missing": 0,
+      "limit": 0.15,
+      "pass": true
+    },
+    {
+      "id": "lf",
+      "label": "ear",
+      "axis": "X",
+      "peak": 0,
+      "at": [
+        -144.35,
+        50.25
+      ],
+      "samples": 1748,
+      "missing": 0,
+      "limit": 0.16,
+      "pass": true
+    },
+    {
+      "id": "lf",
+      "label": "girder",
+      "axis": "Z",
+      "peak": 0.0218,
+      "at": [
+        -144.8,
+        51.65
+      ],
+      "samples": 3600,
+      "missing": 0,
+      "limit": 0.16,
+      "pass": true
+    },
+    {
+      "id": "lf",
+      "label": "flare",
+      "straight": 147.3,
+      "nose": 148.9,
+      "end": 148,
+      "pass": true
+    },
+    {
+      "id": "rf",
+      "label": "apron",
+      "axis": "X",
+      "peak": 0,
+      "at": [
+        144.35,
+        59
+      ],
+      "samples": 1515,
+      "missing": 0,
+      "limit": 0.15,
+      "pass": true
+    },
+    {
+      "id": "rf",
+      "label": "ear",
+      "axis": "X",
+      "peak": 0,
+      "at": [
+        144.35,
+        50.25
+      ],
+      "samples": 1748,
+      "missing": 0,
+      "limit": 0.16,
+      "pass": true
+    },
+    {
+      "id": "rf",
+      "label": "girder",
+      "axis": "Z",
+      "peak": 0.0218,
+      "at": [
+        144.8,
+        51.65
+      ],
+      "samples": 3600,
+      "missing": 0,
+      "limit": 0.16,
+      "pass": true
+    },
+    {
+      "id": "rf",
+      "label": "flare",
+      "straight": 147.3,
+      "nose": 148.9,
+      "end": 148,
+      "pass": true
+    },
+    {
+      "id": "rr",
+      "label": "upper return",
+      "axis": "X",
+      "peak": 0.1121,
+      "at": [
+        143.45,
+        -49.45
+      ],
+      "samples": 6327,
+      "missing": 0,
+      "limit": 0.14,
+      "pass": true
+    },
+    {
+      "id": "rr",
+      "label": "rear ledge",
+      "axis": "X",
+      "peak": 0.0176,
+      "at": [
+        140.9,
+        -52.2
+      ],
+      "samples": 15252,
+      "missing": 0,
+      "limit": 0.09,
+      "pass": true
+    },
+    {
+      "id": "rr",
+      "label": "back of cheek",
+      "axis": "Z",
+      "peak": 0.024,
+      "at": [
+        144.85,
+        -56.95
+      ],
+      "samples": 1620,
+      "missing": 0,
+      "limit": 0.1,
+      "pass": true
+    },
+    {
+      "id": "lr",
+      "label": "outside insert",
+      "axis": "Z",
+      "peak": 0.001,
+      "at": [
+        -145.3,
+        -54.2
+      ],
+      "samples": 814,
+      "missing": 0,
+      "limit": 0.08,
+      "pass": true
+    },
+    {
+      "id": "lr",
+      "label": "heel",
+      "axis": "X",
+      "peak": 0.017,
+      "at": [
+        -139,
+        -57.35
+      ],
+      "samples": 2048,
+      "missing": 0,
+      "limit": 0.08,
+      "pass": true
+    },
+    {
+      "id": "rr",
+      "label": "terminal face",
+      "axis": "X",
+      "peak": 0.002,
+      "at": [
+        145.05,
+        -56.15
+      ],
+      "samples": 320,
+      "missing": 0,
+      "limit": 0.015,
+      "pass": true
+    },
+    {
+      "id": "rr",
+      "label": "rolled surface",
+      "axis": "X",
+      "peak": 0.0038,
+      "at": [
+        143.25,
+        -58.05
+      ],
+      "samples": 182,
+      "missing": 0,
+      "limit": 0.015,
+      "pass": true
+    }
+  ],
+  "gaps": [
+    {
+      "label": "badge at Y=2.4",
+      "samples": 91,
+      "expected": 91,
+      "low": 0.1632,
+      "high": 0.241,
+      "min": 0.1,
+      "max": 0.36,
+      "pass": true
+    },
+    {
+      "label": "badge at Y=2.5",
+      "samples": 91,
+      "expected": 91,
+      "low": 0.1634,
+      "high": 0.2423,
+      "min": 0.1,
+      "max": 0.36,
+      "pass": true
+    },
+    {
+      "label": "badge at Y=2.61",
+      "samples": 91,
+      "expected": 91,
+      "low": 0.1629,
+      "high": 0.2431,
+      "min": 0.1,
+      "max": 0.36,
+      "pass": true
+    },
+    {
+      "label": "inner lip",
+      "samples": 182,
+      "expected": 182,
+      "low": 0.0279,
+      "high": 0.0731,
+      "min": 0.01,
+      "max": 0.1,
+      "pass": true
+    },
+    {
+      "label": "outer seam",
+      "samples": 182,
+      "expected": 182,
+      "low": 0.7232,
+      "high": 0.801,
+      "min": 0.65,
+      "max": 0.87,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

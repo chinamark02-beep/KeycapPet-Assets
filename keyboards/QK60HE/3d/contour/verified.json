@@ -1,0 +1,9 @@
+{
+  "stepSha256": "50be13b0a4ea7a1d0beb8176a4f7571859be8f03a4802129b9f732884283c464",
+  "dataSha256": "417a1a858396fc831cfe343a4e54c6a6e9b1b12458bbfc831fe07be51b604cc5",
+  "testedPairs": 820,
+  "broadPhaseHits": 54,
+  "maxOverlapMm3": 0,
+  "triangles": 221076,
+  "opposedNormals": []
+}
