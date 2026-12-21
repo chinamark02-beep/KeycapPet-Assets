@@ -1,0 +1,184 @@
+{
+  "imageRegistrationMeanError": {
+    "fitPx": 2.743127282368861,
+    "heldPx": 4.148897360996092
+  },
+  "models": {
+    "basalt": {
+      "sha256": "53af4e492e71355b82979247d777ff5e835cd3c7c9b615d45ddbf1559e5d2309",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 0.9857469646313567,
+      "binaryBelow98": {},
+      "coverageIoUMinimum": 0.9993706941604614,
+      "maxCoverageChange": 0.008324503898620605,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "signal": 1,
+        "ash": 56,
+        "coal": 23
+      },
+      "frames": {
+        "match": "a2784bce1dea9fe199d0eedd2ce032a2d0453aef8cc4fc10cbb6a0500301f7ac",
+        "areas": "5828e0db035444d124ee849bf73d71b8cbaa897cbb3d0d154eed8083fbe88426",
+        "left": "e2ec56da00ed144c1d188520b89bbe5750813f113e016f9d6c4da50ee93c8a8f",
+        "rear": "7b868136961d928f2f0e245f17e6ca54c783f645a4812c67e2df79ba6cb4fe5a"
+      },
+      "imageSource": "basalt/qwertykeys.png"
+    },
+    "tyrian": {
+      "sha256": "c99a65b285b565ffc12af9d159ba1aa898d0cad8e18a250e8b0428a781582e5c",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 1.0,
+      "binaryBelow98": {},
+      "coverageIoUMinimum": 1.0,
+      "maxCoverageChange": 0.0,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "berry": 2,
+        "iris": 36,
+        "mauve": 20,
+        "lilac": 22
+      },
+      "frames": {
+        "match": "cc7fefabfb4fd6133029bf1a44a131655d6eaad9ff81ee2514ffbcac0f0aaa6f",
+        "areas": "6a5aa14711f9902cbd18e82bdad9a2f52b08c6ed17903ea0f139dfab8afa4aac",
+        "left": "d625c40ce614ec32faf251aca52e9d95bcc7dd854479bfbc7d57221eca08a7a0",
+        "rear": "136ea58b494c30b8eb076cbac3b84558f1fa56c6ed8b47bf6540506b295356ed"
+      },
+      "imageSource": "official/04.png"
+    },
+    "ice": {
+      "sha256": "2169e03644f06b80238bfa892d0a6d87c36d83917572d41abed5212394230676",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 0.9860690490611751,
+      "binaryBelow98": {},
+      "coverageIoUMinimum": 0.9993335604667664,
+      "maxCoverageChange": 0.008504211902618408,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "rose": 4,
+        "blue": 58,
+        "cream": 18
+      },
+      "frames": {
+        "match": "78143a77d07379970bc387ce0e9985cf16842fc7c282b4e298a1c1ff687925fc",
+        "areas": "ce8816344a4f5e6248cdfe5c9bf800572de04a6be035dc08c4d15354575288c5",
+        "left": "8fc51ec6cc7c2cda9809605170f047ebb8f70a5195b11d00f9a8d555d9f33a19",
+        "rear": "e8799159176e70aeaf25fce3995291b6c8d60ba7102c63b53cf518e518572bd4"
+      },
+      "imageSource": "anodized/ice.png"
+    },
+    "light": {
+      "sha256": "c21059329a298d86f110d7e8dc981c98ad47432c530355e546e78f7527caf9d5",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 0.9877928726127191,
+      "binaryBelow98": {},
+      "coverageIoUMinimum": 0.9990378618240356,
+      "maxCoverageChange": 0.010481834411621094,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "sand": 5,
+        "porcelain": 59,
+        "oat": 16
+      },
+      "frames": {
+        "match": "26f13fdaff04efed1fd4afbbc4f51b5636d52b315dc5fe4cc9e4dea0368fca36",
+        "areas": "240d903f2faaf5c3e505a57121581bef54a5b3e22be8f62decafed8c81d84ffa",
+        "left": "3725f91ee57e21853c8d4bd6fdb23e3d8bda95fdc60eeb37359e8ea4149785e6",
+        "rear": "0638fc00eb991b1f01f7be9cea57671f553d779a3ad75579c1325ae2d049038d"
+      },
+      "imageSource": "anodized/light.png"
+    },
+    "sage": {
+      "sha256": "51de9e7734c743706605d77ea819210573f7c4250c0f86483ce847e1ec4bfe48",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 0.9857469646313567,
+      "binaryBelow98": {},
+      "coverageIoUMinimum": 0.9994756579399109,
+      "maxCoverageChange": 0.009030461311340332,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "milk": 7,
+        "sage": 38,
+        "pear": 24,
+        "bud": 11
+      },
+      "frames": {
+        "match": "dc79124d60c339dab1edaccf76c613f7e8816a85b254e7e75e6ff61882b8ee01",
+        "areas": "1b6e8f2119feb174b7144d028b53f533fab782b9f86f8740dbd9ba04a591b1cf",
+        "left": "2e3016b1ddaf3744213e0b349eceba771a2e46cb39cd6185a3712b9c486acf63",
+        "rear": "3d7e81ce6e4748f640b912e2a4421648164c43db17b02d4b34100f8717b0bf28"
+      },
+      "imageSource": "anodized/sage.png"
+    },
+    "gold": {
+      "sha256": "f188c9249824b2a5ce12580c37069f0629568ec0013d47ee3b431ff262f91d92",
+      "geometryAndTransformsSHA256": "94f32542cf1b2e149b913f9c767da11680fa8073e939036de45571e41855b189",
+      "parts": 391,
+      "pressPairs": 80,
+      "binaryIoUMinimum": 0.969403563129357,
+      "binaryBelow98": {
+        "Delete": {
+          "binary": 0.9781791907514451,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.999364972114563
+        },
+        "Tab": {
+          "binary": 0.9799645960733827,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9995392560958862
+        },
+        "PageUp": {
+          "binary": 0.9721303130567575,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9994809627532959
+        },
+        "CapsLock": {
+          "binary": 0.9789422135161606,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9992929697036743
+        },
+        "ControlLeft": {
+          "binary": 0.9755171759347124,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9992607831954956
+        },
+        "MetaLeft": {
+          "binary": 0.9760181930948936,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9992626905441284
+        },
+        "AltRight": {
+          "binary": 0.969403563129357,
+          "maxFromHalf": 0.003595679998397827,
+          "coverage": 0.9993797540664673
+        }
+      },
+      "coverageIoUMinimum": 0.9992607831954956,
+      "maxCoverageChange": 0.009950578212738037,
+      "wrongGroups": [],
+      "paletteCounts": {
+        "honey": 6,
+        "porcelain": 59,
+        "cocoa": 15
+      },
+      "frames": {
+        "match": "37e862c5b47846c67dd2b7e21178c3b9a7854adb2a94df646ef963ba82fd1c1e",
+        "areas": "bbea49237150a57f892f0a98300f0fa39da6144b4b8c98b2ed306ac5b59f716c",
+        "left": "40c07e9bf5201d817ab4a1667ded3f4e8ce7745e299a4f55e92e2d862e6bcb97",
+        "rear": "0392aecf17e5fc1cb750d4bf5ef63367dd0d10517b01bd464b423967de133492"
+      },
+      "imageSource": "anodized/gold.png"
+    }
+  }
+}

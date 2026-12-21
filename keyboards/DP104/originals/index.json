@@ -1,0 +1,102 @@
+{
+  "05.png": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/48d9dff144d98568a715d6182903e90e.png?v=1792581363&width=5016",
+    "sha256": "7336857990c46d28085267805f43db7dca8c760573e8d1a7432f7f9287247d5e"
+  },
+  "16.png": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/62ff045cef8ae2d92ba56aa7130fdf3e.png?v=1792581331&width=5016",
+    "sha256": "07af08b0a5b13384e87eb68aae736ca3b21f4004bb1b19af65d44dcd29054406"
+  },
+  "17.png": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/6124458e0bdb932974588e6db9ac8bfd_31bf0fd9-3ff2-41f9-aa24-0480650a9e17.png?v=1792581357&width=5016",
+    "sha256": "4af20d3d76be77348e08d15d499f0a89a704966a9305fb9e46c50c2d39f1f939"
+  },
+  "06.jpg": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/2_d7dcba62-87e9-40a8-a707-5976c7837be2.jpg?v=1792581136&width=4800",
+    "sha256": "eff40686f8433b6f3450799057c1d528bc7d477211b85d39b9418cbcdace36a7"
+  },
+  "08.jpg": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/7_1.jpg?v=1792581136&width=4800",
+    "sha256": "1dce972e0ff38b00821079e31a2785a19727635448d9459b7dca77e0051b9c8d"
+  },
+  "10.jpg": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/4_75b98854-9298-4b0c-bc23-ca0651bf0f19.jpg?v=1792581136&width=2000",
+    "sha256": "6965def43daf47c49c56c6a6d221b586afc1c89ad7fc739b93399ef1179d8322"
+  },
+  "12.jpg": {
+    "source": "https://www.qwertykeys.com/cdn/shop/files/6_137c9e32-c750-47ec-b8f7-41846be38e18.jpg?v=1792581136&width=4800",
+    "sha256": "b3e241eed1f58e1ee4849dda5063a5cbd689127977a393601854a73215ce69ff"
+  },
+  "s2.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways.webp",
+    "sha256": "af462718e4950c6403309f2d59b9c1d0adc21b6639b15a662ea4db11abb40e04"
+  },
+  "s3.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Backplate.webp",
+    "sha256": "49d448c5396c6b3496a5b8a142e44d5cfc8082f7567c55dd3134ecdb7bedf0c2"
+  },
+  "s4.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Ball-Catch-Quick-Release-Mechanism.webp",
+    "sha256": "ed7cd5544d76792c5245a6d0b4ea947bd59d1b885493089ec01fd9ead301a5a1"
+  },
+  "s6.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Header.webp",
+    "sha256": "b394114e60807704c3380f7339256679224d7a7197077ff50c0e27d379409b52"
+  },
+  "s8.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Internal-View.webp",
+    "sha256": "a1c59460f02b277cac11228accb49b9c56c379aa1b3b8ce3a42d98b064347d35"
+  },
+  "s9.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Magnetic-Connectors.webp",
+    "sha256": "7d01a62d08c30e16fc9e3eaa39425b426d07a5ace88964fb0e81d8782fd3790b"
+  },
+  "s12.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Layout.webp",
+    "sha256": "34b0bea150c9072a9680b06c49648faace002c00cbfdab5586d6fea69fc02988"
+  },
+  "s14.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Details-Specification.webp",
+    "sha256": "00e6bacc5672af3364a159b4dc934c70bf232a0b986a5619a43ff991a3c5a6a0"
+  },
+  "s17.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Mecha-Grey-1.webp",
+    "sha256": "f0168685b126e350fbb3b975daf4fcca4658c24a511f34a1736a2e5829fab654"
+  },
+  "s18.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Mecha-Grey-2.webp",
+    "sha256": "10afd784bc91ea2eeeb529582faf79d4db2654a8b40a03ca4fa77d9935979dea"
+  },
+  "s19.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-First-Light-2.webp",
+    "sha256": "2ec78f35db262beb1f02a5b2fc7a5af1a2ef9c4e287c84bb6d270cade343f78a"
+  },
+  "s22.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-First-Light-5.webp",
+    "sha256": "dc701a7f205fb7672414ae553fc0fb921d419eec5d784b09fcb3390041dda235"
+  },
+  "s23.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Mecha-Grey-5.webp",
+    "sha256": "302ef9a9972bd7c9359cefec32528d2042338e2da13237e5945159f146db4295"
+  },
+  "s24.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Mecha-Grey-3.webp",
+    "sha256": "a3314e7827a3baebe3d66c378e2a6bb6fa1defb3d43392127603e3d71a3fdcce"
+  },
+  "s25.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-First-Light-1.webp",
+    "sha256": "609fb4946f43a2e5480fe25a655bccae6ce24024a6459fc53bd62b77bd241ef7"
+  },
+  "s26.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-First-Light-3.webp",
+    "sha256": "0ee2bb7be19d492795947b666a3dbe8177d6453bf09dc87e528754a64dcab257"
+  },
+  "s27.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Blue-Sky-1.webp",
+    "sha256": "baa849118c50a6c653b3c0d9ba049b22625b331137cd448540c3f722861e83ac"
+  },
+  "s28.jpg": {
+    "source": "https://berserkeys.com.au/wp-content/uploads/2025/12/Ticktype-DP104-Full-Size-Silent-Mechanical-Keyboard-Colourways-Anodized-Blue-Sky-3.webp",
+    "sha256": "3a22ac28f8dfd8430bf7ed5fd5a7717693ed6579d17b3210a0de561dace49cf3"
+  }
+}

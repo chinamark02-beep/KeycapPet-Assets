@@ -1,0 +1,120 @@
+{
+  "basalt": {
+    "name": "Basalt Grey",
+    "cn": "阳极灰",
+    "input": "EVO75-Basalt-04/EVO75-Basalt.glb"
+  },
+  "tyrian": {
+    "name": "Tyrian",
+    "cn": "阳极紫",
+    "input": "EVO75-Studio/EVO75-Tyrian.glb"
+  },
+  "ice": {
+    "name": "Ice Blue",
+    "cn": "冰蓝",
+    "shell": "b1d0e0",
+    "base": "a6c6d8",
+    "vent": "eac1ca",
+    "rim": "e6edf5",
+    "button": "edcbd7",
+    "star": "cbd7dc",
+    "slider": "e2bbc9",
+    "side": "b6cad7",
+    "colors": {
+      "rose": [
+        "f4dfe8",
+        "61442f"
+      ],
+      "blue": [
+        "dbe0ec",
+        "61442f"
+      ],
+      "cream": [
+        "f7f4ed",
+        "634632"
+      ]
+    }
+  },
+  "light": {
+    "name": "First Light",
+    "cn": "暖银",
+    "shell": "c9bfb8",
+    "base": "c1b5ac",
+    "vent": "f1e4d3",
+    "rim": "e8c89a",
+    "button": "efd9c6",
+    "star": "d1a974",
+    "slider": "d4b39b",
+    "side": "cdbdb0",
+    "colors": {
+      "sand": [
+        "d8c0ad",
+        "896548"
+      ],
+      "oat": [
+        "d7d0ca",
+        "8c6448"
+      ],
+      "porcelain": [
+        "f7f3ee",
+        "8e6445"
+      ]
+    }
+  },
+  "sage": {
+    "name": "Light Sage",
+    "cn": "浅绿",
+    "shell": "bacfae",
+    "base": "b1c9a4",
+    "vent": "bf965b",
+    "rim": "e2e6dc",
+    "button": "e4bd7e",
+    "star": "c1cabe",
+    "slider": "e0b064",
+    "side": "b2c5a5",
+    "colors": {
+      "milk": [
+        "f1eee5",
+        "344c22"
+      ],
+      "sage": [
+        "c9dfbd",
+        "294918"
+      ],
+      "bud": [
+        "d6e4c8",
+        "2d4a1b"
+      ],
+      "pear": [
+        "e1e8d3",
+        "31471e"
+      ]
+    }
+  },
+  "gold": {
+    "name": "Sand Gold",
+    "cn": "砂金",
+    "shell": "c9b3a1",
+    "base": "bfa793",
+    "vent": "d2b9a5",
+    "rim": "cfb8a4",
+    "button": "d5b88d",
+    "star": "ae917a",
+    "slider": "99765d",
+    "side": "bea58e",
+    "colors": {
+      "honey": [
+        "bc9b74",
+        "38281a"
+      ],
+      "cocoa": [
+        "826e61",
+        "fffbf6"
+      ],
+      "porcelain": [
+        "f5f2ed",
+        "37271f"
+      ]
+    }
+  }
+}

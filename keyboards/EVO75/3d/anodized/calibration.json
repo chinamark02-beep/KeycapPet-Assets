@@ -1,0 +1,62 @@
+{
+  "basalt": {
+    "pilot": {
+      "legendArea": 28.821,
+      "frontRail": 48.917
+    },
+    "locked": {
+      "legendArea": 9.742,
+      "frontRail": 19.25
+    }
+  },
+  "tyrian": {
+    "pilot": {
+      "legendArea": 15.942,
+      "frontRail": 86.333
+    },
+    "locked": {
+      "legendArea": 10.458,
+      "frontRail": 47.833
+    }
+  },
+  "ice": {
+    "pilot": {
+      "legendArea": 25.996,
+      "frontRail": 28.083
+    },
+    "locked": {
+      "legendArea": 7.138,
+      "frontRail": 10
+    }
+  },
+  "light": {
+    "pilot": {
+      "legendArea": 26.587,
+      "frontRail": 59.75
+    },
+    "locked": {
+      "legendArea": 7.213,
+      "frontRail": 21.167
+    }
+  },
+  "sage": {
+    "pilot": {
+      "legendArea": 21.15,
+      "frontRail": 48.333
+    },
+    "locked": {
+      "legendArea": 9.854,
+      "frontRail": 12.833
+    }
+  },
+  "gold": {
+    "pilot": {
+      "legendArea": 23.283,
+      "frontRail": 58.417
+    },
+    "locked": {
+      "legendArea": 7.258,
+      "frontRail": 21.917
+    }
+  }
+}
