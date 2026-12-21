@@ -1,0 +1,16 @@
+{
+  "name": "PBT · 土酱乳酸菌",
+  "finish": "pbt-dye-sub",
+  "material": "PBT",
+  "process": "dye-sublimation",
+  "metalness": 0,
+  "roughness": 0.565,
+  "specularFactor": 0.315,
+  "clearcoat": 0,
+  "clearcoatRoughness": 0,
+  "grainTileMm": 3.2,
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.59,
+  "roughnessMap": "pbt-rough.png",
+  "scope": "Matte uncoated PBT as specified. Visual ink and finish approximated from user-supplied images. Mould dimensions use existing Cherry CAD profiles. Exact production method and wall thickness unspecified."
+}

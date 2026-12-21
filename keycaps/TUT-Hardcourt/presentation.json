@@ -1,0 +1,21 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 哑光与透色增补",
+  "closeup": [
+    "BracketLeft",
+    "BracketRight",
+    "Enter",
+    "Quote",
+    "Semicolon",
+    "ShiftRight"
+  ],
+  "mounted": {
+    "Escape": "Tricolour",
+    "Enter": "AquaEnter",
+    "Space": "GlassSpace625",
+    "ArrowLeft": "VoltLeft",
+    "ArrowUp": "VoltUp",
+    "ArrowDown": "VoltDown",
+    "ArrowRight": "VoltRight"
+  }
+}

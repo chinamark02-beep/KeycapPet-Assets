@@ -1,0 +1,19 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {
+    "Escape": "Bunny",
+    "F9": "PaperB5",
+    "F10": "PaperA2",
+    "F11": "PaperA3",
+    "F12": "PaperA4"
+  },
+  "closeup": [
+    "BracketLeft",
+    "BracketRight",
+    "Quote",
+    "Semicolon",
+    "Enter",
+    "ShiftRight"
+  ]
+}

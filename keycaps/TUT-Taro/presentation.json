@@ -1,0 +1,41 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {},
+  "closeup": [
+    "alpha-a-KeyE",
+    "alpha-a-KeyR",
+    "alpha-a-KeyT",
+    "alpha-a-KeyD",
+    "alpha-a-KeyF",
+    "alpha-a-KeyG"
+  ],
+  "layouts": {
+    "mounted": {
+      "title": "Alpha-A + Mod",
+      "offsets": {
+        "alpha-a": [
+          0,
+          0
+        ],
+        "mod": [
+          6,
+          14.25
+        ]
+      }
+    },
+    "variant-b": {
+      "title": "Alpha-B + Mod",
+      "offsets": {
+        "alpha-b": [
+          16,
+          0
+        ],
+        "mod": [
+          6,
+          14.25
+        ]
+      }
+    }
+  }
+}

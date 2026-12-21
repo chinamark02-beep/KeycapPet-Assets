@@ -1,0 +1,25 @@
+{
+  "name": "Hard court • satin and transparent novelties",
+  "finish": "satin-polymer",
+  "metalness": 0,
+  "roughness": 0.475,
+  "clearcoat": 0.105,
+  "clearcoatRoughness": 0.35,
+  "grainTileMm": 4.2,
+  "opacityByColor": {
+    "court": 1,
+    "ivory": 1,
+    "volt": 1,
+    "clay": 1,
+    "grass": 1,
+    "aqua": 0.48,
+    "ice": 0.22,
+    "glasslime": 0.42
+  },
+  "transparentFinish": {
+    "finish": "tinted-polymer",
+    "roughness": 0.205,
+    "clearcoat": 0.53,
+    "clearcoatRoughness": 0.125
+  }
+}

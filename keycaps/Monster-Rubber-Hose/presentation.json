@@ -1,0 +1,22 @@
+{
+  "initial": "mounted",
+  "mounted": {
+    "Escape": "NovelFist"
+  },
+  "finish": "Cherry · 1.7 mm PBT 热升华",
+  "scopeLabels": {
+    "mounted": "蓝色手势",
+    "novel": "橡皮管主题键"
+  },
+  "closeup": [
+    "KeyQ",
+    "KeyW",
+    "KeyE",
+    "KeyA",
+    "KeyS",
+    "KeyD",
+    "KeyZ",
+    "KeyX",
+    "KeyC"
+  ]
+}

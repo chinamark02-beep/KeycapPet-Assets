@@ -1,0 +1,1712 @@
+{
+  "id": "qk60he-frost",
+  "name": "QK60 HE · 超淡粉原配",
+  "artRoot": "2d",
+  "artworkCredit": "QWERTYKEYS stock legends redrawn from the owner's photographs; Bitstream Vera Sans outlines.",
+  "palette": {
+    "clear": "#c5bdae",
+    "blush": "#c5aba6",
+    "mint": "#80bbb6",
+    "peach": "#edb09e"
+  },
+  "keys": [
+    {
+      "id": "Escape",
+      "section": "base",
+      "row": 4,
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "mint",
+      "art": "art/Escape.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "Esc",
+          12,
+          55,
+          28,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "Digit1",
+      "section": "base",
+      "row": 4,
+      "x": 1,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit1.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "!",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "1",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit2",
+      "section": "base",
+      "row": 4,
+      "x": 2,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit2.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "@",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "2",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit3",
+      "section": "base",
+      "row": 4,
+      "x": 3,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit3.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "#",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "3",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit4",
+      "section": "base",
+      "row": 4,
+      "x": 4,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit4.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "$",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "4",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit5",
+      "section": "base",
+      "row": 4,
+      "x": 5,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit5.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "%",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "5",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit6",
+      "section": "base",
+      "row": 4,
+      "x": 6,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit6.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "^",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "6",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit7",
+      "section": "base",
+      "row": 4,
+      "x": 7,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit7.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "&",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "7",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit8",
+      "section": "base",
+      "row": 4,
+      "x": 8,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit8.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "*",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "8",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit9",
+      "section": "base",
+      "row": 4,
+      "x": 9,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit9.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "(",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "9",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Digit0",
+      "section": "base",
+      "row": 4,
+      "x": 10,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Digit0.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          ")",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "0",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Minus",
+      "section": "base",
+      "row": 4,
+      "x": 11,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Minus.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "icon",
+          "dash",
+          11,
+          33,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "dash",
+          11,
+          62,
+          0.65,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Equal",
+      "section": "base",
+      "row": 4,
+      "x": 12,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Equal.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "+",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "=",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Backspace",
+      "section": "base",
+      "row": 4,
+      "x": 13,
+      "y": 0,
+      "w": 2,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/Backspace.svg",
+      "printWidth": 251.19,
+      "marks": [
+        [
+          "icon",
+          "back",
+          12,
+          40,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Tab",
+      "section": "base",
+      "row": 3,
+      "x": 0,
+      "y": 1,
+      "w": 1.5,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/Tab.svg",
+      "printWidth": 175.595,
+      "marks": [
+        [
+          "icon",
+          "tabLeft",
+          9,
+          13,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "text",
+          "Tab",
+          9,
+          53,
+          25,
+          "#fffaf5",
+          21
+        ],
+        [
+          "icon",
+          "tabRight",
+          9,
+          61,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyQ",
+      "section": "base",
+      "row": 3,
+      "x": 1.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyQ.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "Q",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyW",
+      "section": "base",
+      "row": 3,
+      "x": 2.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyW.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "W",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "bar",
+          25,
+          83,
+          1.18,
+          "#40b9c2"
+        ]
+      ]
+    },
+    {
+      "id": "KeyE",
+      "section": "base",
+      "row": 3,
+      "x": 3.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyE.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "E",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyR",
+      "section": "base",
+      "row": 3,
+      "x": 4.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyR.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "R",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyT",
+      "section": "base",
+      "row": 3,
+      "x": 5.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyT.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "T",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyY",
+      "section": "base",
+      "row": 3,
+      "x": 6.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyY.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "Y",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyU",
+      "section": "base",
+      "row": 3,
+      "x": 7.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyU.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "U",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyI",
+      "section": "base",
+      "row": 3,
+      "x": 8.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyI.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "I",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyO",
+      "section": "base",
+      "row": 3,
+      "x": 9.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyO.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "O",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyP",
+      "section": "base",
+      "row": 3,
+      "x": 10.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyP.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "P",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "BracketLeft",
+      "section": "base",
+      "row": 3,
+      "x": 11.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/BracketLeft.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "{",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "[",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "BracketRight",
+      "section": "base",
+      "row": 3,
+      "x": 12.5,
+      "y": 1,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/BracketRight.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "}",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "]",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Backslash",
+      "section": "base",
+      "row": 3,
+      "x": 13.5,
+      "y": 1,
+      "w": 1.5,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/Backslash.svg",
+      "printWidth": 175.595,
+      "marks": [
+        [
+          "text",
+          "|",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "\\",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "CapsLock",
+      "section": "base",
+      "row": 2,
+      "x": 0,
+      "y": 2,
+      "w": 1.75,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/CapsLock.svg",
+      "printWidth": 213.393,
+      "marks": [
+        [
+          "text",
+          "Caps Lock",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "KeyA",
+      "section": "base",
+      "row": 2,
+      "x": 1.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyA.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "A",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "bar",
+          25,
+          83,
+          1.18,
+          "#40b9c2"
+        ]
+      ]
+    },
+    {
+      "id": "KeyS",
+      "section": "base",
+      "row": 2,
+      "x": 2.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyS.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "S",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "bar",
+          25,
+          83,
+          1.18,
+          "#40b9c2"
+        ]
+      ]
+    },
+    {
+      "id": "KeyD",
+      "section": "base",
+      "row": 2,
+      "x": 3.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyD.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "D",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "bar",
+          25,
+          83,
+          1.18,
+          "#40b9c2"
+        ]
+      ]
+    },
+    {
+      "id": "KeyF",
+      "section": "base",
+      "row": 2,
+      "x": 4.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "homing",
+      "color": "clear",
+      "art": "art/KeyF.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "F",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyG",
+      "section": "base",
+      "row": 2,
+      "x": 5.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyG.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "G",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyH",
+      "section": "base",
+      "row": 2,
+      "x": 6.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyH.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "H",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyJ",
+      "section": "base",
+      "row": 2,
+      "x": 7.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "homing",
+      "color": "clear",
+      "art": "art/KeyJ.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "J",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyK",
+      "section": "base",
+      "row": 2,
+      "x": 8.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyK.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "K",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyL",
+      "section": "base",
+      "row": 2,
+      "x": 9.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyL.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "L",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Semicolon",
+      "section": "base",
+      "row": 2,
+      "x": 10.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Semicolon.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "icon",
+          "dot",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "dot",
+          12,
+          30,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "dot",
+          12,
+          52,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "icon",
+          "comma",
+          12,
+          66,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Quote",
+      "section": "base",
+      "row": 2,
+      "x": 11.75,
+      "y": 2,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Quote.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "\"",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "'",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "Enter",
+      "section": "base",
+      "row": 2,
+      "x": 12.75,
+      "y": 2,
+      "w": 2.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "peach",
+      "art": "art/Enter.svg",
+      "printWidth": 288.988,
+      "marks": [
+        [
+          "icon",
+          "enter",
+          13,
+          39,
+          1,
+          "#fffaf5"
+        ],
+        [
+          "text",
+          "Enter",
+          77,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "ShiftLeft",
+      "section": "base",
+      "row": 1,
+      "x": 0,
+      "y": 3,
+      "w": 2.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/ShiftLeft.svg",
+      "printWidth": 288.988,
+      "marks": [
+        [
+          "icon",
+          "shift",
+          8,
+          26,
+          1.05,
+          "#fffaf5"
+        ],
+        [
+          "text",
+          "Shift",
+          66,
+          51,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "KeyZ",
+      "section": "base",
+      "row": 1,
+      "x": 2.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyZ.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "Z",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyX",
+      "section": "base",
+      "row": 1,
+      "x": 3.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyX.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "X",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyC",
+      "section": "base",
+      "row": 1,
+      "x": 4.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyC.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "C",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyV",
+      "section": "base",
+      "row": 1,
+      "x": 5.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyV.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "V",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyB",
+      "section": "base",
+      "row": 1,
+      "x": 6.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyB.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "B",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyN",
+      "section": "base",
+      "row": 1,
+      "x": 7.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyN.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "N",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "KeyM",
+      "section": "base",
+      "row": 1,
+      "x": 8.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/KeyM.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "stroke",
+          "M",
+          12,
+          12,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Comma",
+      "section": "base",
+      "row": 1,
+      "x": 9.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Comma.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "<",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "icon",
+          "comma",
+          13,
+          65,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Period",
+      "section": "base",
+      "row": 1,
+      "x": 10.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Period.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          ">",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "icon",
+          "dot",
+          13,
+          65,
+          1,
+          "#fffaf5"
+        ]
+      ]
+    },
+    {
+      "id": "Slash",
+      "section": "base",
+      "row": 1,
+      "x": 11.25,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "shape": "standard",
+      "color": "clear",
+      "art": "art/Slash.svg",
+      "printWidth": 100.0,
+      "marks": [
+        [
+          "text",
+          "?",
+          9,
+          37,
+          35,
+          "#fffaf5",
+          28
+        ],
+        [
+          "text",
+          "/",
+          9,
+          77,
+          35,
+          "#fffaf5",
+          28
+        ]
+      ]
+    },
+    {
+      "id": "ShiftRight",
+      "section": "base",
+      "row": 1,
+      "x": 12.25,
+      "y": 3,
+      "w": 2.75,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/ShiftRight.svg",
+      "printWidth": 364.583,
+      "marks": [
+        [
+          "icon",
+          "shift",
+          8,
+          26,
+          1.05,
+          "#fffaf5"
+        ],
+        [
+          "text",
+          "Shift",
+          66,
+          51,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "ControlLeft",
+      "section": "base",
+      "row": 1,
+      "x": 0,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/ControlLeft.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Ctrl",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "MetaLeft",
+      "section": "base",
+      "row": 1,
+      "x": 1.25,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/MetaLeft.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Win",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "AltLeft",
+      "section": "base",
+      "row": 1,
+      "x": 2.5,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/AltLeft.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Alt",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "Space",
+      "section": "base",
+      "row": 1,
+      "x": 3.75,
+      "y": 4,
+      "w": 6.25,
+      "h": 1,
+      "shape": "space",
+      "color": "blush",
+      "art": "art/Space.svg",
+      "printWidth": 893.75,
+      "marks": [
+        [
+          "icon",
+          "slashes",
+          26,
+          32,
+          1.42,
+          "#e88e9b"
+        ]
+      ]
+    },
+    {
+      "id": "AltRight",
+      "section": "base",
+      "row": 1,
+      "x": 10.0,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/AltRight.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Alt",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "ContextMenu",
+      "section": "base",
+      "row": 1,
+      "x": 11.25,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/ContextMenu.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Menu",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "ControlRight",
+      "section": "base",
+      "row": 1,
+      "x": 12.5,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "blush",
+      "art": "art/ControlRight.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Ctrl",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "Fn",
+      "section": "base",
+      "row": 1,
+      "x": 13.75,
+      "y": 4,
+      "w": 1.25,
+      "h": 1,
+      "shape": "standard",
+      "color": "mint",
+      "art": "art/Fn.svg",
+      "printWidth": 137.798,
+      "marks": [
+        [
+          "text",
+          "Fn",
+          9,
+          55,
+          25,
+          "#fffaf5",
+          21
+        ]
+      ]
+    }
+  ]
+}

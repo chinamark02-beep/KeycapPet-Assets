@@ -1,0 +1,16 @@
+{
+  "name": "PBT · 热升华",
+  "finish": "pbt-dye-sub",
+  "material": "PBT",
+  "process": "dye-sublimation",
+  "metalness": 0,
+  "roughness": 0.565,
+  "specularFactor": 0.315,
+  "clearcoat": 0,
+  "clearcoatRoughness": 0,
+  "grainTileMm": 3.2,
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.59,
+  "roughnessMap": "pbt-rough.png",
+  "scope": "Owner-specified dye-sub PBT. Single dielectric. Shared crown, print and wall roughness. Optical values fitted, not measured."
+}

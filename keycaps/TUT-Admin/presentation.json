@@ -1,0 +1,20 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {
+    "Escape": "Triad",
+    "Backspace": "Industries",
+    "Enter": "AdminWide",
+    "Space": "Contour0",
+    "ShiftLeft": "Lab",
+    "MetaLeft": "Hands0"
+  },
+  "closeup": [
+    "BracketLeft",
+    "BracketRight",
+    "Quote",
+    "Semicolon",
+    "AdminWide",
+    "ShiftRight"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PBTFans CALKIS · 细哑光拟合",
+  "finish": "pbt-dye-sub",
+  "material": "PBT",
+  "process": "dye-sublimation",
+  "metalness": 0,
+  "roughness": 0.565,
+  "specularFactor": 0.315,
+  "clearcoat": 0,
+  "clearcoatRoughness": 0,
+  "grainTileMm": 3.2,
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.59,
+  "roughnessMap": "pbt-rough.png",
+  "scope": "Visual approximation with the project matte PBT print shader. Chemistry and process not verified on physical keycaps."
+}

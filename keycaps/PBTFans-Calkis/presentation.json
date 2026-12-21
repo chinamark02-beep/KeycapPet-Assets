@@ -1,0 +1,21 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {
+    "Escape": "EscBerry",
+    "Enter": "EnterBerry",
+    "ArrowUp": "ArrowWhiteUp",
+    "ArrowDown": "ArrowWhiteDown",
+    "ArrowLeft": "ArrowWhiteLeft",
+    "ArrowRight": "ArrowWhiteRight",
+    "NumpadEnter": "NumpadEnterBerry"
+  },
+  "closeup": [
+    "KeyE",
+    "KeyR",
+    "KeyT",
+    "KeyY",
+    "KeyU",
+    "KeyI"
+  ]
+}

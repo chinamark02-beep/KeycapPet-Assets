@@ -1,0 +1,20 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {
+    "Escape": "Sun",
+    "F1": "Lens0",
+    "F2": "Lens1",
+    "F3": "Lens2",
+    "F4": "Lens3",
+    "Enter": "ReelSlot"
+  },
+  "closeup": [
+    "BracketLeft",
+    "BracketRight",
+    "Quote",
+    "Semicolon",
+    "ReelSlot",
+    "ShiftRight"
+  ]
+}

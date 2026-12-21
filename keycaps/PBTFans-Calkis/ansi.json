@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "Escape",
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F1",
+    "x": 2.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F2",
+    "x": 3.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F3",
+    "x": 4.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F4",
+    "x": 5.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F5",
+    "x": 6.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F6",
+    "x": 7.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F7",
+    "x": 8.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F8",
+    "x": 9.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F9",
+    "x": 11.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F10",
+    "x": 12.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F11",
+    "x": 13.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "F12",
+    "x": 14.0,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "PrintScreen",
+    "x": 15.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "ScrollLock",
+    "x": 16.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Pause",
+    "x": 17.5,
+    "y": 0,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Backquote",
+    "x": 0,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit1",
+    "x": 1,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit2",
+    "x": 2,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit3",
+    "x": 3,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit4",
+    "x": 4,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit5",
+    "x": 5,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit6",
+    "x": 6,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit7",
+    "x": 7,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit8",
+    "x": 8,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit9",
+    "x": 9,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Digit0",
+    "x": 10,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Minus",
+    "x": 11,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Equal",
+    "x": 12,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Backspace",
+    "x": 13,
+    "y": 1.375,
+    "w": 2,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Tab",
+    "x": 0,
+    "y": 2.375,
+    "w": 1.5,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "CapsLock",
+    "x": 0,
+    "y": 3.375,
+    "w": 1.75,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "Enter",
+    "x": 12.75,
+    "y": 3.375,
+    "w": 2.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "ShiftLeft",
+    "x": 0,
+    "y": 4.375,
+    "w": 2.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ShiftRight",
+    "x": 12.25,
+    "y": 4.375,
+    "w": 2.75,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyQ",
+    "x": 1.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyW",
+    "x": 2.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyE",
+    "x": 3.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyR",
+    "x": 4.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyT",
+    "x": 5.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyY",
+    "x": 6.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyU",
+    "x": 7.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyI",
+    "x": 8.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyO",
+    "x": 9.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyP",
+    "x": 10.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "BracketLeft",
+    "x": 11.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "BracketRight",
+    "x": 12.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "Backslash",
+    "x": 13.5,
+    "y": 2.375,
+    "w": 1.5,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "KeyA",
+    "x": 1.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyS",
+    "x": 2.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyD",
+    "x": 3.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyF",
+    "x": 4.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "homing",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyG",
+    "x": 5.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyH",
+    "x": 6.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyJ",
+    "x": 7.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "homing",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyK",
+    "x": 8.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyL",
+    "x": 9.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "Semicolon",
+    "x": 10.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "Quote",
+    "x": 11.75,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "base"
+  },
+  {
+    "id": "KeyZ",
+    "x": 2.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyX",
+    "x": 3.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyC",
+    "x": 4.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyV",
+    "x": 5.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyB",
+    "x": 6.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyN",
+    "x": 7.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "KeyM",
+    "x": 8.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Comma",
+    "x": 9.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Period",
+    "x": 10.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Slash",
+    "x": 11.25,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Insert",
+    "x": 15.5,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Home",
+    "x": 16.5,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "PageUp",
+    "x": 17.5,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "base"
+  },
+  {
+    "id": "Delete",
+    "x": 15.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "End",
+    "x": 16.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "PageDown",
+    "x": 17.5,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "base"
+  },
+  {
+    "id": "ArrowUp",
+    "x": 16.5,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ArrowLeft",
+    "x": 15.5,
+    "y": 5.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ArrowDown",
+    "x": 16.5,
+    "y": 5.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ArrowRight",
+    "x": 17.5,
+    "y": 5.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ControlLeft",
+    "x": 0,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "MetaLeft",
+    "x": 1.25,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "AltLeft",
+    "x": 2.5,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Space",
+    "x": 3.75,
+    "y": 5.375,
+    "w": 6.25,
+    "h": 1,
+    "shape": "space",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "AltRight",
+    "x": 10.0,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "MetaRight",
+    "x": 11.25,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "Fn",
+    "x": 12.5,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "ControlRight",
+    "x": 13.75,
+    "y": 5.375,
+    "w": 1.25,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "base"
+  },
+  {
+    "id": "NumLock",
+    "x": 19,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadDivide",
+    "x": 20,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadMultiply",
+    "x": 21,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadSubtract",
+    "x": 22,
+    "y": 1.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 4,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad7",
+    "x": 19,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad8",
+    "x": 20,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad9",
+    "x": 21,
+    "y": 2.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 3,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad4",
+    "x": 19,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad5",
+    "x": 20,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "homing",
+    "row": 2,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad6",
+    "x": 21,
+    "y": 3.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 2,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad1",
+    "x": 19,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad2",
+    "x": 20,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad3",
+    "x": 21,
+    "y": 4.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  },
+  {
+    "id": "Numpad0",
+    "x": 19,
+    "y": 5.375,
+    "w": 2,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadAdd",
+    "x": 22,
+    "y": 2.375,
+    "w": 1,
+    "h": 2,
+    "shape": "standard",
+    "row": 3,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadEnter",
+    "x": 22,
+    "y": 4.375,
+    "w": 1,
+    "h": 2,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  },
+  {
+    "id": "NumpadDecimal",
+    "x": 21,
+    "y": 5.375,
+    "w": 1,
+    "h": 1,
+    "shape": "standard",
+    "row": 1,
+    "section": "pad"
+  }
+]

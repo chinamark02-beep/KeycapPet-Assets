@@ -1,0 +1,229 @@
+{
+  "source": "User kit plates, fitted Cherry profile and mould finish",
+  "kits": [
+    {
+      "model": "tut-hardcourt",
+      "keys": 177,
+      "geometries": 23,
+      "verifiedSourcePrints": 171,
+      "materials": 173,
+      "embeddedImages": 195,
+      "sections": {
+        "base": 87,
+        "pad": 17,
+        "space": 5,
+        "compat": 17,
+        "novel": 51
+      },
+      "sha256": "8a87d0877f9636064e62c0f93875148d8eac496312db61f5789d4a4e463f7b97",
+      "name": "土酱硬地",
+      "sources": {
+        "土酱硬地.png": "58ee1cc5289881d115c7c3661e7e9c39b4cd146153bad6eee656f4a987262f81"
+      },
+      "maxDelta8bit": {
+        "aqua": 153,
+        "court": 86,
+        "glasslime": 6,
+        "ivory": 39
+      },
+      "catalogExtentU": [
+        23,
+        14.475
+      ]
+    },
+    {
+      "model": "tut-designer",
+      "keys": 158,
+      "geometries": 23,
+      "verifiedSourcePrints": 154,
+      "materials": 155,
+      "embeddedImages": 155,
+      "sections": {
+        "base": 87,
+        "pad": 23,
+        "novel": 5,
+        "compat": 40,
+        "space": 3
+      },
+      "sha256": "65fed69c16c9682c26437e5564d3708e8ca3c4b4c74ff1433736c81794c2b7c5",
+      "name": "土酱设计狗",
+      "sources": {
+        "土酱设计狗 (1).png": "e8569cf2212b5a657d67156dceaa0b4e3099cf44a7c7693d3585a0c3c8923534",
+        "土酱设计狗 (2).png": "3d81f05a102ada59f621982cb19f2bcfab8d791edfcc042535a4131fb76f7a8e"
+      },
+      "maxDelta8bit": {
+        "brick": 36,
+        "clay": 49,
+        "cocoa": 44,
+        "ivory": 47,
+        "lichen": 39,
+        "moss": 29,
+        "ochre": 48,
+        "plum": 45,
+        "sage": 46,
+        "sand": 46,
+        "slate": 39,
+        "steel": 46
+      },
+      "catalogExtentU": [
+        25,
+        13.45
+      ]
+    },
+    {
+      "model": "tut-taro",
+      "keys": 215,
+      "geometries": 22,
+      "verifiedSourcePrints": 205,
+      "materials": 207,
+      "embeddedImages": 206,
+      "sections": {
+        "base": 148,
+        "space": 8,
+        "novel": 7,
+        "compat": 52
+      },
+      "sha256": "278b0ccfeac2110fd46e85a806b3107875737fa3f739dc41f767fda8175b32a3",
+      "name": "土酱芋泥啵啵",
+      "sources": {
+        "土酱芋泥啵啵 (1).png": "ebb5e592308cd176b54a308e774d7a3d57df058fcc05bc07c5cd89b326070f4c",
+        "土酱芋泥啵啵 (2).png": "e191de9d9245627cb8ad278672c4cc57e49b894c0d6dd551f932a4e95710bef8"
+      },
+      "maxDelta8bit": {
+        "bobaDeep": 48,
+        "bobaLight": 46,
+        "bobaMid": 49,
+        "milk": 3
+      },
+      "catalogExtentU": [
+        31.0,
+        26.4
+      ]
+    },
+    {
+      "model": "tut-polatute",
+      "keys": 153,
+      "geometries": 23,
+      "verifiedSourcePrints": 149,
+      "materials": 150,
+      "embeddedImages": 150,
+      "sections": {
+        "base": 87,
+        "pad": 17,
+        "compat": 24,
+        "novel": 22,
+        "space": 3
+      },
+      "sha256": "ab922953cc181b0d4e5a5c3d567850f566054fe8d17ee8c49c13f5a0d88d0edd",
+      "name": "土酱复古白紫",
+      "sources": {
+        "土酱复古白紫.png": "33a1eda26d55d1be690692ad644442f04d5738dac312fdf3b7f643c625bee4bc"
+      },
+      "maxDelta8bit": {
+        "fog": 43,
+        "milk": 46,
+        "purple": 78
+      },
+      "catalogExtentU": [
+        25,
+        13.4
+      ]
+    },
+    {
+      "model": "tut-admin",
+      "keys": 171,
+      "geometries": 26,
+      "verifiedSourcePrints": 169,
+      "materials": 170,
+      "embeddedImages": 170,
+      "sections": {
+        "base": 87,
+        "compat": 33,
+        "pad": 17,
+        "space": 3,
+        "novel": 31
+      },
+      "sha256": "d13fa7828054b52ca5f6396c5c89c2b39bc6d1491048bfcbd79ae5ffd5be57ac",
+      "name": "土酱管理员",
+      "sources": {
+        "土酱管理员.png": "4039541cb276d79ef9dd420be1b67c71422df402a5af8a3e03899f4a22b8cc4f"
+      },
+      "maxDelta8bit": {
+        "coal": 101,
+        "lemon": 72,
+        "steel": 47,
+        "white": 49
+      },
+      "catalogExtentU": [
+        30.1,
+        17.83
+      ]
+    },
+    {
+      "model": "tut-section6",
+      "keys": 173,
+      "geometries": 25,
+      "verifiedSourcePrints": 168,
+      "materials": 169,
+      "embeddedImages": 169,
+      "sections": {
+        "base": 87,
+        "compat": 43,
+        "pad": 17,
+        "space": 3,
+        "novel": 23
+      },
+      "sha256": "4a173a357667941da2608a6bf26c28c195d093784e71efd4a0b2709cfe25b8fc",
+      "name": "土酱对空六课",
+      "sources": {
+        "土酱对空六课.png": "861b10d648f287ba463c0b25a628c838ba2ee45bfceceffe07ad151f21349327"
+      },
+      "maxDelta8bit": {
+        "bone": 46,
+        "graphite": 64,
+        "teal": 70
+      },
+      "catalogExtentU": [
+        25.5,
+        19
+      ]
+    }
+  ],
+  "mounts": {
+    "base": {
+      "keys": 100,
+      "model": "tut-hardcourt",
+      "profileAdaptations": [
+        "End",
+        "Delete",
+        "PageUp",
+        "PageDown"
+      ]
+    },
+    "rally": {
+      "keys": 100,
+      "model": "tut-hardcourt",
+      "profileAdaptations": [
+        "End",
+        "Delete",
+        "PageUp",
+        "PageDown"
+      ]
+    },
+    "section6": {
+      "keys": 100,
+      "model": "tut-section6",
+      "profileAdaptations": []
+    },
+    "designer": {
+      "keys": 100,
+      "model": "tut-designer",
+      "profileAdaptations": []
+    },
+    "admin": {
+      "keys": 100,
+      "model": "tut-admin",
+      "profileAdaptations": []
+    }
+  }
+}

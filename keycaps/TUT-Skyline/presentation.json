@@ -1,0 +1,23 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · PBT 热升华",
+  "mounted": {
+    "Escape": "Aircraft",
+    "PrintScreen": "Belt",
+    "ScrollLock": "ExitSign",
+    "Enter": "Skyliner"
+  },
+  "closeup": [
+    "KeyW",
+    "KeyE",
+    "KeyR",
+    "KeyT",
+    "KeyY",
+    "KeyU",
+    "KeyS",
+    "KeyD",
+    "KeyF",
+    "KeyG",
+    "KeyH"
+  ]
+}

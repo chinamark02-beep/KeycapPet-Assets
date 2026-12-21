@@ -1,0 +1,11 @@
+{
+  "id": "qk100mk2-silver",
+  "name": "QK100 Mk2 亮银 · 原配",
+  "keyCount": 100,
+  "profilesAndLegends": "../../keyboards/QK100MK2/3d/edition3/keys.js",
+  "positionsAndTones": "../../keyboards/QK100MK2/3d/studio/layout.json",
+  "references": "../../keyboards/QK100MK2/originals/official/sources.json",
+  "toneOverrides": "../../keyboards/QK100MK2/3d/perspective/colors.json",
+  "colorway": "silver",
+  "officialReference": "../../keyboards/QK100MK2/originals/official/05.jpg"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Flying Bird \u2022 satin caps and tinted novelties",
+  "finish": "satin-polymer",
+  "material": "PBT",
+  "process": "dye-sublimation",
+  "metalness": 0,
+  "roughness": 0.565,
+  "specularFactor": 0.315,
+  "clearcoat": 0.008,
+  "clearcoatRoughness": 0.5,
+  "grainTileMm": 3.2,
+  "scope": "Colour and material are photo fits. No physical resin or process measurements.",
+  "opacityByColor": {
+    "linen": 1,
+    "sand": 1,
+    "sky": 1,
+    "azure": 1,
+    "red": 1,
+    "mist": 0.46,
+    "glass": 0.32,
+    "lagoon": 0.59
+  },
+  "transparentFinish": {
+    "finish": "tinted-polymer",
+    "roughness": 0.225,
+    "clearcoat": 0.32,
+    "clearcoatRoughness": 0.23
+  },
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.58
+}

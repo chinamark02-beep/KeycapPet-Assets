@@ -1,0 +1,19 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · 细哑光",
+  "mounted": {
+    "Escape": "Six",
+    "Enter": "Agency",
+    "CapsLock": "AgencyBar",
+    "MetaLeft": "Stamp00",
+    "MetaRight": "Stamp01"
+  },
+  "closeup": [
+    "BracketLeft",
+    "BracketRight",
+    "Quote",
+    "Semicolon",
+    "Agency",
+    "ShiftRight"
+  ]
+}
