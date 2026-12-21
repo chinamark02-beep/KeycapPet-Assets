@@ -1,0 +1,74 @@
+{
+  "assemblies": [
+    {
+      "id": "matrix-plato-s2-sunflower",
+      "name": "Matrix PLATO · 花 · 葵花黄 · 怪物橡皮管",
+      "menu": {
+        "model": "Matrix PLATO · 花",
+        "color": "葵花黄",
+        "keycaps": "怪物橡皮管"
+      },
+      "combination": "sunflower-hose",
+      "keycaps": "Monster-Rubber-Hose",
+      "keyCount": 84,
+      "layout": "3d/builds/sunflower-hose/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "pawViews": [
+          "typing",
+          "left"
+        ],
+        "effects": [
+          "color"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "matrix-plato-s2-sea",
+      "name": "Matrix PLATO · 花 · 海蓝 · 怪物橡皮管",
+      "menu": {
+        "model": "Matrix PLATO · 花",
+        "color": "海蓝",
+        "keycaps": "怪物橡皮管"
+      },
+      "combination": "sea-hose",
+      "keycaps": "Monster-Rubber-Hose",
+      "keyCount": 84,
+      "layout": "3d/builds/sea-hose/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "pawViews": [
+          "typing",
+          "left"
+        ],
+        "effects": [
+          "color"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

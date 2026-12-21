@@ -1,0 +1,12 @@
+[
+  {
+    "file": "plate.jpg",
+    "size": [
+      1200,
+      2670
+    ],
+    "origin": "user",
+    "use": "发售页截图，取上方标有 SOLO63 的定位板，移除 EXIF",
+    "sha256": "af0658ff1c29357fdfb801e8ec753dacd618cb70d9d0007c11140506738f0c41"
+  }
+]
