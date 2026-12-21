@@ -1,0 +1,13 @@
+{
+  "initial": "all",
+  "finish": "五面热升华 PBT · 原厂高度拟合",
+  "closeup": [
+    "Semicolon",
+    "Quote",
+    "BracketLeft",
+    "BracketRight",
+    "Enter",
+    "Backslash",
+    "ShiftRight"
+  ]
+}

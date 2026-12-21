@@ -1,0 +1,28 @@
+{
+  "initial": "all",
+  "finish": "原厂高度拟合 · PBT 热升华",
+  "mounted": {
+    "Escape": "CherriesRed",
+    "PrintScreen": "FleurBlue",
+    "ScrollLock": "FleurRed",
+    "Pause": "CherriesNavy"
+  },
+  "scopeLabels": {
+    "mounted": "樱桃与百合",
+    "novel": "法语主题键"
+  },
+  "closeup": [
+    "KeyQ",
+    "KeyW",
+    "KeyE",
+    "KeyR",
+    "KeyA",
+    "KeyS",
+    "KeyD",
+    "KeyF",
+    "KeyZ",
+    "KeyX",
+    "KeyC",
+    "KeyV"
+  ]
+}

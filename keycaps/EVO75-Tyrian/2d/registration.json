@@ -1,0 +1,1280 @@
+{
+  "sheet": "s08.png",
+  "sha256": "afec808faa15c5d6ef65f30647cebbad0ec4037c7016c9a384565074ed083b7e",
+  "dimensions": [
+    1946,
+    1946
+  ],
+  "legendInk": {
+    "mauve": "#FBF8FC",
+    "berry": "#FFFAFF",
+    "iris": "#42294E",
+    "lilac": "#49344F"
+  },
+  "measurements": {
+    "Escape": {
+      "windowPx": [
+        145,
+        654,
+        211,
+        732
+      ],
+      "midGreen": 152.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        6.78,
+        32.09,
+        38.03,
+        44.99
+      ]
+    },
+    "F1": {
+      "windowPx": [
+        330,
+        654,
+        396,
+        732
+      ],
+      "midGreen": 208.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        11.97,
+        29.93,
+        27.08,
+        42.19
+      ]
+    },
+    "F2": {
+      "windowPx": [
+        436,
+        654,
+        502,
+        732
+      ],
+      "midGreen": 210.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        9.91,
+        30.26,
+        29.01,
+        42.58
+      ]
+    },
+    "F3": {
+      "windowPx": [
+        542,
+        654,
+        608,
+        732
+      ],
+      "midGreen": 212.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        9.99,
+        29.63,
+        28.94,
+        41.95
+      ]
+    },
+    "F4": {
+      "windowPx": [
+        648,
+        654,
+        714,
+        732
+      ],
+      "midGreen": 212.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.2,
+        29.76,
+        28.75,
+        41.91
+      ]
+    },
+    "F5": {
+      "windowPx": [
+        781,
+        654,
+        847,
+        732
+      ],
+      "midGreen": 212.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.97,
+        29.97,
+        27.9,
+        42.17
+      ]
+    },
+    "F6": {
+      "windowPx": [
+        887,
+        654,
+        953,
+        732
+      ],
+      "midGreen": 212.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.29,
+        29.81,
+        28.65,
+        41.98
+      ]
+    },
+    "F7": {
+      "windowPx": [
+        993,
+        654,
+        1059,
+        732
+      ],
+      "midGreen": 213.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        9.18,
+        29.99,
+        28.12,
+        42.17
+      ]
+    },
+    "F8": {
+      "windowPx": [
+        1099,
+        654,
+        1165,
+        732
+      ],
+      "midGreen": 211.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        8.31,
+        30.02,
+        27.64,
+        42.3
+      ]
+    },
+    "F9": {
+      "windowPx": [
+        1232,
+        654,
+        1298,
+        732
+      ],
+      "midGreen": 208.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        8.95,
+        29.05,
+        28.03,
+        41.37
+      ]
+    },
+    "F10": {
+      "windowPx": [
+        1338,
+        654,
+        1404,
+        732
+      ],
+      "midGreen": 208.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        8.3,
+        29.67,
+        35.14,
+        41.88
+      ]
+    },
+    "F11": {
+      "windowPx": [
+        1444,
+        654,
+        1510,
+        732
+      ],
+      "midGreen": 206.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        7.55,
+        29.89,
+        30.09,
+        42.13
+      ]
+    },
+    "F12": {
+      "windowPx": [
+        1550,
+        654,
+        1616,
+        732
+      ],
+      "midGreen": 204.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        7.9,
+        29.67,
+        34.3,
+        42.03
+      ]
+    },
+    "Delete": {
+      "windowPx": [
+        1733,
+        654,
+        1803,
+        732
+      ],
+      "midGreen": 129.0,
+      "inkComponentsIncludingCounters": 10,
+      "boundsPx": [
+        6.1,
+        30.87,
+        63.85,
+        43.42
+      ]
+    },
+    "Backquote": {
+      "windowPx": [
+        145,
+        796,
+        211,
+        874
+      ],
+      "midGreen": 120.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        12.06,
+        15.96,
+        35.63,
+        62.79
+      ]
+    },
+    "Digit1": {
+      "windowPx": [
+        251,
+        796,
+        317,
+        874
+      ],
+      "midGreen": 208.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        11.17,
+        10.28,
+        16.65,
+        66.28
+      ]
+    },
+    "Digit2": {
+      "windowPx": [
+        357,
+        796,
+        423,
+        874
+      ],
+      "midGreen": 210.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        8.97,
+        9.98,
+        26.52,
+        65.76
+      ]
+    },
+    "Digit3": {
+      "windowPx": [
+        463,
+        796,
+        529,
+        874
+      ],
+      "midGreen": 215.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.26,
+        11.59,
+        27.3,
+        66.21
+      ]
+    },
+    "Digit4": {
+      "windowPx": [
+        569,
+        796,
+        635,
+        874
+      ],
+      "midGreen": 215.0,
+      "inkComponentsIncludingCounters": 5,
+      "boundsPx": [
+        8.72,
+        9.93,
+        22.81,
+        65.84
+      ]
+    },
+    "Digit5": {
+      "windowPx": [
+        675,
+        796,
+        741,
+        874
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 6,
+      "boundsPx": [
+        9.16,
+        10.48,
+        25.94,
+        65.92
+      ]
+    },
+    "Digit6": {
+      "windowPx": [
+        781,
+        796,
+        847,
+        874
+      ],
+      "midGreen": 217.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.18,
+        13.16,
+        27.05,
+        65.83
+      ]
+    },
+    "Digit7": {
+      "windowPx": [
+        887,
+        796,
+        953,
+        874
+      ],
+      "midGreen": 217.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        9.76,
+        10.99,
+        24.01,
+        66.45
+      ]
+    },
+    "Digit8": {
+      "windowPx": [
+        993,
+        796,
+        1059,
+        874
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        8.64,
+        12.73,
+        25.01,
+        66.52
+      ]
+    },
+    "Digit9": {
+      "windowPx": [
+        1099,
+        796,
+        1165,
+        874
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.86,
+        10.42,
+        22.1,
+        66.75
+      ]
+    },
+    "Digit0": {
+      "windowPx": [
+        1205,
+        796,
+        1271,
+        874
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        10.09,
+        9.58,
+        22.45,
+        65.86
+      ]
+    },
+    "Minus": {
+      "windowPx": [
+        1311,
+        796,
+        1377,
+        874
+      ],
+      "midGreen": 218.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.62,
+        17.87,
+        28.71,
+        58.61
+      ]
+    },
+    "Equal": {
+      "windowPx": [
+        1417,
+        796,
+        1483,
+        874
+      ],
+      "midGreen": 214.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        9.86,
+        12.78,
+        23.97,
+        62.71
+      ]
+    },
+    "Backspace": {
+      "windowPx": [
+        1523,
+        796,
+        1695,
+        874
+      ],
+      "midGreen": 132.0,
+      "inkComponentsIncludingCounters": 16,
+      "boundsPx": [
+        13.11,
+        31.91,
+        134.97,
+        47.03
+      ]
+    },
+    "Home": {
+      "windowPx": [
+        1735,
+        796,
+        1801,
+        874
+      ],
+      "midGreen": 121.0,
+      "inkComponentsIncludingCounters": 6,
+      "boundsPx": [
+        7.89,
+        30.92,
+        58.68,
+        43.88
+      ]
+    },
+    "Tab": {
+      "windowPx": [
+        149,
+        900,
+        267,
+        978
+      ],
+      "midGreen": 125.0,
+      "inkComponentsIncludingCounters": 7,
+      "boundsPx": [
+        10.59,
+        6.21,
+        48.73,
+        72.2
+      ]
+    },
+    "KeyQ": {
+      "windowPx": [
+        307,
+        900,
+        372,
+        978
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.53,
+        8.97,
+        29.81,
+        31.96
+      ]
+    },
+    "KeyW": {
+      "windowPx": [
+        412,
+        900,
+        478,
+        978
+      ],
+      "midGreen": 218.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.3,
+        9.0,
+        37.61,
+        31.89
+      ]
+    },
+    "KeyE": {
+      "windowPx": [
+        518,
+        900,
+        584,
+        978
+      ],
+      "midGreen": 218.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.63,
+        8.84,
+        26.49,
+        31.22
+      ]
+    },
+    "KeyR": {
+      "windowPx": [
+        624,
+        900,
+        689,
+        978
+      ],
+      "midGreen": 220.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.49,
+        9.15,
+        25.66,
+        31.92
+      ]
+    },
+    "KeyT": {
+      "windowPx": [
+        729,
+        900,
+        795,
+        978
+      ],
+      "midGreen": 221.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.88,
+        8.96,
+        27.52,
+        31.7
+      ]
+    },
+    "KeyY": {
+      "windowPx": [
+        835,
+        900,
+        900,
+        978
+      ],
+      "midGreen": 222.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.57,
+        8.92,
+        27.8,
+        31.71
+      ]
+    },
+    "KeyU": {
+      "windowPx": [
+        940,
+        900,
+        1006,
+        978
+      ],
+      "midGreen": 222.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        10.11,
+        9.09,
+        27.72,
+        32.0
+      ]
+    },
+    "KeyI": {
+      "windowPx": [
+        1046,
+        900,
+        1111,
+        978
+      ],
+      "midGreen": 223.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.88,
+        8.93,
+        13.42,
+        31.85
+      ]
+    },
+    "KeyO": {
+      "windowPx": [
+        1151,
+        900,
+        1217,
+        978
+      ],
+      "midGreen": 223.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        10.16,
+        9.22,
+        30.94,
+        32.14
+      ]
+    },
+    "KeyP": {
+      "windowPx": [
+        1257,
+        900,
+        1322,
+        978
+      ],
+      "midGreen": 221.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        10.08,
+        8.33,
+        26.9,
+        31.09
+      ]
+    },
+    "BracketLeft": {
+      "windowPx": [
+        1362,
+        900,
+        1428,
+        978
+      ],
+      "midGreen": 221.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        10.53,
+        9.08,
+        17.37,
+        71.1
+      ]
+    },
+    "BracketRight": {
+      "windowPx": [
+        1468,
+        900,
+        1534,
+        978
+      ],
+      "midGreen": 216.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        10.21,
+        7.35,
+        17.18,
+        69.64
+      ]
+    },
+    "Backslash": {
+      "windowPx": [
+        1574,
+        900,
+        1692,
+        978
+      ],
+      "midGreen": 130.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        14.03,
+        10.61,
+        26.31,
+        71.89
+      ]
+    },
+    "PageUp": {
+      "windowPx": [
+        1732,
+        900,
+        1797,
+        978
+      ],
+      "midGreen": 119.0,
+      "inkComponentsIncludingCounters": 7,
+      "boundsPx": [
+        10.36,
+        31.95,
+        55.16,
+        47.82
+      ]
+    },
+    "CapsLock": {
+      "windowPx": [
+        150,
+        1005,
+        294,
+        1083
+      ],
+      "midGreen": 125.0,
+      "inkComponentsIncludingCounters": 11,
+      "boundsPx": [
+        9.42,
+        34.74,
+        101.02,
+        50.25
+      ]
+    },
+    "KeyA": {
+      "windowPx": [
+        334,
+        1005,
+        400,
+        1083
+      ],
+      "midGreen": 224.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.48,
+        9.22,
+        27.04,
+        31.86
+      ]
+    },
+    "KeyS": {
+      "windowPx": [
+        440,
+        1005,
+        505,
+        1083
+      ],
+      "midGreen": 228.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        8.88,
+        9.16,
+        26.04,
+        31.81
+      ]
+    },
+    "KeyD": {
+      "windowPx": [
+        545,
+        1005,
+        611,
+        1083
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        8.13,
+        8.98,
+        25.9,
+        31.27
+      ]
+    },
+    "KeyF": {
+      "windowPx": [
+        651,
+        1005,
+        716,
+        1083
+      ],
+      "midGreen": 229.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        8.92,
+        9.38,
+        25.68,
+        31.94
+      ]
+    },
+    "KeyG": {
+      "windowPx": [
+        756,
+        1005,
+        821,
+        1083
+      ],
+      "midGreen": 232.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.3,
+        9.36,
+        29.23,
+        32.11
+      ]
+    },
+    "KeyH": {
+      "windowPx": [
+        861,
+        1005,
+        927,
+        1083
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        11.09,
+        9.0,
+        28.22,
+        31.76
+      ]
+    },
+    "KeyJ": {
+      "windowPx": [
+        967,
+        1005,
+        1032,
+        1083
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.33,
+        10.05,
+        24.8,
+        32.79
+      ]
+    },
+    "KeyK": {
+      "windowPx": [
+        1072,
+        1005,
+        1137,
+        1083
+      ],
+      "midGreen": 232.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        7.42,
+        8.93,
+        23.89,
+        31.84
+      ]
+    },
+    "KeyL": {
+      "windowPx": [
+        1177,
+        1005,
+        1243,
+        1083
+      ],
+      "midGreen": 232.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        10.79,
+        8.89,
+        27.15,
+        31.88
+      ]
+    },
+    "Semicolon": {
+      "windowPx": [
+        1283,
+        1005,
+        1348,
+        1083
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        11.27,
+        9.89,
+        16.34,
+        64.49
+      ]
+    },
+    "Quote": {
+      "windowPx": [
+        1388,
+        1005,
+        1453,
+        1083
+      ],
+      "midGreen": 229.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        10.85,
+        13.25,
+        21.43,
+        60.39
+      ]
+    },
+    "Enter": {
+      "windowPx": [
+        1493,
+        1005,
+        1691,
+        1083
+      ],
+      "midGreen": 163.0,
+      "inkComponentsIncludingCounters": 7,
+      "boundsPx": [
+        14.05,
+        30.99,
+        108.17,
+        48.82
+      ]
+    },
+    "PageDown": {
+      "windowPx": [
+        1731,
+        1005,
+        1796,
+        1083
+      ],
+      "midGreen": 119.0,
+      "inkComponentsIncludingCounters": 7,
+      "boundsPx": [
+        12.36,
+        33.46,
+        57.09,
+        49.04
+      ]
+    },
+    "ShiftLeft": {
+      "windowPx": [
+        149,
+        1109,
+        346,
+        1187
+      ],
+      "midGreen": 128.0,
+      "inkComponentsIncludingCounters": 8,
+      "boundsPx": [
+        12.93,
+        21.07,
+        98.36,
+        55.03
+      ]
+    },
+    "KeyZ": {
+      "windowPx": [
+        386,
+        1109,
+        452,
+        1187
+      ],
+      "midGreen": 222.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        8.13,
+        10.01,
+        28.14,
+        32.55
+      ]
+    },
+    "KeyX": {
+      "windowPx": [
+        492,
+        1109,
+        557,
+        1187
+      ],
+      "midGreen": 229.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        7.95,
+        10.06,
+        26.47,
+        32.92
+      ]
+    },
+    "KeyC": {
+      "windowPx": [
+        597,
+        1109,
+        663,
+        1187
+      ],
+      "midGreen": 230.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.02,
+        10.59,
+        28.62,
+        33.26
+      ]
+    },
+    "KeyV": {
+      "windowPx": [
+        703,
+        1109,
+        768,
+        1187
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        9.13,
+        10.75,
+        28.06,
+        33.57
+      ]
+    },
+    "KeyB": {
+      "windowPx": [
+        808,
+        1109,
+        874,
+        1187
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        10.67,
+        10.99,
+        28.09,
+        33.2
+      ]
+    },
+    "KeyN": {
+      "windowPx": [
+        914,
+        1109,
+        979,
+        1187
+      ],
+      "midGreen": 231.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        11.92,
+        11.49,
+        29.33,
+        34.08
+      ]
+    },
+    "KeyM": {
+      "windowPx": [
+        1019,
+        1109,
+        1085,
+        1187
+      ],
+      "midGreen": 232.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        11.08,
+        11.72,
+        33.74,
+        34.36
+      ]
+    },
+    "Comma": {
+      "windowPx": [
+        1125,
+        1109,
+        1190,
+        1187
+      ],
+      "midGreen": 232.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        12.87,
+        11.81,
+        28.16,
+        66.84
+      ]
+    },
+    "Period": {
+      "windowPx": [
+        1230,
+        1109,
+        1296,
+        1187
+      ],
+      "midGreen": 230.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        13.79,
+        11.48,
+        29.08,
+        66.6
+      ]
+    },
+    "Slash": {
+      "windowPx": [
+        1336,
+        1109,
+        1402,
+        1187
+      ],
+      "midGreen": 227.0,
+      "inkComponentsIncludingCounters": 3,
+      "boundsPx": [
+        11.31,
+        9.81,
+        25.54,
+        67.1
+      ]
+    },
+    "ShiftRight": {
+      "windowPx": [
+        1442,
+        1109,
+        1586,
+        1187
+      ],
+      "midGreen": 124.0,
+      "inkComponentsIncludingCounters": 8,
+      "boundsPx": [
+        18.88,
+        24.68,
+        101.25,
+        57.7
+      ]
+    },
+    "ArrowUp": {
+      "windowPx": [
+        1626,
+        1109,
+        1692,
+        1187
+      ],
+      "midGreen": 121.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        7.7,
+        15.26,
+        24.74,
+        49.06
+      ]
+    },
+    "ControlLeft": {
+      "windowPx": [
+        149,
+        1214,
+        241,
+        1292
+      ],
+      "midGreen": 120.0,
+      "inkComponentsIncludingCounters": 9,
+      "boundsPx": [
+        11.24,
+        31.46,
+        76.9,
+        43.9
+      ]
+    },
+    "MetaLeft": {
+      "windowPx": [
+        281,
+        1214,
+        372,
+        1292
+      ],
+      "midGreen": 118.0,
+      "inkComponentsIncludingCounters": 7,
+      "boundsPx": [
+        10.5,
+        30.77,
+        62.84,
+        46.05
+      ]
+    },
+    "AltLeft": {
+      "windowPx": [
+        412,
+        1214,
+        504,
+        1292
+      ],
+      "midGreen": 117.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        12.33,
+        32.7,
+        35.78,
+        45.16
+      ]
+    },
+    "AltRight": {
+      "windowPx": [
+        1204,
+        1214,
+        1296,
+        1292
+      ],
+      "midGreen": 134.0,
+      "inkComponentsIncludingCounters": 4,
+      "boundsPx": [
+        13.89,
+        34.8,
+        37.39,
+        47.09
+      ]
+    },
+    "Fn": {
+      "windowPx": [
+        1336,
+        1214,
+        1428,
+        1292
+      ],
+      "midGreen": 125.0,
+      "inkComponentsIncludingCounters": 2,
+      "boundsPx": [
+        13.93,
+        34.9,
+        33.84,
+        47.23
+      ]
+    },
+    "ArrowLeft": {
+      "windowPx": [
+        1521,
+        1214,
+        1586,
+        1292
+      ],
+      "midGreen": 118.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        10.72,
+        30.75,
+        44.22,
+        47.87
+      ]
+    },
+    "ArrowDown": {
+      "windowPx": [
+        1626,
+        1214,
+        1692,
+        1292
+      ],
+      "midGreen": 118.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        10.31,
+        14.0,
+        27.77,
+        47.66
+      ]
+    },
+    "ArrowRight": {
+      "windowPx": [
+        1732,
+        1214,
+        1797,
+        1292
+      ],
+      "midGreen": 120.0,
+      "inkComponentsIncludingCounters": 1,
+      "boundsPx": [
+        7.27,
+        30.78,
+        41.64,
+        47.76
+      ]
+    }
+  }
+}

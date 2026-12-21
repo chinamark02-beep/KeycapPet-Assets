@@ -1,0 +1,191 @@
+{
+  "model": "evo75-tyrian",
+  "keys": 80,
+  "geometries": 13,
+  "verifiedSourcePrints": 79,
+  "materials": 80,
+  "embeddedImages": 80,
+  "sections": {
+    "base": 80
+  },
+  "sha256": "1346d638aaecd8d0ead6ec4cf523ddb70a364cf108194907547fab8dc87725c8",
+  "pitchPx": 104.6,
+  "offsetPx": [
+    188.5,
+    702.5
+  ],
+  "maxFitPx": 1.484,
+  "skirtChecks": {
+    "F1": {
+      "observed": [
+        371.5,
+        703
+      ],
+      "projection": [
+        371.55,
+        702.5
+      ],
+      "errorPx": 0.502
+    },
+    "F5": {
+      "observed": [
+        816,
+        703
+      ],
+      "projection": [
+        816.1,
+        702.5
+      ],
+      "errorPx": 0.51
+    },
+    "F9": {
+      "observed": [
+        1260.5,
+        703
+      ],
+      "projection": [
+        1260.65,
+        702.5
+      ],
+      "errorPx": 0.522
+    },
+    "F12": {
+      "observed": [
+        1574.5,
+        703
+      ],
+      "projection": [
+        1574.45,
+        702.5
+      ],
+      "errorPx": 0.502
+    },
+    "Digit8": {
+      "observed": [
+        1024.5,
+        842.5
+      ],
+      "projection": [
+        1025.3,
+        841.967
+      ],
+      "errorPx": 0.961
+    },
+    "KeyQ": {
+      "observed": [
+        345.5,
+        947
+      ],
+      "projection": [
+        345.4,
+        946.567
+      ],
+      "errorPx": 0.444
+    },
+    "KeyA": {
+      "observed": [
+        372,
+        1051
+      ],
+      "projection": [
+        371.55,
+        1051.167
+      ],
+      "errorPx": 0.48
+    },
+    "KeyZ": {
+      "observed": [
+        424,
+        1156
+      ],
+      "projection": [
+        423.85,
+        1155.767
+      ],
+      "errorPx": 0.277
+    },
+    "Enter": {
+      "observed": [
+        1589,
+        1051
+      ],
+      "projection": [
+        1587.525,
+        1051.167
+      ],
+      "errorPx": 1.484
+    },
+    "ShiftRight": {
+      "observed": [
+        1509.5,
+        1156
+      ],
+      "projection": [
+        1509.075,
+        1155.767
+      ],
+      "errorPx": 0.485
+    },
+    "ArrowUp": {
+      "observed": [
+        1653,
+        1155.5
+      ],
+      "projection": [
+        1652.9,
+        1155.767
+      ],
+      "errorPx": 0.285
+    },
+    "Space": {
+      "observed": [
+        855.5,
+        1260.5
+      ],
+      "projection": [
+        855.325,
+        1260.367
+      ],
+      "errorPx": 0.22
+    },
+    "Fn": {
+      "observed": [
+        1378.5,
+        1260.5
+      ],
+      "projection": [
+        1378.325,
+        1260.367
+      ],
+      "errorPx": 0.22
+    },
+    "ArrowLeft": {
+      "observed": [
+        1549,
+        1260.5
+      ],
+      "projection": [
+        1548.3,
+        1260.367
+      ],
+      "errorPx": 0.713
+    },
+    "ArrowRight": {
+      "observed": [
+        1757.5,
+        1260.5
+      ],
+      "projection": [
+        1757.5,
+        1260.367
+      ],
+      "errorPx": 0.133
+    }
+  },
+  "viewerDelta8bit": {
+    "berry": 28,
+    "iris": 48,
+    "lilac": 48,
+    "mauve": 69
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "initial": "base",
+  "mounted": {
+    "Escape": "NovelMountains",
+    "Enter": "GeometEnter"
+  },
+  "finish": "Cherry · 1.7 mm PBT 热升华 · 顶印与前印",
+  "scopeLabels": {
+    "mounted": "蓝色 GEOMET 200",
+    "novel": "几何主题键"
+  },
+  "closeup": [
+    "KeyE",
+    "KeyR",
+    "KeyT",
+    "KeyD",
+    "KeyF",
+    "KeyG",
+    "KeyX",
+    "KeyC",
+    "KeyV"
+  ]
+}

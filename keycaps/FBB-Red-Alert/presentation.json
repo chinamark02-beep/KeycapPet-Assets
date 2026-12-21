@@ -1,0 +1,28 @@
+{
+  "initial": "all",
+  "finish": "Cherry · PBT 热升华拟合",
+  "mounted": {
+    "Escape": "NovelFBB",
+    "Enter": "NovelCherryEnter",
+    "PrintScreen": "NovelBinRed",
+    "ScrollLock": "NovelRunner",
+    "Pause": "NovelCherry",
+    "MetaLeft": "NovelPet125Left",
+    "MetaRight": "NovelPet125Right"
+  },
+  "scopeLabels": {
+    "mounted": "樱桃与红白小兽",
+    "novel": "红警主题键"
+  },
+  "closeup": [
+    "Digit1",
+    "Digit2",
+    "Digit3",
+    "KeyQ",
+    "KeyW",
+    "KeyE",
+    "KeyA",
+    "KeyS",
+    "KeyD"
+  ]
+}

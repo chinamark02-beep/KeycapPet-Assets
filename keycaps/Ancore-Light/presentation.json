@@ -1,0 +1,9 @@
+{
+  "mounted": {
+    "Backspace": "NovelDoubleHorn", "Enter": "NovelReturn", "Pause": "NovelDome",
+    "Home": "NovelAngle", "Delete": "NovelGlobeReader", "Escape": "NovelCutout",
+    "AltLeft": "NovelProfile1p25A", "AltRight": "NovelElbow1p25A", "MetaRight": "NovelArch1p25A"
+  },
+  "closeup": ["F9", "F10", "F11", "F12", "NovelDoubleHorn", "BracketLeft", "BracketRight",
+    "Backslash", "Quote", "NovelReturn", "ShiftRight", "Slash"]
+}

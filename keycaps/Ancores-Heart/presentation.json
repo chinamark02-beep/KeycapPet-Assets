@@ -1,0 +1,10 @@
+{
+  "mounted": {
+    "Escape": "novel-4-1-balloon", "PrintScreen": "novel-4-1-solo-rabbit",
+    "ScrollLock": "novel-4-1-script-love", "Pause": "novel-4-1-solo-cone",
+    "ControlLeft": "novel-1-1p25-apart", "AltLeft": "novel-1-1p25-together",
+    "AltRight": "novel-1-1p25-sprig", "ControlRight": "novel-1-1p25-bud"
+  },
+  "closeup": ["F9", "F10", "F11", "F12", "Backspace", "BracketLeft", "BracketRight",
+    "Backslash", "Quote", "Enter", "ShiftRight", "Slash"]
+}

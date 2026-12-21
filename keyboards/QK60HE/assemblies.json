@@ -1,0 +1,20 @@
+{
+  "assemblies": [
+    {
+      "id": "qk60he",
+      "name": "QK60 HE 超淡粉",
+      "menu": { "model": "QK60 HE", "color": "超淡粉", "keycaps": "原配键帽" },
+      "combination": "stock-frost",
+      "keycaps": "QK60HE-Frost",
+      "keyCount": 61,
+      "layout": "3d/builds/stock-frost/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    }
+  ]
+}

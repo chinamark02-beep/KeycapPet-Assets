@@ -1,0 +1,16 @@
+{
+  "name": "PBT · 热升华",
+  "finish": "pbt-dye-sub",
+  "material": "PBT",
+  "process": "dye-sublimation",
+  "metalness": 0,
+  "roughness": 0.565,
+  "specularFactor": 0.315,
+  "clearcoat": 0,
+  "clearcoatRoughness": 0,
+  "grainTileMm": 3.2,
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.59,
+  "roughnessMap": "pbt-rough.png",
+  "scope": "Cherry PBT with dye-sub legends. Nominal 1.7 mm wall from the supplied kitting sheet. The finish and Cherry CAD mould are visual approximations."
+}
