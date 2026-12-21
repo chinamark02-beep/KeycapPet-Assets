@@ -1,0 +1,43 @@
+{
+  "plan": "0e010c4c1d10d3f2329d40d7d4b1c6eee66d177a02dc6b759b1e806a895df1a6",
+  "files": {
+    "../../../originals/star.jpg": "d8fe1b2a5f6045ba3246d747fbc3aedf0b0816ff259cd580f09c411030ca687b",
+    "EVO75S-StarGrey-top-beauty.png": "b798303869e9a7e563bb5205f88fa8888a88e4c75e3fd9cf656873e7013c7c0c",
+    "EVO75S-StarGrey-bottom-beauty.png": "037e7d51a27c6effef54e9fb93b5e5380679a55b63caad6ad68b6a27f19299db",
+    "EVO75S-StarGrey-south-beauty.png": "a777785036bea8a0da208a46c8896aa77e18c293e042bc9a61115570acb3da53",
+    "../../../../EVO75/originals/basalt/port.jpeg": "76e205fa3be4352e6d6294cd4ff6960b5162eef441db90bfbd40d2383644477b",
+    "EVO75S-StarGrey-north-beauty.png": "0db4da4882976f8bb4b3c0c0feb71be84232edee751bd22c167b15a7f6414180",
+    "../../../originals/features.png": "90e487d276633f4916127f0691309acc349cf5d7741979b6f9a65f5929ea51a4",
+    "EVO75S-StarGrey-sideL-beauty.png": "abd2e36676065655cacc5b3acbeb07c1ec2909adf2b0dbc67d979f0fab5b8d74",
+    "EVO75S-StarGrey-sideR-beauty.png": "0bd7355e730616c1931236913f53b1643f3269656812281f56e42f9aa69fcfa7",
+    "EVO75S-StarGrey-sw-beauty.png": "18cdb9efa669384b18a0b60af661c705f10ee0212befa2e9b95dfb95be2e7757",
+    "EVO75S-StarGrey-se-beauty.png": "788ee7f4a9ac151b475ea2ca2da95fb32504f07b89404af7441baa4178d1c03f",
+    "EVO75S-StarGrey-nw-beauty.png": "2ff45e9cdbb66a874480e803e0ffbb3945328c108af4bcaf835b1f3de1d0aaef",
+    "EVO75S-StarGrey-ne-beauty.png": "0e7a54309d0bed37ffb055c9f342bd586afece4833f30b3126eb00090ac537cc",
+    "EVO75S-StarGrey-keybed-beauty.png": "002ea3367e8127211dcaf545a1ac28d983592cce51208f9c6b183745fff0a937",
+    "../../review/cad.json": "fed842382b3ddbce7346bb62beaed4bea8dfc78f6d4269e54d68d56925e27e8c",
+    "../../review/assembly.json": "a035f0965177f9cf9f6f80f17f3757f3a279307f9603e013cffb7fa12d935118",
+    "../../../../../../../EVO75S-StarGrey/Registration.jpg": "4d1d620c528e094e0a8c31b1f95bd5f308c846914b754de611d9ce892217c8c6",
+    "registration.json": "7d4972e65140a96cdf966203c8ab90fc9ebdac6281a1b8af0c2899fabe001e7a",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-star.png": "733a2c36242fc84407563b35dad0907f171540a00ca5b567b7f03d2ea06bba05",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-bottom.png": "15a916d6b822b2ed7c8fe7540966e6833a9fb37301a70fda42d8bf4e30b8defa",
+    "../../../../../keycaps/EVO75S-StarGrey/kit.json": "ffd4cb58a5338c9a8367846ca8c2cc230277fb436b44541c388cc79255cdf71c",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-compare.png": "a1200285f85600260b150bb974907bd98f8992c3b69345fa59a3b65d4630c399",
+    "assembly-check.json": "b182c5a41be1449a6609076dce15d6b6f2f8068a790be5559890e4201fdf94fe",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-front.png": "1bd19e93900a46cba58f256d7c815b30469640bc841e9030b36509b26d277897",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-Section6-front.png": "2ca256b839ad27d4eb93452abd4c9ee58943a855c28e4f27adcef0cf43adb736",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-overlook.png": "6a41b7e5645e8eb5c668439f73dc19678a38b8651e57f5a8c975bf9e2b4289d8",
+    "difference.json": "c6dd3944b264f79a9832ee50d3143de445bf3c6bb3727f49f973c3d6969568a7",
+    "../../../originals/jd-star-grey.png": "130f4c14e838f933e52f0ec73b40d0fca3538e6e8f64aa5041f32dca19d99381",
+    "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-left.png": "e560f7f5880e89083f629916d55c102715b8e6ec14c6a38675880bba5181598c"
+  },
+  "metrics": {
+    "model/export/stepIntersections": 0,
+    "model/export/footSpreadMm": 0.0,
+    "detail/frame/maxHoldoutPixels": 6.193364528752243,
+    "detail/keyset/StarGrey.mismatchedCaps": 0,
+    "detail/keyset/Section6.mismatchedCaps": 0,
+    "detail/keyset/Insignia.mismatchedCaps": 0,
+    "material/look/final": 4
+  }
+}

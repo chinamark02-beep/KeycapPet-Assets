@@ -1,0 +1,203 @@
+{
+  "04": {
+    "path": "originals/official/04.png",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/e552f2b5d7c22f2b2df3fae588eccf0c.png?v=1792577783&width=5120",
+    "pixels": [
+      5120,
+      5120
+    ],
+    "use": "Tyrian oblique, upper and underside",
+    "sha256": "6616fb2830ac4744377780a275b97befa5e8fc7536d1a9990d1fe40359a53f77"
+  },
+  "08": {
+    "path": "originals/official/08.jpg",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/7d6a2ce5-d47c-4c44-b28f-82aa5b23afe7.jpg?v=1792577640&width=5120",
+    "pixels": [
+      1280,
+      1280
+    ],
+    "use": "Rear port detail",
+    "sha256": "5af148ecc53c377b32507626a799547eb47e329b2a76e0832b37435b3ba7f29f"
+  },
+  "09": {
+    "path": "originals/official/09.jpg",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/img_v3_0211t_e00e45ae-3def-4df5-b524-3ac76fad878g.jpg?v=1792577640&width=5120",
+    "pixels": [
+      1440,
+      1440
+    ],
+    "use": "Lit optics",
+    "sha256": "f97b53788f2f68c49063ec264d6bad2ad9916b12a9f96f8617bd253b8c0348c1"
+  },
+  "10": {
+    "path": "originals/official/10.jpg",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/1dd84447-7846-4b57-aafe-3fb0e4869568.jpg?v=1792577640&width=5120",
+    "pixels": [
+      1280,
+      1280
+    ],
+    "use": "Switches",
+    "sha256": "1b8bcdb594a59c3219afbec2c496d819ffd93221b2ef7d3401b1eb3d36604672"
+  },
+  "13": {
+    "path": "originals/official/13.jpg",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/9aeed515-8a64-4790-b64e-9a12d59c93c2.jpg?v=1792577640&width=5120",
+    "pixels": [
+      1280,
+      1280
+    ],
+    "use": "Rear ledge",
+    "sha256": "29f52b9ebaed10dbdb024631719abfcc6034374628a3fa5ee755a14345534d26"
+  },
+  "60": {
+    "path": "originals/official/60.png",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/75eF_0704.png?v=1751874549&width=4000",
+    "pixels": [
+      4000,
+      3200
+    ],
+    "use": "Matrix diffuser, grid and plate",
+    "sha256": "b0a18af85bcdcb4571f3d526e64b5048f75a3478a45004309fcfbef3324d391a"
+  },
+  "61": {
+    "path": "originals/official/61.png",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/1_8151cbb3-09f4-48a0-8466-f05332942fba.png?v=1751874343&width=4000",
+    "pixels": [
+      4000,
+      3000
+    ],
+    "use": "LED ring, plunger and face",
+    "sha256": "89dc6e2e132ebcd38a69db74a31e5baf6ebfc1009ca3d3d6d392c07a36a59238"
+  },
+  "62": {
+    "path": "originals/official/62.png",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/75e_56ef7ebf-c9e5-4696-9323-32af35eb7094.png?v=1754212726&width=4000",
+    "pixels": [
+      4000,
+      2700
+    ],
+    "use": "Pair of elevation references",
+    "sha256": "f6a8daa98225d781b7272ca3d3d776fb55579cf034c8745b661464e2e680659e"
+  },
+  "63": {
+    "path": "originals/official/63.png",
+    "url": "https://www.qwertykeys.com/cdn/shop/files/0628_pvd_fe718af2-47f6-46b8-8d8d-e5ad0ea8da84.png?v=1754212811&width=3000",
+    "pixels": [
+      3000,
+      3000
+    ],
+    "use": "Etched mirror and feet",
+    "sha256": "4ce368cf22db8518048d3ebbfc9d30995e3dd49a889a6030775fac303a44740e"
+  },
+  "s08": {
+    "path": "originals/official/s08.png",
+    "url": "https://www.ticktype.com/cdn/shop/files/1e48736ccf1a588ee9d8adb87df73575.png?v=1780564721&width=1946",
+    "pixels": [
+      1946,
+      1946
+    ],
+    "use": "Tyrian top view for outlines and key legend",
+    "sha256": "afec808faa15c5d6ef65f30647cebbad0ec4037c7016c9a384565074ed083b7e"
+  },
+  "s02": {
+    "path": "originals/evidence/s02.jpeg",
+    "url": "https://res.cloudinary.com/milktooth/image/upload/c_limit%2Cw_2048/f_auto/q_auto/v1753492929/keyboard-photos/EVO75/EVO75_Anodized_Tyrian_2_fjkwua?_a=BAVAZGB00",
+    "pixels": [
+      2000,
+      1333
+    ],
+    "use": "Tyrian front and underside registration",
+    "sha256": "17dbdc161d1aebb6401aa1f9c622e5c9ad9c7942b919bed6d41a0fca3c067fab"
+  },
+  "s03": {
+    "path": "originals/evidence/s03.webp",
+    "url": "https://cdn.prod.website-files.com/650c2ad70529318319151625/68c31ef3c6e24db46621de3a_New%20Template%20%282%29.webp",
+    "pixels": [
+      1512,
+      1512
+    ],
+    "use": "Tyrian recessed port and finish",
+    "sha256": "f1a6ffa7d2acb34b89d5a7ecda4653f4719c1d7e621a0019006ae02a59c909bc"
+  },
+  "s01": {
+    "path": "originals/evidence/s01.png",
+    "url": "https://lumekeebs.com/cdn/shop/files/AnodizedTyrian.png?v=1754293265&width=4000",
+    "pixels": [
+      4000,
+      3999
+    ],
+    "use": "Tyrian weight",
+    "sha256": "89bde7fd1cb1a6573862f4e34ee1fa17d050691604899a79bbbaea767c990e7b"
+  },
+  "ref04": {
+    "path": "originals/evidence/ref04.png",
+    "url": "https://cdn.shopify.com/s/files/1/0646/8249/2117/files/1f2cb21ecae37eafa392361b2c68072c.png?v=1753998719",
+    "pixels": [
+      2048,
+      3229
+    ],
+    "use": "Dimensioned orthographic drawings",
+    "sha256": "f2bdd6f73daadee9c34a2944599c44756f9a109758b95072c4569a7e1f430ba1"
+  },
+  "ref01": {
+    "path": "originals/evidence/ref01.png",
+    "url": "https://www.ticktype.com/cdn/shop/files/ee1a9c10c4ec157128966025d08568da_123c6562-716a-4e49-8a85-221c763880e7.png?v=1783396821&width=1946",
+    "pixels": [
+      1946,
+      1946
+    ],
+    "use": "Holdout side profile",
+    "source_sha256": "9a2da210ddac40f75bbdb25013a314b440b00a557aa11e729fc9cd944030b110",
+    "sha256": "3db3375c07dad338cdc7270efdabd1d5b4b2e2f36a25efc7e7f85c6fa251133c"
+  },
+  "ref06": {
+    "path": "originals/evidence/ref06.webp",
+    "url": "https://cdn.prod.website-files.com/650c2ad70529318319151625/68c31eed37a0f5d8043ef946_New%20Template.webp",
+    "pixels": [
+      1512,
+      1512
+    ],
+    "use": "Tyrian oblique",
+    "sha256": "3f2ec9175b945a9d121ec01ad7fb4559a712eaf9ba38a229eed9d9f51352b1fd"
+  },
+  "kbdp00": {
+    "path": "originals/evidence/kbdp00.jpeg",
+    "url": "https://kbd.news/pic/article/2725/evoworks-evo75-side-profile.jpg",
+    "pixels": [
+      1200,
+      900
+    ],
+    "use": "Side holdout, other finish",
+    "sha256": "22f1c4afea7b476f4793fac5d84371c0bbfe291d2fd8e3961754c851f65dc4f3"
+  },
+  "kbdp02": {
+    "path": "originals/evidence/kbdp02.jpeg",
+    "url": "https://kbd.news/pic/article/2725/evoworks-evo75-arrow-cluster.jpg",
+    "pixels": [
+      1200,
+      900
+    ],
+    "use": "Light button, other finish",
+    "sha256": "7f9a73ca704403093d67bef3102a89e1001a7d2a839633da6a635e5a25420d60"
+  },
+  "kbdp04": {
+    "path": "originals/evidence/kbdp04.jpeg",
+    "url": "https://kbd.news/pic/article/2725/evoworks-evo75-bottom.jpg",
+    "pixels": [
+      1200,
+      900
+    ],
+    "use": "Base holdout, other finish",
+    "sha256": "9f4674adec31355cac3b5b02735f5c47502e220e09626212ad16be54d158b35a"
+  },
+  "kbdp05": {
+    "path": "originals/evidence/kbdp05.jpeg",
+    "url": "https://kbd.news/pic/article/2725/evoworks-evo75-bumpon.jpg",
+    "pixels": [
+      1164,
+      873
+    ],
+    "use": "Foot rim and etch",
+    "sha256": "8d7e1e0ae97ceb4e18a508ec4cc6c280478cfa09b8673b26dc105eab4e865657"
+  }
+}

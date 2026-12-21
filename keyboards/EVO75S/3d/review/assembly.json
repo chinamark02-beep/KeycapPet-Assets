@@ -1,0 +1,31 @@
+{
+  "nodes": 555,
+  "meshInstances": 391,
+  "keys": 80,
+  "profiles": 13,
+  "materials": 107,
+  "triangles": 479260,
+  "stepSolids": 50,
+  "stepIntersections": 0,
+  "sampleCount": 301,
+  "pitchDegrees": 6.999999999999998,
+  "minKeyAabbGapMm": 0.9499931335449219,
+  "footSpreadMm": 0.0,
+  "widthErrorMm": 6.1035156022626325e-06,
+  "artifacts": {
+    "EVO75S-StarGrey.html": "5d4a7c2b8e3c0a55cedce5b333c9c04231b9b07015474fa5c44c7ddfbc49e7ec",
+    "EVO75S-StarGrey.glb": "1e888f9e42c57172ed6a8eeaaa98ce0d5ca606d5edd9a227464008620b72766d",
+    "EVO75S-StarGrey.step": "f23a1c58bb5de794293870e875665c078b332c74be882730cc05e59f12d424c4",
+    "EVO75S-StarGrey-bottom.png": "15a916d6b822b2ed7c8fe7540966e6833a9fb37301a70fda42d8bf4e30b8defa",
+    "EVO75S-StarGrey-front.png": "1bd19e93900a46cba58f256d7c815b30469640bc841e9030b36509b26d277897",
+    "EVO75S-StarGrey-guide.png": "733788a0df451b32a9ec548ae401f74e66399d9504370085a1c3e21678d43fd9",
+    "EVO75S-StarGrey-left.png": "e560f7f5880e89083f629916d55c102715b8e6ec14c6a38675880bba5181598c",
+    "EVO75S-StarGrey-legend.png": "c4bdedb4a5a79b5e3c01b153d6e0655dfa0002fa8da1364792fd5dc0390bfe33",
+    "EVO75S-StarGrey-overlook.png": "6a41b7e5645e8eb5c668439f73dc19678a38b8651e57f5a8c975bf9e2b4289d8",
+    "EVO75S-StarGrey-port.png": "8d55ced04d3627a4af8b07c3899f50c2b33cbe289c99206f2f4e3dd13e713c14",
+    "EVO75S-StarGrey-rear.png": "77568dfcc180c1cf64ed3a74fe850c99c3a8456e56ca38f0e36879871715102b",
+    "EVO75S-StarGrey-star.png": "733a2c36242fc84407563b35dad0907f171540a00ca5b567b7f03d2ea06bba05",
+    "EVO75S-StarGrey-top.png": "f7a6de2c394bc888b62ea078bbdc11f7af69ac5c8c476ca7e06e951321f2bdb5",
+    "EVO75S-StarGrey-typing.png": "1c9a32c7cff3f3b8d6cc6d1a12a615c22160df6a1883afed8e0b0d67be81a0ee"
+  }
+}

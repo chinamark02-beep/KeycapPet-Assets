@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "scope": [
+    "model",
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "wedge",
+    "frame",
+    "light",
+    "mirror",
+    "keyset"
+  ],
+  "checks": {
+    "model/top": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-top-beauty.png",
+      "expected": "核对方向区、右列及 F 键分组",
+      "observed": "80 键，右列 Delete、Home、PgUp、PgDn 依次排列。两侧点阵各 3×11。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/bottom": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-bottom-beauty.png",
+      "expected": "核对金属底座、四脚及配重层级",
+      "observed": "曲面腰线向内收，两排脚垫相互错开，矩形配重有双线与字样。",
+      "metrics": [],
+      "uncertainty": "商品图遮住左上部分，另一侧轮廓按对称估计。"
+    },
+    "model/front": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-south-beauty.png",
+      "expected": "前立面不应有凸起或黑断线",
+      "observed": "前立面斜光连续，正对前方可见下壳从转角后退。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/rear": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../../EVO75/originals/basalt/port.jpeg",
+      "proof": "EVO75S-StarGrey-north-beauty.png",
+      "expected": "后部接口板与底座承接",
+      "observed": "接口与滑钮落在内收斜面，未露出游离面。",
+      "metrics": [],
+      "uncertainty": "没有星空灰同款后视实拍。接口、滑钮按 EVO75 外观估计。"
+    },
+    "model/left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/features.png",
+      "proof": "EVO75S-StarGrey-sideL-beauty.png",
+      "expected": "左侧上梁有仰角且接桌面",
+      "observed": "下壳中截面 301 个切片单调，脚垫落在底平面。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/features.png",
+      "proof": "EVO75S-StarGrey-sideR-beauty.png",
+      "expected": "右侧脚垫同高且后缘向内收",
+      "observed": "右侧后缘在转折后圆滑内收，足底前后相平。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/front-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-sw-beauty.png",
+      "expected": "前左内外圆角不断开",
+      "observed": "Control 外侧细黑槽转弯连续，亮边无跳变。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/front-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-se-beauty.png",
+      "expected": "右前方向区与蓝圈配合",
+      "observed": "右箭头上方可见银色边框、四角深色定位点和三段导光件。",
+      "metrics": [],
+      "uncertainty": "小件轮廓由商品图拟合。"
+    },
+    "model/rear-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-nw-beauty.png",
+      "expected": "左后 Esc 与点阵均可视",
+      "observed": "Esc 与左灯窗之间有上框，背向观察无露空。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/rear-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "EVO75S-StarGrey-ne-beauty.png",
+      "expected": "右后灯窗和 Delete 间有独立边界",
+      "observed": "右侧点阵不侵入 Delete，后梁倒角延伸至圆角。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "model/keybed": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../../originals/features.png",
+      "proof": "EVO75S-StarGrey-keybed-beauty.png",
+      "expected": "取下键帽检查键盘内部可见结构",
+      "observed": "逐键显示轴体与长键平衡件。功能排间隔与键帽匹配。",
+      "metrics": [],
+      "uncertainty": "轴体、平衡件与定位板沿用同系建模。内部弹片、PCB 和电池未做生产级建模。"
+    },
+    "model/export": {
+      "hint": "回读交付几何，核对包络、分件、配合及导出异常",
+      "state": "pass",
+      "source": "../../review/cad.json",
+      "proof": "../../review/assembly.json",
+      "expected": "核对 STEP 与实际 GLB 的实体及足底",
+      "observed": "回读 50 个 STEP 实体并检查了 129 对候选，391 个网格，13 种帽型，4 个脚垫共面。",
+      "metrics": [
+        {
+          "file": "../../review/assembly.json",
+          "path": "stepIntersections",
+          "unit": "对",
+          "max": 0,
+          "basis": "实体对不应相交"
+        },
+        {
+          "file": "../../review/assembly.json",
+          "path": "footSpreadMm",
+          "unit": "mm",
+          "max": 0.002,
+          "basis": "四足显示网格底面高度差上限"
+        }
+      ]
+    },
+    "detail/wedge": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/features.png",
+      "proof": "EVO75S-StarGrey-sideR-beauty.png",
+      "expected": "核查 7° 及底面重建",
+      "observed": "GLB 整机旋转 7°。底座、配重和脚垫一共改动 11 件几何。",
+      "metrics": [],
+      "uncertainty": "按 19.05 mm 键距与同系上框外形估算。商品图缺少可溯源的毫米标尺。"
+    },
+    "detail/frame": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "../../../../../../../EVO75S-StarGrey/Registration.jpg",
+      "expected": "对照外框，独立测两处点阵与灯圈",
+      "observed": "以四直边拟合透视，未参与拟合的三个中心误差约 5–6.2 像素。",
+      "metrics": [
+        {
+          "file": "registration.json",
+          "path": "maxHoldoutPixels",
+          "unit": "px",
+          "max": 10,
+          "basis": "原图键距约 100 像素，位置偏差大于约 0.1 键距须复查"
+        }
+      ],
+      "uncertainty": "商品图读取的中心为人工近似，重投影误差只适用于本图。"
+    },
+    "detail/light": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-star.png",
+      "expected": "核查银色饰框、蓝圈与导光缝",
+      "observed": "蓝圈包裹深灰按钮，右侧三段导光可辨，点阵透出白光。",
+      "metrics": [],
+      "uncertainty": "发光强度、扩散参数依视觉判断。"
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-bottom.png",
+      "expected": "镜面高光下保留原有字标",
+      "observed": "降低镜面与刻线的同色反光，复核左右点列和 Evo75 轮廓。",
+      "metrics": [],
+      "uncertainty": "脚垫环字及镜面线条用贴图近似。"
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../../../keycaps/EVO75S-StarGrey/kit.json",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-compare.png",
+      "expected": "前四列数字和方向键配色与参考一致",
+      "observed": "原配 56 白、17 灰、7 彩，79 张印花和空格，另外两套使用对空六课。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "StarGrey.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Insignia.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        }
+      ],
+      "uncertainty": "字标重新描摹，细小字形、键帽颜色和表面参数按图近似。"
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-front.png",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-Section6-front.png",
+      "expected": "换装保持机位、骨架与壳体不变",
+      "observed": "两次拍摄使用同一 front 相机及灯位，三种装配的网格和键位完全一致。",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../../originals/star.jpg",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-overlook.png",
+      "expected": "检验前梁上表面和前壁的灰度及明暗方向",
+      "observed": "商品图机位左暗右亮，六个区域的各通道中位数最大差为 4。",
+      "metrics": [
+        {
+          "file": "difference.json",
+          "path": "final",
+          "unit": "sRGB 8 位级",
+          "max": 10,
+          "basis": "六处区域最大绝对偏差，检出左亮右暗的试片",
+          "old": "trial",
+          "replay": true
+        }
+      ],
+      "uncertainty": "仅比较同一取景下的采样区域，非色卡测量。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "fit",
+      "source": "../../../originals/jd-star-grey.png",
+      "proof": "../../../../../../../EVO75S-StarGrey/EVO75S-StarGrey-left.png",
+      "expected": "从相反方向辨认前梁、彩色键和边框",
+      "observed": "左前透视可分辨金属亮边、方向区和灰色功能键，底面未穿过桌面。",
+      "metrics": [],
+      "uncertainty": "参考是同机型宣传图，左侧视角为独立检查机位，没有左侧实拍。"
+    }
+  }
+}

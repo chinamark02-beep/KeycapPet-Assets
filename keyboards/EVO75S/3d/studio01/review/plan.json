@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "scope": [
+    "model",
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "wedge",
+    "frame",
+    "light",
+    "mirror",
+    "keyset"
+  ],
+  "checks": {
+    "model/top": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/bottom": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/keybed": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "model/export": {
+      "hint": "回读交付几何，核对包络、分件、配合及导出异常",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/wedge": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/frame": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/light": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "",
+      "observed": "",
+      "metrics": []
+    }
+  }
+}

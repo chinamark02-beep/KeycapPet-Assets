@@ -1,0 +1,26 @@
+{
+  "star.jpg": {
+    "url": "https://img30.360buyimg.com/imgzone/jfs/t1/600808/15/2642/724646/6b18ccdeF7e523f70/0083bb8bb8cecfcf.jpg",
+    "product": "https://item.jd.com/100463860496.html",
+    "path": "originals/star.jpg",
+    "source_sha256": "d426d7133d623d91f869d6c231ffdfd6843550e2a9165ecd426117444dd64801",
+    "sha256": "d8fe1b2a5f6045ba3246d747fbc3aedf0b0816ff259cd580f09c411030ca687b"
+  },
+  "features.png": {
+    "url": "https://img10.360buyimg.com/imgzone/jfs/t1/595701/2/8817/87574/6b14df11F6744afb5/00835dc5dc72343b.png",
+    "path": "originals/features.png",
+    "sha256": "90e487d276633f4916127f0691309acc349cf5d7741979b6f9a65f5929ea51a4"
+  },
+  "jd-star-grey.png": {
+    "url": "https://img10.360buyimg.com/imgzone/jfs/t1/601259/7/5091/127358/6b1bae40F9d215b76/00835dc5dc485334.png",
+    "path": "originals/jd-star-grey.png",
+    "sha256": "130f4c14e838f933e52f0ec73b40d0fca3538e6e8f64aa5041f32dca19d99381"
+  },
+  "cold.jpg": {
+    "url": "https://img30.360buyimg.com/imgzone/jfs/t1/604046/19/1211/723155/6b18ccc2Fd7a253a7/0083bb8bb8a33096.jpg",
+    "product": "https://item.jd.com/100352543925.html",
+    "path": "originals/cold.jpg",
+    "source_sha256": "49b11832cd570009ff73c67ea2bc80fa8f89a12e0573c40d13224278b617e06d",
+    "sha256": "b2f7e3e12c79f1b7b6070e47205abd5a57357c43a375dada21e1864f9c0b2bd0"
+  }
+}

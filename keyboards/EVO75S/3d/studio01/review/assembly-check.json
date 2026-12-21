@@ -1,0 +1,112 @@
+{
+  "StarGrey": {
+    "usedCaps": 80,
+    "remaps": {},
+    "changedGeometryOrPosition": 11,
+    "max99_9": [
+      244.0,
+      233.0,
+      234.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "1e888f9e42c57172ed6a8eeaaa98ce0d5ca606d5edd9a227464008620b72766d",
+    "wedgeChanges": [
+      "07.foot.0",
+      "07.foot.inlay.0",
+      "07.foot.1",
+      "07.foot.inlay.1",
+      "07.foot.2",
+      "07.foot.inlay.2",
+      "07.foot.3",
+      "07.foot.inlay.3",
+      "05.waist",
+      "05.weight.reveal",
+      "05.weight"
+    ],
+    "capColours": {
+      "azure": 2,
+      "citrus": 2,
+      "graphite": 17,
+      "lemon": 2,
+      "lime": 1,
+      "snow": 56
+    },
+    "mismatchedCaps": 0
+  },
+  "Section6": {
+    "usedCaps": 80,
+    "remaps": {
+      "Delete": "Delete4",
+      "PageUp": "PgUp3",
+      "PageDown": "PgDn2",
+      "ShiftRight": "AltShift2"
+    },
+    "changedGeometryOrPosition": 11,
+    "max99_9": [
+      223.0,
+      223.0,
+      222.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "efd81d674286c673c75adf1a6deb7ecb50c44a296bbd251ce76b542eb4659be4",
+    "wedgeChanges": [
+      "07.foot.0",
+      "07.foot.inlay.0",
+      "07.foot.1",
+      "07.foot.inlay.1",
+      "07.foot.2",
+      "07.foot.inlay.2",
+      "07.foot.3",
+      "07.foot.inlay.3",
+      "05.waist",
+      "05.weight.reveal",
+      "05.weight"
+    ],
+    "capColours": {
+      "bone": 29,
+      "graphite": 22,
+      "teal": 29
+    },
+    "mismatchedCaps": 0
+  },
+  "Insignia": {
+    "usedCaps": 80,
+    "remaps": {
+      "Escape": "Six",
+      "Delete": "Delete4",
+      "PageUp": "PgUp3",
+      "CapsLock": "AgencyBar",
+      "Enter": "Agency",
+      "PageDown": "PgDn2",
+      "ShiftRight": "AltShift2"
+    },
+    "changedGeometryOrPosition": 11,
+    "max99_9": [
+      224.0,
+      223.0,
+      223.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "c3c8ebc05b46a4531571aea7b0b7236bca84009271da8b8b7ad5d784c067fbec",
+    "wedgeChanges": [
+      "07.foot.0",
+      "07.foot.inlay.0",
+      "07.foot.1",
+      "07.foot.inlay.1",
+      "07.foot.2",
+      "07.foot.inlay.2",
+      "07.foot.3",
+      "07.foot.inlay.3",
+      "05.waist",
+      "05.weight.reveal",
+      "05.weight"
+    ],
+    "capColours": {
+      "bone": 29,
+      "graphite": 22,
+      "teal": 29
+    },
+    "mismatchedCaps": 0
+  },
+  "cameras": "1d29ec955afc1850fb01105344c93e7ef43043ade2efd2ed92af8fad3a4bedca"
+}
