@@ -1,0 +1,311 @@
+{
+  "baseline": {
+    "tris": 13079,
+    "verts": 30209,
+    "min": 1.760737246569036e-06,
+    "bad": {},
+    "minN": 0.9999999611522515,
+    "hits": {
+      "blocker": [
+        "CU · half-unit blocker beside Fn",
+        [
+          90.49,
+          1.24,
+          46
+        ]
+      ],
+      "port": [
+        "USB-C · connector tongue",
+        [
+          0,
+          -12.62,
+          -50.7879
+        ]
+      ],
+      "plate": [
+        "CU · recessed switch bed",
+        [
+          -142.875,
+          -2.16,
+          -39.23
+        ]
+      ],
+      "front-window": [
+        "CU · aluminium upper housing",
+        [
+          33,
+          -4.92,
+          52.6193
+        ]
+      ]
+    },
+    "box": {
+      "isBox3": true,
+      "min": {
+        "x": -157.27333068847656,
+        "y": -18.907360076904297,
+        "z": -53.07285690307617
+      },
+      "max": {
+        "x": 157.27333068847656,
+        "y": 1.2999998331069946,
+        "z": 52.6292839050293
+      }
+    },
+    "footHeights": [
+      -16.155944068580396,
+      -16.155944045264633,
+      -16.15594357929265,
+      -16.15594357929265
+    ]
+  },
+  "remaster": {
+    "tris": 18922,
+    "verts": 32800,
+    "min": 8.730398079841507e-07,
+    "bad": {},
+    "minN": 0.9999999598014281,
+    "hits": {
+      "blocker": [
+        "CU • single milled top and Fn bridge",
+        [
+          90.49,
+          1.3,
+          46
+        ]
+      ],
+      "port": [
+        "CU • USB tongue edge",
+        [
+          0,
+          -12.62,
+          -52.8018
+        ]
+      ],
+      "plate": [
+        "CU • Escape • shoulder",
+        [
+          -142.875,
+          -3.82,
+          -39.23
+        ]
+      ],
+      "front-window": [
+        "CU • diffuser 2",
+        [
+          33,
+          -4.92,
+          54.8282
+        ]
+      ]
+    },
+    "box": {
+      "isBox3": true,
+      "min": {
+        "x": -157.26832580566406,
+        "y": -18.89935302734375,
+        "z": -55.65178680419922
+      },
+      "max": {
+        "x": 157.26832580566406,
+        "y": 1.2999999523162842,
+        "z": 55.19821548461914
+      }
+    },
+    "footHeights": [
+      -16.106012584992474,
+      -16.106012584992474,
+      -16.106012133165915,
+      -16.106012133165915
+    ]
+  },
+  "fit": {
+    "frame": [
+      [
+        147.71621302605215,
+        476.62286482692815
+      ],
+      [
+        1629.4872575921559,
+        499.3476117072205
+      ],
+      [
+        1681.1413704883046,
+        1027.0792538711742
+      ],
+      [
+        83.72088530525885,
+        994.9126032475946
+      ]
+    ],
+    "matrix": [
+      [
+        1459.7643672647926,
+        -70.01995911373818,
+        147.71621302605215
+      ],
+      [
+        15.980918905681904,
+        446.69491855096453,
+        476.62286482692815
+      ],
+      [
+        -0.013505277318847988,
+        -0.07196091358778857,
+        1.0
+      ]
+    ],
+    "candidateDepth": 110.85,
+    "fit": [
+      {
+        "x": 181,
+        "observedY": 958,
+        "estimateMm": 110.116,
+        "oldPx": 9.441,
+        "newPx": -1.579
+      },
+      {
+        "x": 260,
+        "observedY": 960,
+        "estimateMm": 109.914,
+        "oldPx": 9.011,
+        "newPx": -2.018
+      },
+      {
+        "x": 460,
+        "observedY": 962,
+        "estimateMm": 110.82,
+        "oldPx": 10.984,
+        "newPx": -0.065
+      },
+      {
+        "x": 617,
+        "observedY": 965,
+        "estimateMm": 110.868,
+        "oldPx": 11.102,
+        "newPx": 0.038
+      },
+      {
+        "x": 899,
+        "observedY": 970,
+        "estimateMm": 111.135,
+        "oldPx": 11.704,
+        "newPx": 0.611
+      },
+      {
+        "x": 1049,
+        "observedY": 973,
+        "estimateMm": 111.118,
+        "oldPx": 11.684,
+        "newPx": 0.575
+      },
+      {
+        "x": 1408,
+        "observedY": 982,
+        "estimateMm": 110.238,
+        "oldPx": 9.815,
+        "newPx": -1.33
+      },
+      {
+        "x": 1506,
+        "observedY": 984,
+        "estimateMm": 110.21,
+        "oldPx": 9.762,
+        "newPx": -1.393
+      }
+    ],
+    "probe": [
+      {
+        "x": 207,
+        "observedY": 959,
+        "estimateMm": 109.892,
+        "oldPx": 8.958,
+        "newPx": -2.065
+      },
+      {
+        "x": 317,
+        "observedY": 960,
+        "estimateMm": 110.435,
+        "oldPx": 10.143,
+        "newPx": -0.891
+      },
+      {
+        "x": 560,
+        "observedY": 964,
+        "estimateMm": 110.809,
+        "oldPx": 10.97,
+        "newPx": -0.089
+      },
+      {
+        "x": 696,
+        "observedY": 966,
+        "estimateMm": 111.13,
+        "oldPx": 11.672,
+        "newPx": 0.599
+      },
+      {
+        "x": 776,
+        "observedY": 967,
+        "estimateMm": 111.402,
+        "oldPx": 12.261,
+        "newPx": 1.18
+      },
+      {
+        "x": 946,
+        "observedY": 971,
+        "estimateMm": 111.101,
+        "oldPx": 11.638,
+        "newPx": 0.54
+      },
+      {
+        "x": 1062,
+        "observedY": 973,
+        "estimateMm": 111.238,
+        "oldPx": 11.942,
+        "newPx": 0.832
+      },
+      {
+        "x": 1110,
+        "observedY": 974,
+        "estimateMm": 111.214,
+        "oldPx": 11.896,
+        "newPx": 0.781
+      },
+      {
+        "x": 1146,
+        "observedY": 976,
+        "estimateMm": 110.615,
+        "oldPx": 10.611,
+        "newPx": -0.508
+      },
+      {
+        "x": 1464,
+        "observedY": 983,
+        "estimateMm": 110.287,
+        "oldPx": 9.928,
+        "newPx": -1.223
+      },
+      {
+        "x": 1512,
+        "observedY": 984,
+        "estimateMm": 110.264,
+        "oldPx": 9.881,
+        "newPx": -1.274
+      },
+      {
+        "x": 1586,
+        "observedY": 986,
+        "estimateMm": 110.019,
+        "oldPx": 9.351,
+        "newPx": -1.812
+      }
+    ],
+    "oldPx": 10.770916666666666,
+    "newPx": 0.9828333333333332
+  },
+  "sourceSHA256": "db607e9fa44a5f378e36c3cc20898bc2ac664149c3f626a953cc54c2c8cd4364",
+  "referenceSHA256": {
+    "originals\\manufacturer\\cu-vendor-slide12.jpg": "8c924f885d64c7a144fdcaab7648f853d234069be39da01c63a3b6d81d105769",
+    "originals\\manufacturer\\cu-vendor-slide13.jpg": "bc2f69ea4ba8143bd42ce9ee8cd2667c49185bbafcdf3a1dda70b3f2523e814a"
+  }
+}

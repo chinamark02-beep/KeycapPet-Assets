@@ -1,0 +1,34 @@
+{
+  "assemblies": [
+    {
+      "id": "nut65cu",
+      "name": "NUT65 CU",
+      "menu": { "model": "NUT65 CU", "color": "阳极红", "keycaps": "机主装机键帽" },
+      "combination": "owner-cherry",
+      "keycaps": "NUT65-CU-Owner-Set",
+      "keyCount": 67,
+      "layout": "2d/runtime/owner-cherry/layout.json",
+      "capabilities": {
+        "modes": [
+          "2d",
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}
