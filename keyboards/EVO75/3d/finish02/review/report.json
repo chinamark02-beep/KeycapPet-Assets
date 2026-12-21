@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "plate",
+    "keyset",
+    "mirror"
+  ],
+  "checks": {
+    "detail/plate": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/official/s08.png",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-Polatute-star.png",
+      "expected": "灯效按键的金属环、EVO 铭牌和壳体区分明确。",
+      "observed": "右下方的镜面环与按键保留独立高光，细磨砂及铭牌字形可辨。",
+      "metrics": [],
+      "uncertainty": "局部微表面仅拟合外观。"
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../../../../keycaps/TUT-Polatute/kit.json",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-Polatute-typing.png",
+      "expected": "80 键必须完整、排高及占位匹配，三枚右列图案与实际套件一致。",
+      "observed": "标准方案用 Sun、Exposure 和 Focus，右 Shift 为 Shift175。无重用或不匹配。",
+      "metrics": []
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/evidence/s01.png",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-Polatute-rear.png",
+      "expected": "背面反射应有暗部和亮带，不能吞没 Evo75 字样。",
+      "observed": "后下方留有渐亮反光，Evo75 字标、边框和点阵线均可看清。",
+      "metrics": [],
+      "uncertainty": "蚀刻使用表面贴图，反射卡模拟棚灯。"
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "../../review/typing-beauty.png",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-compare.png",
+      "expected": "同机位、同尺寸和同光位对比。",
+      "observed": "三套共用相机变换，机壳与按键对齐，回读网格及变换无差异。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Tyrian.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "对比首版 GLB 全部网格位置、三角索引和各网格节点的局部变换"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Polatute.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "对比首版 GLB 全部网格位置、三角索引和各网格节点的局部变换"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Camera.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "对比首版 GLB 全部网格位置、三角索引和各网格节点的局部变换"
+        }
+      ]
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../../originals/official/04.png",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-Tyrian-typing.png",
+      "expected": "压住白帽高光，保留梅紫和淡紫两档，铝壳亮带平滑。",
+      "observed": "同色原配上边框呈紫色明暗过渡，Esc 和 Enter 保持粉色。白紫装配高亮通道无溢出。",
+      "metrics": [],
+      "uncertainty": "直接按照片与原始样图调整 Cycles，未用实体色卡。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "fit",
+      "source": "../../../originals/evidence/ref01.png",
+      "proof": "../../../../../../../EVO75-Studio/EVO75-Polatute-left.png",
+      "expected": "低斜侧视检查帽裙及外壳收边。",
+      "observed": "左前低机位可见边梁高光沿圆角衔接，右列主题键与周围键帽高度相符。",
+      "metrics": [],
+      "uncertainty": "不同配色的侧图仅用于比对轮廓。"
+    }
+  }
+}

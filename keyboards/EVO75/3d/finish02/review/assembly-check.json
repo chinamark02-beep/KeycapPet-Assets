@@ -1,0 +1,55 @@
+{
+  "Tyrian": {
+    "usedCaps": 80,
+    "remaps": {},
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      227.0,
+      226.0,
+      231.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "c99a65b285b565ffc12af9d159ba1aa898d0cad8e18a250e8b0428a781582e5c"
+  },
+  "Polatute": {
+    "usedCaps": 80,
+    "remaps": {
+      "Delete": "Sun",
+      "PageUp": "Exposure",
+      "PageDown": "Focus",
+      "ShiftRight": "Shift175"
+    },
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      228.0,
+      226.0,
+      230.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "875e712bec90a382df8f555d591d75fb32e8bae26a5d5dc457bc830a1dbce870"
+  },
+  "Camera": {
+    "usedCaps": 80,
+    "remaps": {
+      "Escape": "Sun",
+      "F1": "Lens0",
+      "F2": "Lens1",
+      "F3": "Lens2",
+      "F4": "Lens3",
+      "Delete": "Shutter",
+      "PageUp": "Exposure",
+      "Enter": "ReelSlot",
+      "PageDown": "Focus",
+      "ShiftRight": "Shift175"
+    },
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      229.0,
+      227.0,
+      230.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "3b58cf8a4d24d7ad17114e6b5f8b38e6d3ee7efe40d83cbf14f424902536950d"
+  },
+  "cameras": "c95a00e4b3c3b0ebd8dac6be109881582293de7c39d3f3f4c74f4adeab2079e5"
+}

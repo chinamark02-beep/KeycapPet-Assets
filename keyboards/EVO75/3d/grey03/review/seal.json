@@ -1,0 +1,27 @@
+{
+  "plan": "9ddb709bf39f62411d42baf1b0dda7b4905e76dff405a6fca346c82e0911359e",
+  "files": {
+    "../../../../../keycaps/TUT-Section6/kit.json": "808e147bd1875c16b276ea61405a581b028d027854e00dbffb9118f6e0fba7b1",
+    "../../../../../../../EVO75-Grey/EVO75-Section6-top.png": "7937a9a98ed404ef66bf141aad77b12a603d19026656d9ff00914fdeb65a5344",
+    "assembly-check.json": "fb7b2732f0316e9c20861db699afa29cd6c55e7115cc9438a6c364aebee300a2",
+    "../../../originals/basalt/qwertykeys.png": "7a2b732824599ae0aa46228a576b98207627e0715b556202dddd06d57ced3484",
+    "../../../../../../../EVO75-Grey/EVO75-Section6-star.png": "3d9c11a5cd35620f3c553a1f184a4f10a7748c524082a64dad623660ab9c94aa",
+    "../../../../../../../EVO75-Grey/EVO75-Section6-rear.png": "328ec9d8ca07fba4436332ff97fa08cb4d3bf6878b0249658226a64089886944",
+    "../../finish02/review/cameras.json": "c95a00e4b3c3b0ebd8dac6be109881582293de7c39d3f3f4c74f4adeab2079e5",
+    "../../../../../../../EVO75-Grey/EVO75-compare.png": "278636b8d02904fbc5c8f129b52d64440cb3e2c736f6c9be4e5f9db2c1dbffb8",
+    "../../../../../../../EVO75-Grey/EVO75-Basalt-front.png": "b50e21a4dfe2f3d4cce1ed36c67c7df37e51960a2a6e92f7a951374969d73ef1",
+    "../../../originals/basalt/port.jpeg": "76e205fa3be4352e6d6294cd4ff6960b5162eef441db90bfbd40d2383644477b",
+    "../../../../../../../EVO75-Grey/EVO75-Section6-port.png": "ae31b07f2f05907dc7bc6576dcf752686410b2f9737cac289e5b5c87bf819f23"
+  },
+  "metrics": {
+    "detail/keyset/Basalt.mismatchedCaps": 0,
+    "detail/keyset/Section6.mismatchedCaps": 0,
+    "detail/keyset/Insignia.mismatchedCaps": 0,
+    "material/lock/Basalt.changedGeometryOrPosition": 0,
+    "material/lock/Section6.changedGeometryOrPosition": 0,
+    "material/lock/Insignia.changedGeometryOrPosition": 0,
+    "material/look/Basalt.pixelsWithClippedChannel": 0,
+    "material/look/Section6.pixelsWithClippedChannel": 0,
+    "material/look/Insignia.pixelsWithClippedChannel": 0
+  }
+}

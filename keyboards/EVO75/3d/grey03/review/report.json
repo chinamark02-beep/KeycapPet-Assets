@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "keyset",
+    "matrix",
+    "mirror"
+  ],
+  "checks": {
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../../../../keycaps/TUT-Section6/kit.json",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-Section6-top.png",
+      "expected": "80颗唯一，6.25u空格，1.75u右Shift及三个导航增补键逐个核对排高及印花",
+      "observed": "80 颗按库内图案、颜色、U宽和排高逐一校验，右侧 4 颗替换正确，空格 6.25u。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Basalt.mismatchedCaps",
+          "unit": "caps",
+          "max": 0,
+          "basis": "回读 GLB，对本地原套件逐一比对 79 张印花 RGBA 和素面空格底色。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.mismatchedCaps",
+          "unit": "caps",
+          "max": 0,
+          "basis": "回读 GLB，对本地原套件逐一比对 79 张印花 RGBA 和素面空格底色。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Insignia.mismatchedCaps",
+          "unit": "caps",
+          "max": 0,
+          "basis": "回读 GLB，对本地原套件逐一比对 79 张印花 RGBA 和素面空格底色。"
+        }
+      ]
+    },
+    "detail/matrix": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-Section6-star.png",
+      "expected": "左右点阵、星芒按钮和灯环颜色按同色官方图，不能遗留紫色",
+      "observed": "换装后保留黑色灯环座、红色金属圆心与红色竖牌，点阵近景另见 Section6-guide。",
+      "metrics": [],
+      "uncertainty": "依照同色官图拟合反射与深浅，熄灯时环内实际色泽无法确定。"
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-Section6-rear.png",
+      "expected": "后部拨杆、脚垫及不锈钢配重反光与镭雕层次符合参考",
+      "observed": "底壳灰色与不锈钢镜面分离，两侧点阵、轮廓刻线和字标均可见，红色拨杆独立。",
+      "metrics": [],
+      "uncertainty": "线刻沿用既有表面纹理，反射方向由棚灯决定。"
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "../../finish02/review/cameras.json",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-compare.png",
+      "expected": "与已审母版比，391个网格的形状与位置无变化，同机位切换换装",
+      "observed": "三套共用原始相机，391 个节点的形状、索引与位置都与归档装配一致。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Basalt.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "同原装配逐节点对比位置数组、三角索引与变换。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "同原装配逐节点对比位置数组、三角索引与变换。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Insignia.changedGeometryOrPosition",
+          "unit": "nodes",
+          "max": 0,
+          "basis": "同原装配逐节点对比位置数组、三角索引与变换。"
+        }
+      ]
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-Basalt-front.png",
+      "expected": "灰色阳极细颗粒可见，深色键可辨，排间对比清楚",
+      "observed": "Esc、点阵、星芒组件为红色。回车和空格均为中灰。三套打字视角无高光截断。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Basalt.pixelsWithClippedChannel",
+          "unit": "px",
+          "max": 0,
+          "basis": "打字视角 RGB 任一通道达到 255 的像素总数。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.pixelsWithClippedChannel",
+          "unit": "px",
+          "max": 0,
+          "basis": "打字视角 RGB 任一通道达到 255 的像素总数。"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Insignia.pixelsWithClippedChannel",
+          "unit": "px",
+          "max": 0,
+          "basis": "打字视角 RGB 任一通道达到 255 的像素总数。"
+        }
+      ],
+      "uncertainty": "光泽与工艺按图拟合，未取得实物色卡。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "fit",
+      "source": "../../../originals/basalt/port.jpeg",
+      "proof": "../../../../../../../EVO75-Grey/EVO75-Section6-port.png",
+      "expected": "左前斜侧光复查壳体、深色键帽及印花可读性",
+      "observed": "侧后实拍放大显示槽底也为红色，已将 06.rear.pocket 与红色拨杆归为同组并回看后视特写。USB 仍单独保留银边，左前图复核前沿、石墨灰与青绿。",
+      "metrics": [],
+      "uncertainty": "实拍光源未知，滑槽和拨杆的间隙采用既有几何。"
+    }
+  }
+}

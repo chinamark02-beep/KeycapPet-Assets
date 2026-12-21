@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "plate",
+    "keyset",
+    "mirror"
+  ],
+  "checks": {
+    "detail/plate": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "与同款原始参考核对，独立部件不发生重叠",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "与同款原始参考核对，独立部件不发生重叠",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "与同款原始参考核对，独立部件不发生重叠",
+      "observed": "",
+      "metrics": []
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "同幅面同镜头，按键轴心和外壳在两版间无漂移",
+      "observed": "",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "保留窄边高光、阳极紫中间调和灰镜面反光，浅帽与深色字符分明",
+      "observed": "",
+      "metrics": []
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "低斜侧视看帽裙、右上灯窗与右下星芒键不穿插，底面刻纹保有反差",
+      "observed": "",
+      "metrics": []
+    }
+  }
+}

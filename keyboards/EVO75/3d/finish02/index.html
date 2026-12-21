@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EVO75 · 土酱复古白紫 | KeycapPet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f8;color:#31253c;font:14px system-ui,"Microsoft Yahei",sans-serif}
+main{width:min(100vw,1900px);margin:auto;display:flex;flex-direction:column;gap:16px;padding:clamp(14px,3vw,56px);height:100dvh;min-height:460px}
+header,footer,nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,footer{justify-content:space-between}
+h1{margin:4px 0;font-size:clamp(22px,2.35vw,40px);letter-spacing:-.04em}h1 span{font-size:.7em;letter-spacing:0;font-weight:400;margin-left:15px}
+small{font-size:11px;letter-spacing:.18em;color:#775985;font-weight:650}
+button{border:1px solid #ded9e4;border-radius:8px;background:#ffffff8c;font:inherit;color:#513e60;padding:8px 13px;cursor:pointer}
+button:hover{border-color:#845799}button[aria-pressed=true]{color:white;background:#513c64;border-color:#513c64}
+section{position:relative;flex:1;min-height:240px;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 37% 8%,#faf9fb,#e4e1ea 73%,#d0ccd9)}
+canvas{width:100%;height:100%;position:absolute;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+footer{color:#6b5e76;font-size:13px}#pending{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%)}
+@media(max-width:900px){button{font-size:12px;padding:7px 10px}main{gap:10px}footer{font-size:11px}}
+.sets{justify-content:center;padding:1px 0 0}.sets button{padding:7px 16px}.sets button[aria-pressed=true]{background:#504584}.sets button:first-child[aria-pressed=true]{background:#805774}section{min-height:175px}@media(max-width:650px){.sets button{padding:7px}main{min-height:540px}}
+</style>
+<main><header><div><small>KEYCAPPET　/　EVOWORKS</small><h1>EVO75<span>阳极紫 · Tyrian</span></h1></div>
+<nav><button data-pose="typing">打字</button><button data-pose="front">右前</button><button data-pose="left">左前</button><button data-pose="top">俯视</button><button data-pose="star">星芒</button><button data-pose="guide">点阵</button><button data-pose="rear">后下</button><button data-pose="bottom">底面</button><button data-pose="port">接口</button></nav></header>
+<nav class="sets"><button data-edition="stock">阳极紫原配</button><button data-edition="polatute">土酱复古白紫</button><button data-edition="camera">白紫 · 相机增补</button></nav>
+<section><canvas></canvas><span id="pending">正在装配 EVO75…</span></section><footer><div>拖动旋转　滚轮缩放　双击复位　按键或点选键帽试压</div><nav><button id="bare">取下键帽</button><button id="light">点亮灯窗</button></nav></footer></main>
+<script>/*BUNDLE*/</script></html>

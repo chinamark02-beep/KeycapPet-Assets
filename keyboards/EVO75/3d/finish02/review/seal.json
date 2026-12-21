@@ -1,0 +1,23 @@
+{
+  "plan": "4c8a64662ab6f22c0f9056412aaa4bb3613a6e3d9eed88454d77e3c782e98267",
+  "files": {
+    "../../../originals/official/s08.png": "afec808faa15c5d6ef65f30647cebbad0ec4037c7016c9a384565074ed083b7e",
+    "../../../../../../../EVO75-Studio/EVO75-Polatute-star.png": "8b988313547b0c880b4d02144634b2ae4422ee1d44cf41ff68a3cfebd4c24e40",
+    "../../../../../keycaps/TUT-Polatute/kit.json": "3439ab0db7e8499b710c08fdef90593a138e4c7435020312abb5951361f2a5fa",
+    "../../../../../../../EVO75-Studio/EVO75-Polatute-typing.png": "8638463828ba6ed547afd6a4bc86a3d9fa8610510d2059ef218e7c79218c6225",
+    "../../../originals/evidence/s01.png": "89bde7fd1cb1a6573862f4e34ee1fa17d050691604899a79bbbaea767c990e7b",
+    "../../../../../../../EVO75-Studio/EVO75-Polatute-rear.png": "2b7e72e6e9f577a98182806b0ed6c51f6373a041bb1ea003a72b3f17b91b6c1f",
+    "../../review/typing-beauty.png": "489604c103ad06a2a35f4dffb90e5d646b947963221f1f60458623b58d634fa7",
+    "../../../../../../../EVO75-Studio/EVO75-compare.png": "52b5f8864ccbf3fce52c3df2da438ec110de86c9371bfd85e66ca434595c777a",
+    "assembly-check.json": "6606f0f8faa6158a5b745c4b47528d4064c4aae8ad20b79f34d32d49d9bafac4",
+    "../../../originals/official/04.png": "6616fb2830ac4744377780a275b97befa5e8fc7536d1a9990d1fe40359a53f77",
+    "../../../../../../../EVO75-Studio/EVO75-Tyrian-typing.png": "0217ec73aa769232a2f7d904727ed694c2faf94482a82c059db286f7b75e175f",
+    "../../../originals/evidence/ref01.png": "3db3375c07dad338cdc7270efdabd1d5b4b2e2f36a25efc7e7f85c6fa251133c",
+    "../../../../../../../EVO75-Studio/EVO75-Polatute-left.png": "e330bbff17d0bac1313401ded220f1a56fbf4d441426322971810ede9b251c0d"
+  },
+  "metrics": {
+    "material/lock/Tyrian.changedGeometryOrPosition": 0,
+    "material/lock/Polatute.changedGeometryOrPosition": 0,
+    "material/lock/Camera.changedGeometryOrPosition": 0
+  }
+}

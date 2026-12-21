@@ -1,0 +1,130 @@
+"""Cycles hard-surface finish study. All positions in mm, imported assembly in metres."""
+import bpy,math,sys,json,time
+from mathutils import Vector,Matrix
+from pathlib import Path
+here=Path(__file__).resolve().parent
+out=here.parents[5]/'EVO75-Studio'
+data=here/'review'
+args=sys.argv[sys.argv.index('--')+1:]
+kit,job=args[:2]
+views=args[2:]
+cams=json.loads((data/'cameras.json').read_text())
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc=bpy.context.scene
+sc.render.engine='CYCLES'
+prefs=bpy.context.preferences.addons['cycles'].preferences
+prefs.compute_device_type='OPTIX'
+prefs.refresh_devices()
+for d in prefs.devices:d.use=d.type=='OPTIX'
+gpu=any(d.use for d in prefs.devices)
+sc.cycles.device='GPU' if gpu else 'CPU'
+print('OPTIX',gpu, 'PATH',out, flush=True)
+sc.cycles.seed=35
+sc.render.use_persistent_data=True
+sc.cycles.samples=80 if job=='final' else 20
+sc.cycles.use_denoising=True
+sc.cycles.denoiser='OPENIMAGEDENOISE'
+sc.cycles.max_bounces=7
+sc.cycles.diffuse_bounces=3
+sc.cycles.glossy_bounces=4
+sc.cycles.use_adaptive_sampling=True
+sc.cycles.adaptive_threshold=.012 if job=='final' else .05
+sc.cycles.sample_clamp_indirect=3
+sc.cycles.filter_width=1.13
+sc.render.image_settings.file_format='PNG';sc.render.image_settings.color_mode='RGB'
+sc.render.image_settings.compression=15
+sc.render.resolution_percentage=100 if job=='final' else 52
+sc.view_settings.view_transform='AgX'
+sc.view_settings.look='AgX - High Contrast'
+sc.view_settings.exposure=-1.91
+world=sc.world=bpy.data.worlds.new('Room')
+world.use_nodes=True
+sky=world.node_tree.nodes.get('Background')
+sky.inputs['Color'].default_value=(.88,.855,.95,1);sky.inputs['Strength'].default_value=.205
+bpy.ops.import_scene.gltf(filepath=str(out/('EVO75-'+kit+'.glb')),merge_vertices=False,import_shading='NORMALS')
+bpy.context.view_layer.update()
+objects=[x for x in sc.objects if x.type=='MESH']
+print('MESHES',len(objects),list(bpy.data.materials.keys())[:17],flush=True)
+assert len(objects)==391
+zmin=min((x.matrix_world@Vector(c)).z for x in objects if x.name.startswith('07.foot.') for c in x.bound_box)
+def value(bs,key,num):
+ if key in bs.inputs:bs.inputs[key].default_value=num
+def grain(m,bs,scale,distance,strength):
+ nt=m.node_tree
+ loc=nt.nodes.new('ShaderNodeNewGeometry');loc.location=(-740,-735)
+ noise=nt.nodes.new('ShaderNodeTexNoise');noise.location=(-480,-735)
+ noise.inputs['Scale'].default_value=scale;noise.inputs['Detail'].default_value=1.75
+ nt.links.new(loc.outputs['Position'],noise.inputs['Vector'])
+ bump=nt.nodes.new('ShaderNodeBump');bump.location=(-224,-735)
+ bump.inputs['Distance'].default_value=distance;bump.inputs['Strength'].default_value=strength
+ nt.links.new(noise.outputs['Fac'],bump.inputs['Height']);nt.links.new(bump.outputs['Normal'],bs.inputs['Normal'])
+def tint(bs,r,g,b):value(bs,'Base Color',(r,g,b,1))
+for m in list(bpy.data.materials):
+ if not m.use_nodes:continue
+ bs=next((n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED'),None)
+ if not bs:continue
+ n=m.name
+ if n in ('anod','base.bottom'):
+  value(bs,'Metallic',.77);value(bs,'Coat Weight',.14);value(bs,'Coat Roughness',.29)
+  grain(m,bs,7300,.000026,.39)
+ elif n.startswith('satin-polymer'):
+  value(bs,'IOR',1.485);value(bs,'Coat Weight',.044);value(bs,'Coat Roughness',.38)
+  grain(m,bs,5700,.000023,.48)
+ elif n.startswith(('matrixCover','brushed','engraving','bright')):
+  grain(m,bs,8800,.000016,.26)
+ elif n.startswith('mirror'):
+  value(bs,'Metallic',.982)
+ elif n.startswith(('rubber','sole')):
+  grain(m,bs,4100,.00004,.32)
+def lamp(name,pos,aim,w,h,power,tint=(1,1,1)):
+ l=bpy.data.lights.new(name,'AREA')
+ l.shape='RECTANGLE';l.size=w*.001;l.size_y=h*.001;l.energy=power;l.color=tint
+ o=bpy.data.objects.new(name,l);sc.collection.objects.link(o)
+ o.location=Vector(pos)*.001;o.rotation_euler=(Vector(aim)-Vector(pos)).to_track_quat('-Z','Y').to_euler()
+ return o
+lamp('Silk',(-149,-110,322),(-32,-12,0),286,193,3.48,(1,.981,.946))
+lamp('Right fill',(206,-115,179),(47,-8,8),166,221,1.03,(.89,.932,1))
+lamp('Rear strip',(-78,162,177),(-66,17,9),281,42,1.52,(.97,.91,1))
+lamp('Long kicker',(25,-207,63),(-7,-64,5),260,25,.37,(1,.97,.965))
+lamp('Side strip',(-244,49,61),(-126,0,7),122,19,.545,(.87,.915,1))
+lamp('Bevel return',(232,76,77),(110,0,5),106,31,.49,(1,.975,1))
+lamp('Low rake',(62,184,48),(0,22,13),220,13,.29,(1,.92,.97))
+lamp('Bottom card',(-113,-23,-220),(0,0,-12),149,228,1.46,(.91,.93,1))
+lamp('Bottom strip',(149,14,-202),(104,0,-9),38,237,.66,(1,.959,.982))
+bpy.ops.mesh.primitive_plane_add(size=7,location=(0,0,zmin-.00003))
+floor=bpy.context.object;floor.name='Studio | desk'
+def planeMat(name,color):
+ m=bpy.data.materials.new(name);m.use_nodes=True
+ bs=m.node_tree.nodes.get('Principled BSDF')
+ tint(bs,*color);value(bs,'Roughness',.73)
+ return m
+floor.data.materials.append(planeMat('Soft warm grey',(.328,.312,.371)))
+bpy.ops.mesh.primitive_plane_add(size=7,location=(0,0,.112))
+ceiling=bpy.context.object;ceiling.name='Studio | return';ceiling.data.materials.append(planeMat('Stone',(.32,.294,.375)))
+bpy.ops.object.camera_add()
+cam=sc.camera=bpy.context.object;cam.name='EVO75'
+cam.data.clip_start=.003;cam.data.clip_end=9.;cam.data.sensor_fit='HORIZONTAL';cam.data.sensor_width=36
+def camera(view):
+ f=cams[view];w=f['w'];h=f['h'];p=f['proj']
+ under=view in ('bottom','rear')
+ floor.hide_render=under;ceiling.hide_render=not under
+ sc.render.resolution_x=w;sc.render.resolution_y=h
+ cam.data.type='ORTHO' if f['ortho'] else 'PERSP'
+ transform=Matrix.Rotation(math.radians(8),4,'X')
+ M=Matrix([f['world'][i:i+4] for i in range(0,16,4)]).transposed()
+ loc=transform@(M.translation-Vector((161.675,-71.71,-11)))*.001
+ cam.matrix_world=Matrix.Translation(loc)@transform@M.to_3x3().to_4x4()
+ cam.data.lens=18*p[0];cam.data.ortho_scale=.002/p[0]
+ cam.data.shift_x=p[8]*.5;cam.data.shift_y=p[9]*h*.5/w
+ bpy.context.view_layer.update()
+for view in views:
+ camera(view)
+ start=time.time()
+ sc.render.filepath=str((out/('EVO75-'+kit+'-'+view+'.png')) if job=='final' else data/(job+'-'+kit+'-'+view+'.png'))
+ bpy.ops.render.render(write_still=True)
+ print('SHOT',view,round(time.time()-start,2),flush=True)
+if job=='final' and kit=='Polatute':
+ camera('front')
+ sc.render.filepath='//EVO75-Polatute-front.png'
+ bpy.ops.file.pack_all()
+ bpy.ops.wm.save_as_mainfile(filepath=str(out/'EVO75-Polatute.blend'),compress=True)

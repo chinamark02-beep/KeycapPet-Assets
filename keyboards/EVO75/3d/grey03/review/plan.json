@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "keyset",
+    "matrix",
+    "mirror"
+  ],
+  "checks": {
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "80颗唯一，6.25u空格，1.75u右Shift及三个导航增补键逐个核对排高及印花",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/matrix": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "左右点阵、星芒按钮和灯环颜色按同色官方图，不能遗留紫色",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/mirror": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "后部拨杆、脚垫及不锈钢配重反光与镭雕层次符合参考",
+      "observed": "",
+      "metrics": []
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "与已审母版比，391个网格的形状与位置无变化，同机位切换换装",
+      "observed": "",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "灰色阳极细颗粒可见，深色键可辨，排间对比清楚",
+      "observed": "",
+      "metrics": []
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "左前斜侧光复查壳体、深色键帽及印花可读性",
+      "observed": "",
+      "metrics": []
+    }
+  }
+}

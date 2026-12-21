@@ -1,0 +1,14 @@
+{
+  "meshes": 391,
+  "keys": 80,
+  "externalTextures": [],
+  "includedTextures": 163,
+  "camera": "EVO75.001",
+  "projection": "PERSP",
+  "resolution": [
+    2560,
+    1350
+  ],
+  "samples": 96,
+  "engine": "CYCLES"
+}
