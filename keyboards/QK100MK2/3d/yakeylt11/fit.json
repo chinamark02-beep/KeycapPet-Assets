@@ -1,0 +1,1606 @@
+{
+  "yakeylt": {
+    "Escape": {
+      "art": "Escape",
+      "shape": "Escape",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F1": {
+      "art": "F1",
+      "shape": "F1",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F2": {
+      "art": "F2",
+      "shape": "F2",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F3": {
+      "art": "F3",
+      "shape": "F3",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F4": {
+      "art": "F4",
+      "shape": "F4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F5": {
+      "art": "F5",
+      "shape": "F5",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F6": {
+      "art": "F6",
+      "shape": "F6",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F7": {
+      "art": "F7",
+      "shape": "F7",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F8": {
+      "art": "F8",
+      "shape": "F8",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F9": {
+      "art": "F9",
+      "shape": "F9",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F10": {
+      "art": "F10",
+      "shape": "F10",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F11": {
+      "art": "F11",
+      "shape": "F11",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F12": {
+      "art": "F12",
+      "shape": "F12",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Home": {
+      "art": "Home",
+      "shape": "Home",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "End": {
+      "art": "EndR4",
+      "shape": "EndR4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "PrintScreen": {
+      "art": "Bottle1",
+      "shape": "Bottle1",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Backquote": {
+      "art": "RedBackquote",
+      "shape": "RedBackquote",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit1": {
+      "art": "RedDigit1",
+      "shape": "RedDigit1",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit2": {
+      "art": "RedDigit2",
+      "shape": "RedDigit2",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit3": {
+      "art": "RedDigit3",
+      "shape": "RedDigit3",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit4": {
+      "art": "RedDigit4",
+      "shape": "RedDigit4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit5": {
+      "art": "RedDigit5",
+      "shape": "RedDigit5",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit6": {
+      "art": "RedDigit6",
+      "shape": "RedDigit6",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit7": {
+      "art": "RedDigit7",
+      "shape": "RedDigit7",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit8": {
+      "art": "RedDigit8",
+      "shape": "RedDigit8",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit9": {
+      "art": "RedDigit9",
+      "shape": "RedDigit9",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Digit0": {
+      "art": "RedDigit0",
+      "shape": "RedDigit0",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Minus": {
+      "art": "RedMinus",
+      "shape": "RedMinus",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Equal": {
+      "art": "RedEqual",
+      "shape": "RedEqual",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Backspace": {
+      "art": "RedBackspace",
+      "shape": "RedBackspace",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Delete": {
+      "art": "SealRed",
+      "shape": "SealRed",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "NumLock": {
+      "art": "RedNumLock",
+      "shape": "RedNumLock",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "NumpadDivide": {
+      "art": "RedNumpadDivide",
+      "shape": "RedNumpadDivide",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "NumpadMultiply": {
+      "art": "RedNumpadMultiply",
+      "shape": "RedNumpadMultiply",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "NumpadSubtract": {
+      "art": "RedNumpadSubtract",
+      "shape": "RedNumpadSubtract",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "red"
+    },
+    "Tab": {
+      "art": "Tab",
+      "shape": "Tab",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyQ": {
+      "art": "KeyQ",
+      "shape": "KeyQ",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyW": {
+      "art": "KeyW",
+      "shape": "KeyW",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyE": {
+      "art": "KeyE",
+      "shape": "KeyE",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyR": {
+      "art": "KeyR",
+      "shape": "KeyR",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyT": {
+      "art": "KeyT",
+      "shape": "KeyT",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyY": {
+      "art": "KeyY",
+      "shape": "KeyY",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyU": {
+      "art": "KeyU",
+      "shape": "KeyU",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyI": {
+      "art": "KeyI",
+      "shape": "KeyI",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyO": {
+      "art": "KeyO",
+      "shape": "KeyO",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyP": {
+      "art": "KeyP",
+      "shape": "KeyP",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "BracketLeft": {
+      "art": "BracketLeft",
+      "shape": "BracketLeft",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "BracketRight": {
+      "art": "BracketRight",
+      "shape": "BracketRight",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Backslash": {
+      "art": "Backslash",
+      "shape": "Backslash",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "PageUp": {
+      "art": "SmileR3",
+      "shape": "SmileR3",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad7": {
+      "art": "Numpad7",
+      "shape": "Numpad7",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad8": {
+      "art": "Numpad8",
+      "shape": "Numpad8",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad9": {
+      "art": "Numpad9",
+      "shape": "Numpad9",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "NumpadAdd": {
+      "art": "NumpadAdd",
+      "shape": "NumpadAdd",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "CapsLock": {
+      "art": "CapsLock",
+      "shape": "CapsLock",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyA": {
+      "art": "KeyA",
+      "shape": "KeyA",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyS": {
+      "art": "KeyS",
+      "shape": "KeyS",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyD": {
+      "art": "KeyD",
+      "shape": "KeyD",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyF": {
+      "art": "KeyF",
+      "shape": "KeyF",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyG": {
+      "art": "KeyG",
+      "shape": "KeyG",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyH": {
+      "art": "KeyH",
+      "shape": "KeyH",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyJ": {
+      "art": "KeyJ",
+      "shape": "KeyJ",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyK": {
+      "art": "KeyK",
+      "shape": "KeyK",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyL": {
+      "art": "KeyL",
+      "shape": "KeyL",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Semicolon": {
+      "art": "Semicolon",
+      "shape": "Semicolon",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Quote": {
+      "art": "Quote",
+      "shape": "Quote",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Enter": {
+      "art": "YakeyltEnter",
+      "shape": "YakeyltEnter",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "PageDown": {
+      "art": "SmileR2",
+      "shape": "SmileR2",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad4": {
+      "art": "Numpad4",
+      "shape": "Numpad4",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad5": {
+      "art": "Numpad5",
+      "shape": "Numpad5",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad6": {
+      "art": "Numpad6",
+      "shape": "Numpad6",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "ShiftLeft": {
+      "art": "ShiftLeft",
+      "shape": "ShiftLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyZ": {
+      "art": "KeyZ",
+      "shape": "KeyZ",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyX": {
+      "art": "KeyX",
+      "shape": "KeyX",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyC": {
+      "art": "KeyC",
+      "shape": "KeyC",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyV": {
+      "art": "KeyV",
+      "shape": "KeyV",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyB": {
+      "art": "KeyB",
+      "shape": "KeyB",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyN": {
+      "art": "KeyN",
+      "shape": "KeyN",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyM": {
+      "art": "KeyM",
+      "shape": "KeyM",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Comma": {
+      "art": "Comma",
+      "shape": "Comma",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Period": {
+      "art": "Period",
+      "shape": "Period",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Slash": {
+      "art": "Slash",
+      "shape": "Slash",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ShiftRight": {
+      "art": "ShiftRight",
+      "shape": "ShiftRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowUp": {
+      "art": "ArrowUp",
+      "shape": "ArrowUp",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad1": {
+      "art": "Numpad1",
+      "shape": "Numpad1",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad2": {
+      "art": "Numpad2",
+      "shape": "Numpad2",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad3": {
+      "art": "Numpad3",
+      "shape": "Numpad3",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "NumpadEnter": {
+      "art": "NumpadEnter",
+      "shape": "NumpadEnter",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ControlLeft": {
+      "art": "ControlLeft",
+      "shape": "ControlLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "MetaLeft": {
+      "art": "MetaLeft",
+      "shape": "MetaLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "AltLeft": {
+      "art": "AltLeft",
+      "shape": "AltLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Space": {
+      "art": "Space",
+      "shape": "Space",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "AltRight": {
+      "art": "AltRight",
+      "shape": "AltRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "MetaRight": {
+      "art": "MetaRight",
+      "shape": "MetaRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Fn": {
+      "art": "Volume100Left",
+      "shape": "Volume100Left",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowLeft": {
+      "art": "ArrowLeft",
+      "shape": "ArrowLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowDown": {
+      "art": "ArrowDown",
+      "shape": "ArrowDown",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowRight": {
+      "art": "ArrowRight",
+      "shape": "ArrowRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad0": {
+      "art": "Numpad0",
+      "shape": "Numpad0",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "NumpadDecimal": {
+      "art": "NumpadDecimal",
+      "shape": "NumpadDecimal",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    }
+  },
+  "cream": {
+    "Escape": {
+      "art": "Escape",
+      "shape": "Escape",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F1": {
+      "art": "F1",
+      "shape": "F1",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F2": {
+      "art": "F2",
+      "shape": "F2",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F3": {
+      "art": "F3",
+      "shape": "F3",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F4": {
+      "art": "F4",
+      "shape": "F4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F5": {
+      "art": "F5",
+      "shape": "F5",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F6": {
+      "art": "F6",
+      "shape": "F6",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F7": {
+      "art": "F7",
+      "shape": "F7",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F8": {
+      "art": "F8",
+      "shape": "F8",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F9": {
+      "art": "F9",
+      "shape": "F9",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F10": {
+      "art": "F10",
+      "shape": "F10",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F11": {
+      "art": "F11",
+      "shape": "F11",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "F12": {
+      "art": "F12",
+      "shape": "F12",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Home": {
+      "art": "Home",
+      "shape": "Home",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "End": {
+      "art": "EndR4",
+      "shape": "EndR4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "PrintScreen": {
+      "art": "PrintScreen",
+      "shape": "PrintScreen",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Backquote": {
+      "art": "Backquote",
+      "shape": "Backquote",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit1": {
+      "art": "Digit1",
+      "shape": "Digit1",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit2": {
+      "art": "Digit2",
+      "shape": "Digit2",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit3": {
+      "art": "Digit3",
+      "shape": "Digit3",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit4": {
+      "art": "Digit4",
+      "shape": "Digit4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit5": {
+      "art": "Digit5",
+      "shape": "Digit5",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit6": {
+      "art": "Digit6",
+      "shape": "Digit6",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit7": {
+      "art": "Digit7",
+      "shape": "Digit7",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit8": {
+      "art": "Digit8",
+      "shape": "Digit8",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit9": {
+      "art": "Digit9",
+      "shape": "Digit9",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Digit0": {
+      "art": "Digit0",
+      "shape": "Digit0",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Minus": {
+      "art": "Minus",
+      "shape": "Minus",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Equal": {
+      "art": "Equal",
+      "shape": "Equal",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Backspace": {
+      "art": "Backspace",
+      "shape": "Backspace",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Delete": {
+      "art": "DeleteR4",
+      "shape": "DeleteR4",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "NumLock": {
+      "art": "NumLock",
+      "shape": "NumLock",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "NumpadDivide": {
+      "art": "NumpadDivide",
+      "shape": "NumpadDivide",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "NumpadMultiply": {
+      "art": "NumpadMultiply",
+      "shape": "NumpadMultiply",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "NumpadSubtract": {
+      "art": "NumpadSubtract",
+      "shape": "NumpadSubtract",
+      "kit": "tut-yakeylt",
+      "row": 4,
+      "fitRow": 4,
+      "color": "cream"
+    },
+    "Tab": {
+      "art": "Tab",
+      "shape": "Tab",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyQ": {
+      "art": "KeyQ",
+      "shape": "KeyQ",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyW": {
+      "art": "KeyW",
+      "shape": "KeyW",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyE": {
+      "art": "KeyE",
+      "shape": "KeyE",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyR": {
+      "art": "KeyR",
+      "shape": "KeyR",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyT": {
+      "art": "KeyT",
+      "shape": "KeyT",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyY": {
+      "art": "KeyY",
+      "shape": "KeyY",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyU": {
+      "art": "KeyU",
+      "shape": "KeyU",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyI": {
+      "art": "KeyI",
+      "shape": "KeyI",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyO": {
+      "art": "KeyO",
+      "shape": "KeyO",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "KeyP": {
+      "art": "KeyP",
+      "shape": "KeyP",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "BracketLeft": {
+      "art": "BracketLeft",
+      "shape": "BracketLeft",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "BracketRight": {
+      "art": "BracketRight",
+      "shape": "BracketRight",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Backslash": {
+      "art": "Backslash",
+      "shape": "Backslash",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "PageUp": {
+      "art": "PageUpR3",
+      "shape": "PageUpR3",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad7": {
+      "art": "Numpad7",
+      "shape": "Numpad7",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad8": {
+      "art": "Numpad8",
+      "shape": "Numpad8",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "Numpad9": {
+      "art": "Numpad9",
+      "shape": "Numpad9",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "NumpadAdd": {
+      "art": "NumpadAdd",
+      "shape": "NumpadAdd",
+      "kit": "tut-yakeylt",
+      "row": 3,
+      "fitRow": 3,
+      "color": "cream"
+    },
+    "CapsLock": {
+      "art": "CapsLock",
+      "shape": "CapsLock",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyA": {
+      "art": "KeyA",
+      "shape": "KeyA",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyS": {
+      "art": "KeyS",
+      "shape": "KeyS",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyD": {
+      "art": "KeyD",
+      "shape": "KeyD",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyF": {
+      "art": "KeyF",
+      "shape": "KeyF",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyG": {
+      "art": "KeyG",
+      "shape": "KeyG",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyH": {
+      "art": "KeyH",
+      "shape": "KeyH",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyJ": {
+      "art": "KeyJ",
+      "shape": "KeyJ",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyK": {
+      "art": "KeyK",
+      "shape": "KeyK",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "KeyL": {
+      "art": "KeyL",
+      "shape": "KeyL",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Semicolon": {
+      "art": "Semicolon",
+      "shape": "Semicolon",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Quote": {
+      "art": "Quote",
+      "shape": "Quote",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Enter": {
+      "art": "Enter",
+      "shape": "Enter",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "PageDown": {
+      "art": "PageDownR2",
+      "shape": "PageDownR2",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad4": {
+      "art": "Numpad4",
+      "shape": "Numpad4",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad5": {
+      "art": "Numpad5",
+      "shape": "Numpad5",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "Numpad6": {
+      "art": "Numpad6",
+      "shape": "Numpad6",
+      "kit": "tut-yakeylt",
+      "row": 2,
+      "fitRow": 2,
+      "color": "cream"
+    },
+    "ShiftLeft": {
+      "art": "ShiftLeft",
+      "shape": "ShiftLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyZ": {
+      "art": "KeyZ",
+      "shape": "KeyZ",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyX": {
+      "art": "KeyX",
+      "shape": "KeyX",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyC": {
+      "art": "KeyC",
+      "shape": "KeyC",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyV": {
+      "art": "KeyV",
+      "shape": "KeyV",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyB": {
+      "art": "KeyB",
+      "shape": "KeyB",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyN": {
+      "art": "KeyN",
+      "shape": "KeyN",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "KeyM": {
+      "art": "KeyM",
+      "shape": "KeyM",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Comma": {
+      "art": "Comma",
+      "shape": "Comma",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Period": {
+      "art": "Period",
+      "shape": "Period",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Slash": {
+      "art": "Slash",
+      "shape": "Slash",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ShiftRight": {
+      "art": "ShiftRight",
+      "shape": "ShiftRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowUp": {
+      "art": "ArrowUp",
+      "shape": "ArrowUp",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad1": {
+      "art": "Numpad1",
+      "shape": "Numpad1",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad2": {
+      "art": "Numpad2",
+      "shape": "Numpad2",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad3": {
+      "art": "Numpad3",
+      "shape": "Numpad3",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "NumpadEnter": {
+      "art": "NumpadEnter",
+      "shape": "NumpadEnter",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ControlLeft": {
+      "art": "ControlLeft",
+      "shape": "ControlLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "MetaLeft": {
+      "art": "MetaLeft",
+      "shape": "MetaLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "AltLeft": {
+      "art": "AltLeft",
+      "shape": "AltLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Space": {
+      "art": "Space",
+      "shape": "Space",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "AltRight": {
+      "art": "AltRight",
+      "shape": "AltRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "MetaRight": {
+      "art": "MetaRight",
+      "shape": "MetaRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Fn": {
+      "art": "Fn1",
+      "shape": "Fn1",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowLeft": {
+      "art": "ArrowLeft",
+      "shape": "ArrowLeft",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowDown": {
+      "art": "ArrowDown",
+      "shape": "ArrowDown",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "ArrowRight": {
+      "art": "ArrowRight",
+      "shape": "ArrowRight",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "Numpad0": {
+      "art": "Numpad0",
+      "shape": "Numpad0",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    },
+    "NumpadDecimal": {
+      "art": "NumpadDecimal",
+      "shape": "NumpadDecimal",
+      "kit": "tut-yakeylt",
+      "row": 1,
+      "fitRow": 1,
+      "color": "cream"
+    }
+  }
+}

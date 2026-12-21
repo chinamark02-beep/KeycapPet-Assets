@@ -1,0 +1,109 @@
+{
+  "assemblies": [
+    {
+      "id": "qk100mk2-pink",
+      "name": "QK100 Mk2 草莓粉 · 原配",
+      "menu": { "model": "QK100 Mk2", "color": "草莓粉", "keycaps": "原配键帽" },
+      "combination": "stock-pink",
+      "keycaps": "QK100MK2-Pink",
+      "keyCount": 100,
+      "layout": "3d/builds/stock-pink/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-ancore-light",
+      "name": "QK100 Mk2 草莓粉 · 安可拉的灯",
+      "menu": { "model": "QK100 Mk2", "color": "草莓粉", "keycaps": "安可拉的灯" },
+      "combination": "ancore-light",
+      "keycaps": "Ancore-Light",
+      "keyCount": 100,
+      "layout": "3d/builds/ancore-light/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-blue",
+      "name": "QK100 Mk2 海蓝 · 原配",
+      "menu": { "model": "QK100 Mk2", "color": "海蓝", "keycaps": "原配键帽" },
+      "combination": "stock-blue",
+      "keycaps": "QK100MK2-Blue",
+      "keyCount": 100,
+      "layout": "3d/builds/stock-blue/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-silver",
+      "name": "QK100 Mk2 亮银 · 原配",
+      "menu": { "model": "QK100 Mk2", "color": "亮银", "keycaps": "原配键帽" },
+      "combination": "stock-silver",
+      "keycaps": "QK100MK2-Silver",
+      "keyCount": 100,
+      "layout": "3d/builds/stock-silver/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-supernova",
+      "name": "QK100 Mk2 亮银 · 怪物超新星 Color 03",
+      "menu": { "model": "QK100 Mk2", "color": "亮银", "keycaps": "怪物超新星 Color 03" },
+      "combination": "silver-supernova",
+      "keycaps": "Monster-Supernova",
+      "keyCount": 100,
+      "layout": "3d/builds/silver-supernova/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-skyline",
+      "name": "QK100 Mk2 亮银 · 土酱天际线",
+      "menu": { "model": "QK100 Mk2", "color": "亮银", "keycaps": "土酱天际线" },
+      "combination": "silver-skyline",
+      "keycaps": "TUT-Skyline",
+      "keyCount": 100,
+      "layout": "3d/builds/silver-skyline/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    },
+    {
+      "id": "qk100mk2-hose",
+      "name": "QK100 Mk2 亮银 · 怪物橡皮管",
+      "menu": { "model": "QK100 Mk2", "color": "亮银", "keycaps": "怪物橡皮管" },
+      "combination": "silver-hose",
+      "keycaps": "Monster-Rubber-Hose",
+      "keyCount": 100,
+      "layout": "3d/builds/silver-hose/layout.json",
+      "capabilities": {
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["color"],
+        "lighting": ["off", "rainbow", "ripple"]
+      }
+    }
+  ]
+}

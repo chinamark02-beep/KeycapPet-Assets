@@ -1,0 +1,191 @@
+{
+  "leftCameraDegrees": {
+    "azimuth": -31.78,
+    "elevation": 49,
+    "roll": 20
+  },
+  "inputs": {
+    "admin": {
+      "name": "QK100 Mk2 · 土酱管理员",
+      "source": "tut-admin",
+      "kitSha256": "72501ff444e8bef0272cd3c2faa64186cea874992b43c3faf87c9b0b64eace2b",
+      "stockPad": 0,
+      "refs": {
+        "土酱管理员.png": "4039541cb276d79ef9dd420be1b67c71422df402a5af8a3e03899f4a22b8cc4f"
+      },
+      "adapted": [],
+      "model": {
+        "model": "qk100mk2-admin",
+        "keys": 100,
+        "geometries": 16,
+        "verifiedSourcePrints": 100,
+        "materials": 100,
+        "embeddedImages": 102,
+        "sections": {
+          "base": 100
+        }
+      },
+      "sha256": "31888f00548968bd30f8bb5e054506ab9b46f4fe451db82b22f1c3388fff79b3",
+      "geometryMatches": 100
+    },
+    "hard": {
+      "name": "QK100 Mk2 · 土酱硬地",
+      "source": "tut-hardcourt",
+      "kitSha256": "5a04aef9bf54b7d5b6ad74c1eb004b78fdc3a46891f6f37423b7c9c22661a82c",
+      "stockPad": 0,
+      "refs": {
+        "土酱硬地.png": "58ee1cc5289881d115c7c3661e7e9c39b4cd146153bad6eee656f4a987262f81"
+      },
+      "adapted": [
+        "End",
+        "Delete",
+        "PageUp",
+        "PageDown"
+      ],
+      "model": {
+        "model": "qk100mk2-hard",
+        "keys": 100,
+        "geometries": 16,
+        "verifiedSourcePrints": 99,
+        "materials": 100,
+        "embeddedImages": 101,
+        "sections": {
+          "base": 100
+        }
+      },
+      "sha256": "242aa6f5428f668d6ab5bb22edd2df89bc246ed5cf359d8171161f03a7f56fd8",
+      "geometryMatches": 100
+    },
+    "taro-a": {
+      "name": "QK100 Mk2 · 土酱芋泥啵啵 A",
+      "source": "tut-taro",
+      "kitSha256": "6401e796a582c01935235437029a16dca0be8ce11ee5bd987cbc263f7f898caa",
+      "stockPad": 17,
+      "refs": {
+        "土酱芋泥啵啵 (1).png": "ebb5e592308cd176b54a308e774d7a3d57df058fcc05bc07c5cd89b326070f4c",
+        "土酱芋泥啵啵 (2).png": "e191de9d9245627cb8ad278672c4cc57e49b894c0d6dd551f932a4e95710bef8"
+      },
+      "adapted": [],
+      "model": {
+        "model": "qk100mk2-taro-a",
+        "keys": 83,
+        "geometries": 13,
+        "verifiedSourcePrints": 82,
+        "materials": 83,
+        "embeddedImages": 84,
+        "sections": {
+          "base": 83
+        }
+      },
+      "sha256": "79b140f7273c6de5d14919120d72d967407fc6e80f18455fff78fdad35353c45",
+      "geometryMatches": 83
+    },
+    "taro-b": {
+      "name": "QK100 Mk2 · 土酱芋泥啵啵 B",
+      "source": "tut-taro",
+      "kitSha256": "6401e796a582c01935235437029a16dca0be8ce11ee5bd987cbc263f7f898caa",
+      "stockPad": 17,
+      "refs": {
+        "土酱芋泥啵啵 (1).png": "ebb5e592308cd176b54a308e774d7a3d57df058fcc05bc07c5cd89b326070f4c",
+        "土酱芋泥啵啵 (2).png": "e191de9d9245627cb8ad278672c4cc57e49b894c0d6dd551f932a4e95710bef8"
+      },
+      "adapted": [],
+      "model": {
+        "model": "qk100mk2-taro-b",
+        "keys": 83,
+        "geometries": 13,
+        "verifiedSourcePrints": 82,
+        "materials": 83,
+        "embeddedImages": 84,
+        "sections": {
+          "base": 83
+        }
+      },
+      "sha256": "b6a3e121bf5647b053ad81b85b805095ad5dd20e21849388979056fa7d8274ff",
+      "geometryMatches": 83
+    }
+  },
+  "motion": {
+    "admin": {
+      "active": "管理员",
+      "visible": 100,
+      "pose": "typing",
+      "silver": 0.92,
+      "travel": 100,
+      "atRest": 100
+    },
+    "hard": {
+      "active": "硬地",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92,
+      "travel": 100,
+      "atRest": 100
+    },
+    "taro-a": {
+      "active": "芋泥啵啵 A",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92,
+      "originalPad": 17,
+      "travel": 100,
+      "atRest": 100
+    },
+    "taro-b": {
+      "active": "芋泥啵啵 B",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92,
+      "originalPad": 17,
+      "travel": 100,
+      "atRest": 100
+    },
+    "stock": {
+      "active": "亮银原配",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92
+    }
+  },
+  "files": {
+    "QK100-admin-Alpha.png": "8c684f3c5d20762a0f56a3c42823a2d5fe30f24e8d08c22b861ac136bb9cf37b",
+    "QK100-admin-Detail.png": "db4337b1265623c65bcbd48197a64d98ebd78731baba51a697e1c304ab3cd4ec",
+    "QK100-admin-Front.png": "cbfef9b4f89381220f7a355459c50460102501cd6cdec4724154002e3e7539e2",
+    "QK100-admin-Left.png": "bcd1b0686892a8a9695104e97a5790d94b7ee7cfdac622554858f54f24c71ad5",
+    "QK100-admin-Panel.png": "938e0b8f03d9f028eebb7d1de7c5f39b280995207f8ca86b8183a0dd6842f78b",
+    "QK100-admin-Top.png": "c83b0bd5916fc5bb26c13dd8d8ed7a33082dead501242542543dee44a319b60b",
+    "QK100-admin.png": "ea4dc577b7d6ee1ffdb03e4d0dcbd8dd49a2ef88c037256979d84601a3a3c822",
+    "QK100-hard-Alpha.png": "1f6482984777f5a3a4601dc2e8847ba27f38426b9d6795958a142d279eb5981a",
+    "QK100-hard-Detail.png": "0913c341d4b04bdc255efeb6f536183537552f953c02af4a65b876bb01fbf01b",
+    "QK100-hard-Front.png": "4ce6395171dec62f66a334e267173990210b4b7e181a262e26711d3c0dbe03ac",
+    "QK100-hard-Left.png": "01227f62a8dd6ebf7852674b9c6389d7ccf49110c1d89b61ce1b2d9de2d508c0",
+    "QK100-hard-Panel.png": "051c9786c7361789e662ce08c87394a17f22657230c751c7be433c700958864c",
+    "QK100-hard-Top.png": "dcf76959f298bdbb1cb316b47506ba2bf49f1cda554d703aad779fbfb7ebd4e7",
+    "QK100-hard.png": "a4eb41338d4079464c951d76719e00d94ee074e47059ace75b93dd06aea14d6f",
+    "QK100-stock-Alpha.png": "01599b00c18318c4dd806bba79eebb2741b6d30dab5d4bac5ce3f4305923824e",
+    "QK100-stock-Detail.png": "5e12c9296e274b04d9380341af426809c96f229376ea55364e3d3e0b3cd1c151",
+    "QK100-stock-Front.png": "9ffa6af5d5303beb2d708fe3904c54a16e7bfeaaf0088cf158274f712aa302df",
+    "QK100-stock-Left.png": "00f399d9a3be4a1bbc0d652861ea9ef585fe325c92692934df2b29d0a960b2e7",
+    "QK100-stock-Panel.png": "35bdfe224f4263e3397ccd6d56bf9a4fdb46ee9692e8fc788e1de3a38f03e798",
+    "QK100-stock-Top.png": "3418d72d7e315494ca99c6901599a73678e77ec0f19adeda09dcd0ceb77480fb",
+    "QK100-stock.png": "ba96c5e3d41f70c2e2e0bd9b76884b5366fa297855b87ee9b45d4304b7f87c43",
+    "QK100-taro-a-Alpha.png": "cf2530df32d6972fdd3b530f29a9795f8f5a3a405dda9bf4a19ff74e51524790",
+    "QK100-taro-a-Detail.png": "5e35d509ade61d5f3c4c7a49457189b988fa0afb6e72523180597a41e98888e5",
+    "QK100-taro-a-Front.png": "dc4bc465f56c393ff729aea353d7271ac96da811f37981c776cfb918513ee798",
+    "QK100-taro-a-Left.png": "4fd121f13a8df4c8af6cad02254607bdf042ab65aeeb3d18fc3c61cd60d3158b",
+    "QK100-taro-a-Panel.png": "e6b1fc9b923b4099f8b328ad78201d2aa250e39e1b8115f31eb855301e348ca0",
+    "QK100-taro-a-Top.png": "ad5397526090b78202a58df07affd6c9961068ee79fdab6a9660f2006dfa4368",
+    "QK100-taro-a.png": "86230a1c2bd5746b42a140b1cd55100a2fbab36e1eceeb4f353c156a79406cb7",
+    "QK100-taro-b-Alpha.png": "1de19ca317eaef10a7022f41d24d4359e6a39f6a8e39906a15f4ae07a72d8cd5",
+    "QK100-taro-b-Detail.png": "fc6072af6540d2edcb3057d373b449e43e5c7be396ad998c74897f9e2504de7b",
+    "QK100-taro-b-Front.png": "0c7abd6ef1a6b99eb5f5013083586f062c7fee8baf8b6ce5f4d1422392c77522",
+    "QK100-taro-b-Left.png": "a4a28ee813ae67a5290c1b858b8f6ef36e4a3db2dc4cc02ca284d9c005090b49",
+    "QK100-taro-b-Panel.png": "b11cecf92f9d1fd0a1a34196be6ccea58644b702439898cebcca20ee488c63eb",
+    "QK100-taro-b-Top.png": "5ed39a0649e33d245de76809157e0c0b71c0d85b30948a19a0090e823281bdf7",
+    "QK100-taro-b.png": "8a4329b734bb3bcea891076ec0a44aa10db36b6e7b39fb01fe50296f7d61fa4b",
+    "index.html": "067ee89ff01763d8e89debe9909e0d2bbbe5e177b78a107c605dd30c33a61250",
+    "QK100.html": "08e0add653c27f8f7c9f06dc6a67c06e06f670b257fc0e0da0f51da01076932f",
+    "Compare.png": "e23e57cbdd1a98829dfdeded6d0fc1734ed3dd30e6b46dc24574988a9a5b073d",
+    "Compare-Left.png": "f79bdad86973582fa44c196d68e69ddbba26c59b2ba03933e30d12a246b0270b"
+  }
+}

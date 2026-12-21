@@ -1,0 +1,21 @@
+{
+  "counts": [
+    100,
+    138,
+    25,
+    9,
+    2,
+    1,
+    1
+  ],
+  "screen": "theme, status, timer toggle",
+  "dots": "last key S, rain, independent",
+  "volume": [
+    6,
+    1,
+    8
+  ],
+  "centerOnly": true,
+  "errors": [],
+  "hash": "49e8ca4d4d3007bf54c9d7bb93563c87d98b66b464cb1ab7b6a836e4d967c2de"
+}

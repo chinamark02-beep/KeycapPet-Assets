@@ -1,0 +1,211 @@
+{
+  "product": "https://www.qwertykeys.com/products/qk100mk2",
+  "introduction": "https://qwertykeys.notion.site/QK100-Mk2-3753d09009428020a3ffdc95a0a34a1d",
+  "manual": "https://qwertykeys.notion.site/QK100-Mk2-User-Manual-32a3d09009428030897bd1c5f671f890",
+  "album": "https://qwertykeys.notion.site/Strawberry-Pink-38b3d090094280cbbcfef65380a2ea83",
+  "transform": "Originals uncropped and unmirrored. Rotate 12.jpg 90 degrees CCW for work. All other crop details in layout.py, solid.py, anchors.py.",
+  "assets": [
+    {
+      "file": "05.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/1_188d3036-7e81-44ff-bf93-8ea1ce1b21a5.jpg?v=1782985169&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "silver",
+      "sha256": "04363f1fe0b44fd88d18afc8587343d28c467861af05d51d0eff91ecc698b83c"
+    },
+    {
+      "file": "06.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/1_e68f1564-5196-43d1-9725-4a75d36581c2.jpg?v=1782985001&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "overview",
+      "sha256": "a9dcf755998298236f241f07e43bc41434f764b4ab37288154ae7a0f9f609651"
+    },
+    {
+      "file": "07.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/5_27d1cc05-3c93-4975-b620-db45f0d19ecf.jpg?v=1782985002&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "open shell and back",
+      "sha256": "1b09fa7d1c4523c49d8003434e1ec3a7358a6761566063c163aaded02da71b77"
+    },
+    {
+      "file": "08.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/3_a7d999a0-7615-4b4e-8a0f-659f926efb67.jpg?v=1782985001&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "light bar and touch",
+      "sha256": "82c50354c793307994a93f392b7d933c1ec053387f0c86af6bf7ea1a277c0532"
+    },
+    {
+      "file": "09.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/2_0432cdb3-f75e-49dd-9d1c-15f447cc3652.jpg?v=1782985001&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "LCD and LED",
+      "sha256": "23b326a30e05047416939c0e9369acb37f97c15af4236083638185f89d2089da"
+    },
+    {
+      "file": "10.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/4_df62253a-2756-4b06-bd85-b58c74069d8b.jpg?v=1782985002&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "caps",
+      "sha256": "01668a6b2005c123eef2fbb65f5bc8a54193c045262261233b75edeaee18cc00"
+    },
+    {
+      "file": "11.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/4_4cddc8fd-0cca-4b01-b3b4-559151ad0e07.jpg?v=1782985187&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "blue",
+      "sha256": "b6bd5ea419abbe5807130cba373a74d03480ca105f4db9b1c6266e7ecd8bc451"
+    },
+    {
+      "file": "12.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/2_5a9ead0c-c79c-4417-be70-fb3741355446.jpg?v=1782985199&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "Strawberry Pink",
+      "sha256": "1208eb6c2eb600e010bb4f32c7640917cbb3a59e825c6750755ae5eab1f95cd9"
+    },
+    {
+      "file": "13.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/3_fffe16f7-e000-4332-83ea-e301442588b5.jpg?v=1782985210&width=5000",
+      "size": [
+        5000,
+        5000
+      ],
+      "role": "black",
+      "sha256": "c5bd4892a7065f71600c69711eb06d105d447b2705e4b11032beaee3ea84595c"
+    },
+    {
+      "file": "25.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/3c0f4219a215830482e54a70db543bbd.jpg?v=1783575804&width=4608",
+      "size": [
+        4608,
+        3072
+      ],
+      "role": "matrix",
+      "sha256": "20dc6a8c379a0086c774ceb35c34c703364dd133128f8a560d3680c220992e2c"
+    },
+    {
+      "file": "26.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/3117e9e2f7edc85a0c91eef1bd5dc4a3.jpg?v=1783575774&width=4608",
+      "size": [
+        4608,
+        3072
+      ],
+      "role": "interactive screen",
+      "sha256": "99a73e5a37e4eff629e4d7044e3a9e6bcd098c9f39339744a0ad823d740b4121"
+    },
+    {
+      "file": "27.png",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/ggggg.png?v=1783737420&width=3000",
+      "size": [
+        3000,
+        2000
+      ],
+      "role": "audio and touch",
+      "sha256": "0872bd1ec0657a1a3f3ce53a48c25bc700919bf69f69d3a222a90abd4b181f7a"
+    },
+    {
+      "file": "28.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/DSC05000.jpg?v=1783682290&width=4000",
+      "size": [
+        4000,
+        2667
+      ],
+      "role": "caps",
+      "sha256": "681fecd75e97c4c5b431c7c07eb9710632d84abfb812b17d2f19f9fbce3a9939"
+    },
+    {
+      "file": "29.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/DSC04991.jpg?v=1783737145&width=3000",
+      "size": [
+        3000,
+        2001
+      ],
+      "role": "switch",
+      "sha256": "8ddc8893373262afeca1375c70397e33957eb0aeea995e2a0011717110551500"
+    },
+    {
+      "file": "30.jpg",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/5656.jpg?v=1783737192&width=3000",
+      "size": [
+        3000,
+        2000
+      ],
+      "role": "external controls",
+      "sha256": "9a44b9ee7a2abb468c459c2165f13cdfb26d231ce84481bb7fdf624932435518"
+    },
+    {
+      "file": "31.png",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/1111111.png?v=1783582578&width=4000",
+      "size": [
+        4000,
+        2667
+      ],
+      "role": "battery",
+      "sha256": "205f2987a993f91a939b2e2f3f040d48013ba212269b9d49c4f74d4507e3db22"
+    },
+    {
+      "file": "32.png",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/2_2.png?v=1783582037&width=1800",
+      "size": [
+        1800,
+        1200
+      ],
+      "role": "exploded assembly",
+      "sha256": "b0412a421d6599e1eef0054a04badd23771042f35acc22172105de27746f2bcc"
+    },
+    {
+      "file": "33.png",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/ccccc.png?v=1783600338&width=3200",
+      "size": [
+        1656,
+        1547
+      ],
+      "role": "specifications",
+      "sha256": "b52de7bfa37a599dfc2d6e5aee16fa109dbfb631e3186f9eddcf35560fe59153"
+    },
+    {
+      "file": "34.png",
+      "source": "https://www.qwertykeys.com/cdn/shop/files/kkkkkk.png?v=1783666490&width=3200",
+      "size": [
+        3200,
+        1801
+      ],
+      "role": "ANSI PCB",
+      "sha256": "ab9d952af47bda98c860b240f0eef417f5942c1572258d3ee434c52e37c0ade6"
+    },
+    {
+      "filename": "strawberry-38b3d090-0942-8035-9065-cf5dfc72257b.jpg",
+      "source": "https://qwertykeys.notion.site/Strawberry-Pink-38b3d090094280cbbcfef65380a2ea83#38b3d090094280359065cf5dfc72257b",
+      "size": 343295,
+      "sha256": "ff527cded5b8e0ff04cc7059cea2192423c6fdbe23597f8365cf814aa7a81cc0"
+    },
+    {
+      "filename": "QK100-Mk2-User-Manual.pdf",
+      "source": "https://qwertykeys.notion.site/QK100-Mk2-User-Manual-32a3d09009428030897bd1c5f671f890#3e03d09009428064b3f6de43ad54e6cc",
+      "size": 1201578,
+      "sha256": "dc4627d63d2b35b699ed4241923b70c249834dd1f27d3cd4bd87c0c4c8f2f79d"
+    }
+  ]
+}

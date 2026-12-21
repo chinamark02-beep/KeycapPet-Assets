@@ -1,0 +1,97 @@
+{
+  "admin": {
+    "name": "QK100 Mk2 · 土酱管理员",
+    "source": "tut-admin",
+    "kitSha256": "72501ff444e8bef0272cd3c2faa64186cea874992b43c3faf87c9b0b64eace2b",
+    "stockPad": 0,
+    "refs": {
+      "土酱管理员.png": "4039541cb276d79ef9dd420be1b67c71422df402a5af8a3e03899f4a22b8cc4f"
+    },
+    "adapted": [],
+    "model": {
+      "model": "qk100mk2-admin",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 100,
+      "materials": 100,
+      "embeddedImages": 102,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "31888f00548968bd30f8bb5e054506ab9b46f4fe451db82b22f1c3388fff79b3"
+  },
+  "hard": {
+    "name": "QK100 Mk2 · 土酱硬地",
+    "source": "tut-hardcourt",
+    "kitSha256": "5a04aef9bf54b7d5b6ad74c1eb004b78fdc3a46891f6f37423b7c9c22661a82c",
+    "stockPad": 0,
+    "refs": {
+      "土酱硬地.png": "58ee1cc5289881d115c7c3661e7e9c39b4cd146153bad6eee656f4a987262f81"
+    },
+    "adapted": [
+      "End",
+      "Delete",
+      "PageUp",
+      "PageDown"
+    ],
+    "model": {
+      "model": "qk100mk2-hard",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 99,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "242aa6f5428f668d6ab5bb22edd2df89bc246ed5cf359d8171161f03a7f56fd8"
+  },
+  "taro-a": {
+    "name": "QK100 Mk2 · 土酱芋泥啵啵 A",
+    "source": "tut-taro",
+    "kitSha256": "6401e796a582c01935235437029a16dca0be8ce11ee5bd987cbc263f7f898caa",
+    "stockPad": 17,
+    "refs": {
+      "土酱芋泥啵啵 (1).png": "ebb5e592308cd176b54a308e774d7a3d57df058fcc05bc07c5cd89b326070f4c",
+      "土酱芋泥啵啵 (2).png": "e191de9d9245627cb8ad278672c4cc57e49b894c0d6dd551f932a4e95710bef8"
+    },
+    "adapted": [],
+    "model": {
+      "model": "qk100mk2-taro-a",
+      "keys": 83,
+      "geometries": 13,
+      "verifiedSourcePrints": 82,
+      "materials": 83,
+      "embeddedImages": 84,
+      "sections": {
+        "base": 83
+      }
+    },
+    "sha256": "79b140f7273c6de5d14919120d72d967407fc6e80f18455fff78fdad35353c45"
+  },
+  "taro-b": {
+    "name": "QK100 Mk2 · 土酱芋泥啵啵 B",
+    "source": "tut-taro",
+    "kitSha256": "6401e796a582c01935235437029a16dca0be8ce11ee5bd987cbc263f7f898caa",
+    "stockPad": 17,
+    "refs": {
+      "土酱芋泥啵啵 (1).png": "ebb5e592308cd176b54a308e774d7a3d57df058fcc05bc07c5cd89b326070f4c",
+      "土酱芋泥啵啵 (2).png": "e191de9d9245627cb8ad278672c4cc57e49b894c0d6dd551f932a4e95710bef8"
+    },
+    "adapted": [],
+    "model": {
+      "model": "qk100mk2-taro-b",
+      "keys": 83,
+      "geometries": 13,
+      "verifiedSourcePrints": 82,
+      "materials": 83,
+      "embeddedImages": 84,
+      "sections": {
+        "base": 83
+      }
+    },
+    "sha256": "b6a3e121bf5647b053ad81b85b805095ad5dd20e21849388979056fa7d8274ff"
+  }
+}

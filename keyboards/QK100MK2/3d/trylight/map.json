@@ -1,0 +1,715 @@
+{
+  "source": "安可拉的灯",
+  "links": {
+    "Escape": {
+      "id": "Escape",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 44
+    },
+    "F1": {
+      "id": "F1",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 45
+    },
+    "F2": {
+      "id": "F2",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 49
+    },
+    "F3": {
+      "id": "F3",
+      "row": 4,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 50
+    },
+    "F4": {
+      "id": "F4",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 52
+    },
+    "F5": {
+      "id": "F5",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 54
+    },
+    "F6": {
+      "id": "F6",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 55
+    },
+    "F7": {
+      "id": "F7",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 56
+    },
+    "F8": {
+      "id": "F8",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 57
+    },
+    "F9": {
+      "id": "F9",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 58
+    },
+    "F10": {
+      "id": "F10",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 46
+    },
+    "F11": {
+      "id": "F11",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 47
+    },
+    "F12": {
+      "id": "F12",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 48
+    },
+    "Home": {
+      "id": "NovelAngle",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 95
+    },
+    "End": {
+      "id": "EndR4",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 41
+    },
+    "PrintScreen": {
+      "id": "PrintScreen",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 150
+    },
+    "Backquote": {
+      "id": "Backquote",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 12
+    },
+    "Digit1": {
+      "id": "Digit1",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 31
+    },
+    "Digit2": {
+      "id": "Digit2",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 32
+    },
+    "Digit3": {
+      "id": "Digit3",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 33
+    },
+    "Digit4": {
+      "id": "Digit4",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 34
+    },
+    "Digit5": {
+      "id": "Digit5",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 35
+    },
+    "Digit6": {
+      "id": "Digit6",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 36
+    },
+    "Digit7": {
+      "id": "Digit7",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 37
+    },
+    "Digit8": {
+      "id": "Digit8",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 38
+    },
+    "Digit9": {
+      "id": "Digit9",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 39
+    },
+    "Digit0": {
+      "id": "Digit0",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 30
+    },
+    "Minus": {
+      "id": "Minus",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 94
+    },
+    "Equal": {
+      "id": "Equal",
+      "row": 4,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 43
+    },
+    "Backspace": {
+      "id": "NovelDoubleHorn",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 106
+    },
+    "Delete": {
+      "id": "DeleteR4",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 29
+    },
+    "NumLock": {
+      "id": "NumLock",
+      "row": 4,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 124
+    },
+    "NumpadDivide": {
+      "id": "NumpadDivide",
+      "row": 4,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 137
+    },
+    "NumpadMultiply": {
+      "id": "NumpadMultiply",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 139
+    },
+    "NumpadSubtract": {
+      "id": "NumpadSubtract",
+      "row": 4,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 140
+    },
+    "Tab": {
+      "id": "Tab",
+      "row": 3,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 165
+    },
+    "KeyQ": {
+      "id": "KeyQ",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 80
+    },
+    "KeyW": {
+      "id": "KeyW",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 86
+    },
+    "KeyE": {
+      "id": "KeyE",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 68
+    },
+    "KeyR": {
+      "id": "KeyR",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 81
+    },
+    "KeyT": {
+      "id": "KeyT",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 83
+    },
+    "KeyY": {
+      "id": "KeyY",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 88
+    },
+    "KeyU": {
+      "id": "KeyU",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 84
+    },
+    "KeyI": {
+      "id": "KeyI",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 72
+    },
+    "KeyO": {
+      "id": "KeyO",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 78
+    },
+    "KeyP": {
+      "id": "KeyP",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 79
+    },
+    "BracketLeft": {
+      "id": "BracketLeft",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 16
+    },
+    "BracketRight": {
+      "id": "BracketRight",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 17
+    },
+    "Backslash": {
+      "id": "Backslash",
+      "row": 3,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 13
+    },
+    "PageUp": {
+      "id": "PgUpR3",
+      "row": 3,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 149
+    },
+    "Numpad7": {
+      "id": "Numpad7",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 132
+    },
+    "Numpad8": {
+      "id": "Numpad8",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 133
+    },
+    "Numpad9": {
+      "id": "Numpad9",
+      "row": 3,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 134
+    },
+    "NumpadAdd": {
+      "id": "NumpadAdd",
+      "row": 3,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 135
+    },
+    "CapsLock": {
+      "id": "CapsLock",
+      "row": 2,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 18
+    },
+    "KeyA": {
+      "id": "KeyA",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 64
+    },
+    "KeyS": {
+      "id": "KeyS",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 82
+    },
+    "KeyD": {
+      "id": "KeyD",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 67
+    },
+    "KeyF": {
+      "id": "KeyF",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 69
+    },
+    "KeyG": {
+      "id": "KeyG",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 70
+    },
+    "KeyH": {
+      "id": "KeyH",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 71
+    },
+    "KeyJ": {
+      "id": "KeyJ",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 73
+    },
+    "KeyK": {
+      "id": "KeyK",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 74
+    },
+    "KeyL": {
+      "id": "KeyL",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 75
+    },
+    "Semicolon": {
+      "id": "Semicolon",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 156
+    },
+    "Quote": {
+      "id": "Quote",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 151
+    },
+    "Enter": {
+      "id": "NovelReturn",
+      "row": 2,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 120
+    },
+    "PageDown": {
+      "id": "PgDnR2",
+      "row": 2,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 146
+    },
+    "Numpad4": {
+      "id": "Numpad4",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 129
+    },
+    "Numpad5": {
+      "id": "Numpad5",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 130
+    },
+    "Numpad6": {
+      "id": "Numpad6",
+      "row": 2,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 131
+    },
+    "ShiftLeft": {
+      "id": "ShiftLeft",
+      "row": 1,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 162
+    },
+    "KeyZ": {
+      "id": "KeyZ",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 89
+    },
+    "KeyX": {
+      "id": "KeyX",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 87
+    },
+    "KeyC": {
+      "id": "KeyC",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 66
+    },
+    "KeyV": {
+      "id": "KeyV",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 85
+    },
+    "KeyB": {
+      "id": "KeyB",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 65
+    },
+    "KeyN": {
+      "id": "KeyN",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 77
+    },
+    "KeyM": {
+      "id": "KeyM",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 76
+    },
+    "Comma": {
+      "id": "Comma",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 20
+    },
+    "Period": {
+      "id": "Period",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 144
+    },
+    "Slash": {
+      "id": "Slash",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 164
+    },
+    "ShiftRight": {
+      "id": "ShiftRight",
+      "row": 1,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 163
+    },
+    "ArrowUp": {
+      "id": "ArrowUp",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 9
+    },
+    "Numpad1": {
+      "id": "Numpad1",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 126
+    },
+    "Numpad2": {
+      "id": "Numpad2",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 127
+    },
+    "Numpad3": {
+      "id": "Numpad3",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 128
+    },
+    "NumpadEnter": {
+      "id": "NumpadEnter",
+      "row": 1,
+      "shade": "slate",
+      "paint": "#727e9a",
+      "texture": 138
+    },
+    "ControlLeft": {
+      "id": "ControlLeft",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 22
+    },
+    "MetaLeft": {
+      "id": "MetaLeft",
+      "row": 1,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 91
+    },
+    "AltLeft": {
+      "id": "NovelElbow1p25A",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 107
+    },
+    "Space": {
+      "id": "Space",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": null
+    },
+    "AltRight": {
+      "id": "AltRight",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 4
+    },
+    "MetaRight": {
+      "id": "MetaRight",
+      "row": 1,
+      "shade": "olive",
+      "paint": "#a39d88",
+      "texture": 93
+    },
+    "Fn": {
+      "id": "NovelDoor",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 104
+    },
+    "ArrowLeft": {
+      "id": "ArrowLeft",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 7
+    },
+    "ArrowDown": {
+      "id": "ArrowDown",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 6
+    },
+    "ArrowRight": {
+      "id": "ArrowRight",
+      "row": 1,
+      "shade": "wine",
+      "paint": "#943248",
+      "texture": 8
+    },
+    "Numpad0": {
+      "id": "Numpad0",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 125
+    },
+    "NumpadDecimal": {
+      "id": "NumpadDecimal",
+      "row": 1,
+      "shade": "shell",
+      "paint": "#e7cfd4",
+      "texture": 136
+    }
+  },
+  "lacquer": {
+    "name": "Pigmented metallic basecoat with clear lacquer",
+    "metalness": 0.61,
+    "roughness": 0.36,
+    "clearcoat": 0.46,
+    "clearcoatRoughness": 0.27,
+    "grainTileMm": 4.7,
+    "grainMap": "G roughness, B metalness. Fine pigment variation in the base coat. No glitter colours or baked highlights.",
+    "scope": "Appearance fit for the Ancore photographs. All cap colours use the same coating recipe."
+  }
+}

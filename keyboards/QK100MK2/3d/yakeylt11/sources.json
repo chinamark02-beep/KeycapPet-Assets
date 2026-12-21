@@ -1,0 +1,58 @@
+{
+  "yakeylt": {
+    "name": "QK100 Mk2 · 草莓粉 · 土酱乳酸菌 · Yakeylt · 红排",
+    "source": "tut-yakeylt",
+    "kitSha256": "bced45e209911c2a21b9b60354fbfbbaf45c8477241ae93e23ee774a994cf3dc",
+    "mapSha256": "9877d625d67dc27a31b481e7f1f5b3f0c8c973c49d55ed6ae7de820c3ffad5df",
+    "palette": {
+      "cream": "#e6d8c9",
+      "red": "#d52539"
+    },
+    "refs": {
+      "Details.png": "b53baf94909721f1ba0fbadeb9e1910e2bcee873f400f67b114538c584b0db28",
+      "Yakeylt.png": "6ee4f0e37985b9ea02974f2a84640318d23677f52d05fa0269d4a6bd2c01f47b"
+    },
+    "adapted": [],
+    "model": {
+      "model": "qk100mk2-yakeylt",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 99,
+      "frontPrints": 0,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "6bb36d92e2bbb8ee34dbd18c685155387accd5d5a27bcdfee5fe77eaa7a7c03f"
+  },
+  "cream": {
+    "name": "QK100 Mk2 · 草莓粉 · 土酱乳酸菌 · Yakeylt · 奶油",
+    "source": "tut-yakeylt",
+    "kitSha256": "bced45e209911c2a21b9b60354fbfbbaf45c8477241ae93e23ee774a994cf3dc",
+    "mapSha256": "6ce5a9a2a99dbd00c74c9000a5765f466a9d1675e6063ef91ec4764b973081ce",
+    "palette": {
+      "cream": "#e6d8c9",
+      "red": "#d52539"
+    },
+    "refs": {
+      "Details.png": "b53baf94909721f1ba0fbadeb9e1910e2bcee873f400f67b114538c584b0db28",
+      "Yakeylt.png": "6ee4f0e37985b9ea02974f2a84640318d23677f52d05fa0269d4a6bd2c01f47b"
+    },
+    "adapted": [],
+    "model": {
+      "model": "qk100mk2-cream",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 99,
+      "frontPrints": 0,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "3a8004f3ab94be880e8fbb0ab5aaf043e20c9963720e9b49c268ead76dd38c54"
+  }
+}

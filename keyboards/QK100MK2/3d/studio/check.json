@@ -1,0 +1,26 @@
+{
+  "stepSolids": 138,
+  "stepValid": true,
+  "volumeChecks": 246,
+  "overlaps": [],
+  "envelope": [
+    -0.0,
+    -130.81,
+    -29.03894,
+    415.05,
+    0.0,
+    1.19
+  ],
+  "scope": "exterior fit, no keycaps, switches or internal electronics",
+  "sha256": {
+    "QK100Mk2-studio.step": "1a29d7698ba1288a8e0fb0d01828ee2efbe4c0a93879e8f9ceb29ba8b60152af",
+    "panel.json": "72620b10bb806909c6aa0ec45601ac7ffd411ed44c209875de98d01b4537e2e6",
+    "layout.json": "bfd17d798ed5e3f6c6675e6d0a8e11b6f594bb9ec71633baa02ab62675b0b24d",
+    "datums.py": "ff057c6c17a5d689b0aad671384e1218f8b28938930ae6cec20ec65e08bc6eb0",
+    "layout.py": "88bcd1421f3b69435cebbaa5944f9d4f7eefd4ae22b58a50fa581f14c8d52cb4",
+    "solid.py": "4e3665f3a51502959e83fcfc2970bbe0dda67f2502c8a83ee009500f1691be1f",
+    "export.py": "3ed0791ee68021574b71effa0eaaa241b3d5dc8fa812700fff07f2846131c886",
+    "optics.py": "2e1de138a71ab7bde8b336fea1c08efdcb8b82f5e92953b82329fd2674abcf49",
+    "lower.py": "ea7d9f8ec4c0259639093bc680327bd63eb97d5fb14a2703a989f0ba039873a2"
+  }
+}

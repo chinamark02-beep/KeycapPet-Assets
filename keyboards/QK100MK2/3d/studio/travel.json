@@ -1,0 +1,22 @@
+{
+  "control.0": {
+    "travel": 0.48,
+    "checks": 13,
+    "worst": 0
+  },
+  "control.1": {
+    "travel": 0.48,
+    "checks": 13,
+    "worst": 0
+  },
+  "grid.pill": {
+    "travel": 0.34,
+    "checks": 12,
+    "worst": 0
+  },
+  "rgb.button": {
+    "travel": 0.41,
+    "checks": 7,
+    "worst": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "tut-yakeylt",
+  "keys": 201,
+  "geometries": 25,
+  "verifiedSourcePrints": 197,
+  "frontPrints": 0,
+  "materials": 198,
+  "embeddedImages": 199,
+  "sections": {
+    "base": 87,
+    "compat": 43,
+    "pad": 17,
+    "space": 2,
+    "novel": 52
+  }
+}

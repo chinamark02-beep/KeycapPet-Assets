@@ -1,0 +1,38 @@
+{
+  "yakeylt": {
+    "maps": 100,
+    "travel": 100,
+    "red": 19,
+    "sha256": "13345d54ba739c657f2aaa11f9724c67b1dfafbd519000dfde9c6a3ec232d013"
+  },
+  "cream": {
+    "maps": 100,
+    "travel": 100,
+    "red": 0,
+    "sha256": "ac4b3b1d784af9f685313a0ad5a4db38f7ba1e429480e69785efad8a8399a4f9"
+  },
+  "matchedViews": 13,
+  "appViews": [
+    "top",
+    "typing",
+    "front",
+    "left",
+    "rear"
+  ],
+  "kit": {
+    "model": "tut-yakeylt",
+    "keys": 201,
+    "geometries": 25,
+    "verifiedSourcePrints": 197,
+    "frontPrints": 0,
+    "materials": 198,
+    "embeddedImages": 199,
+    "sections": {
+      "base": 87,
+      "compat": 43,
+      "pad": 17,
+      "space": 2,
+      "novel": 52
+    }
+  }
+}
