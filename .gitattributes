@@ -1,0 +1,27 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.cs text eol=lf
+*.ps1 text eol=crlf
+*.json text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+*.exe binary
+*.ico binary
+*.png binary
+*.gif binary
+*.glb binary
+*.webp binary
+*.jpg binary
+*.mp4 binary
+*.3mf binary
+*.pdf binary
+**/originals/**/*.stp binary
+# The upstream copyright and FAQ text is also shipped verbatim with the app.
+**/licenses/Bitstream-Vera.txt -whitespace
+*.step binary
+*.blend binary
+*.jpeg binary
+# Keep bundled license texts and embedded viewer libraries verbatim.
+**/licenses/KeycapPet-GPLv3.txt -whitespace
+keycaps/*/3d/preview.html -whitespace
