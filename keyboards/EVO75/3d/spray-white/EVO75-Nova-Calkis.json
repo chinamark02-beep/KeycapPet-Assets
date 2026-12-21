@@ -1,0 +1,570 @@
+{
+  "title": "EVO75-Nova-Calkis",
+  "coating": "Spray-coated Nova White",
+  "base": "84155c3e160f598116b94bdfc9dbe629e3d97051706e76d0d812d6444b49b7f0",
+  "model": "795b32946ba37a5ebce64359f36d937e8685ec7f42a2c679c430335e6c38a299",
+  "caps": "calkis",
+  "source": "15655dc29323563e7b3b0fed7e43fa674d4e8f704c54fc25a670659d7026faa9",
+  "keys": {
+    "Escape": {
+      "key": "EscBerry",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "EscBerry",
+      "material": "pbt-dye-sub/berry/EscBerry",
+      "legend": "Esc"
+    },
+    "F1": {
+      "key": "F1",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F1",
+      "material": "pbt-dye-sub/milk/F1",
+      "legend": "F1"
+    },
+    "F2": {
+      "key": "F2",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F2",
+      "material": "pbt-dye-sub/milk/F2",
+      "legend": "F2"
+    },
+    "F3": {
+      "key": "F3",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F3",
+      "material": "pbt-dye-sub/milk/F3",
+      "legend": "F3"
+    },
+    "F4": {
+      "key": "F4",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F4",
+      "material": "pbt-dye-sub/milk/F4",
+      "legend": "F4"
+    },
+    "F5": {
+      "key": "F5",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F5",
+      "material": "pbt-dye-sub/navy/F5",
+      "legend": "F5"
+    },
+    "F6": {
+      "key": "F6",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F6",
+      "material": "pbt-dye-sub/navy/F6",
+      "legend": "F6"
+    },
+    "F7": {
+      "key": "F7",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F7",
+      "material": "pbt-dye-sub/navy/F7",
+      "legend": "F7"
+    },
+    "F8": {
+      "key": "F8",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F8",
+      "material": "pbt-dye-sub/navy/F8",
+      "legend": "F8"
+    },
+    "F9": {
+      "key": "F9",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F9",
+      "material": "pbt-dye-sub/milk/F9",
+      "legend": "F9"
+    },
+    "F10": {
+      "key": "F10",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F10",
+      "material": "pbt-dye-sub/milk/F10",
+      "legend": "F10"
+    },
+    "F11": {
+      "key": "F11",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F11",
+      "material": "pbt-dye-sub/milk/F11",
+      "legend": "F11"
+    },
+    "F12": {
+      "key": "F12",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F12",
+      "material": "pbt-dye-sub/milk/F12",
+      "legend": "F12"
+    },
+    "Delete": {
+      "key": "Delete4",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Delete4",
+      "material": "pbt-dye-sub/navy/Delete4",
+      "legend": "Delete"
+    },
+    "Backquote": {
+      "key": "Backquote",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Backquote",
+      "material": "pbt-dye-sub/milk/Backquote",
+      "legend": "~ ` ろ"
+    },
+    "Digit1": {
+      "key": "Digit1",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit1",
+      "material": "pbt-dye-sub/milk/Digit1",
+      "legend": "! 1 ぬ "
+    },
+    "Digit2": {
+      "key": "Digit2",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit2",
+      "material": "pbt-dye-sub/milk/Digit2",
+      "legend": "@ 2 ふ "
+    },
+    "Digit3": {
+      "key": "Digit3",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit3",
+      "material": "pbt-dye-sub/milk/Digit3",
+      "legend": "# 3 あ ぁ"
+    },
+    "Digit4": {
+      "key": "Digit4",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit4",
+      "material": "pbt-dye-sub/milk/Digit4",
+      "legend": "$ 4 う ぅ"
+    },
+    "Digit5": {
+      "key": "Digit5",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit5",
+      "material": "pbt-dye-sub/milk/Digit5",
+      "legend": "% 5 え ぇ"
+    },
+    "Digit6": {
+      "key": "Digit6",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit6",
+      "material": "pbt-dye-sub/milk/Digit6",
+      "legend": "^ 6 お ぉ"
+    },
+    "Digit7": {
+      "key": "Digit7",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit7",
+      "material": "pbt-dye-sub/milk/Digit7",
+      "legend": "& 7 や ゃ"
+    },
+    "Digit8": {
+      "key": "Digit8",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit8",
+      "material": "pbt-dye-sub/milk/Digit8",
+      "legend": "* 8 ゆ ゅ"
+    },
+    "Digit9": {
+      "key": "Digit9",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit9",
+      "material": "pbt-dye-sub/milk/Digit9",
+      "legend": "( 9 よ ょ"
+    },
+    "Digit0": {
+      "key": "Digit0",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Digit0",
+      "material": "pbt-dye-sub/milk/Digit0",
+      "legend": ") 0 わ を"
+    },
+    "Minus": {
+      "key": "Minus",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Minus",
+      "material": "pbt-dye-sub/milk/Minus",
+      "legend": "_ - ほ"
+    },
+    "Equal": {
+      "key": "Equal",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Equal",
+      "material": "pbt-dye-sub/milk/Equal",
+      "legend": "+ = へ"
+    },
+    "Backspace": {
+      "key": "Backspace",
+      "profile": "R4-2x1-standard",
+      "donorGeometry": "Backspace",
+      "material": "pbt-dye-sub/navy/Backspace",
+      "legend": "Backspace"
+    },
+    "Home": {
+      "key": "Home",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Home",
+      "material": "pbt-dye-sub/navy/Home",
+      "legend": "Home"
+    },
+    "Tab": {
+      "key": "Tab",
+      "profile": "R3-1.5x1-standard",
+      "donorGeometry": "Tab",
+      "material": "pbt-dye-sub/navy/Tab",
+      "legend": "Tab"
+    },
+    "KeyQ": {
+      "key": "KeyQ",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyQ",
+      "material": "pbt-dye-sub/milk/KeyQ",
+      "legend": "Q た"
+    },
+    "KeyW": {
+      "key": "KeyW",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyW",
+      "material": "pbt-dye-sub/milk/KeyW",
+      "legend": "W て"
+    },
+    "KeyE": {
+      "key": "KeyE",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyE",
+      "material": "pbt-dye-sub/milk/KeyE",
+      "legend": "E ぃい"
+    },
+    "KeyR": {
+      "key": "KeyR",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyR",
+      "material": "pbt-dye-sub/milk/KeyR",
+      "legend": "R す"
+    },
+    "KeyT": {
+      "key": "KeyT",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyT",
+      "material": "pbt-dye-sub/milk/KeyT",
+      "legend": "T か"
+    },
+    "KeyY": {
+      "key": "KeyY",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyY",
+      "material": "pbt-dye-sub/milk/KeyY",
+      "legend": "Y ん"
+    },
+    "KeyU": {
+      "key": "KeyU",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyU",
+      "material": "pbt-dye-sub/milk/KeyU",
+      "legend": "U な"
+    },
+    "KeyI": {
+      "key": "KeyI",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyI",
+      "material": "pbt-dye-sub/milk/KeyI",
+      "legend": "I に"
+    },
+    "KeyO": {
+      "key": "KeyO",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyO",
+      "material": "pbt-dye-sub/milk/KeyO",
+      "legend": "O ら"
+    },
+    "KeyP": {
+      "key": "KeyP",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyP",
+      "material": "pbt-dye-sub/milk/KeyP",
+      "legend": "P せ"
+    },
+    "BracketLeft": {
+      "key": "BracketLeft",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "BracketLeft",
+      "material": "pbt-dye-sub/milk/BracketLeft",
+      "legend": "{ [ ゛ 「"
+    },
+    "BracketRight": {
+      "key": "BracketRight",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "BracketRight",
+      "material": "pbt-dye-sub/milk/BracketRight",
+      "legend": "} ] ゜ 」"
+    },
+    "Backslash": {
+      "key": "Backslash",
+      "profile": "R3-1.5x1-standard",
+      "donorGeometry": "Backslash",
+      "material": "pbt-dye-sub/milk/Backslash",
+      "legend": "| \\ む"
+    },
+    "PageUp": {
+      "key": "PgUp3",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "PgUp3",
+      "material": "pbt-dye-sub/navy/PgUp3",
+      "legend": "Pg Up"
+    },
+    "CapsLock": {
+      "key": "CapsLock",
+      "profile": "R2-1.75x1-standard",
+      "donorGeometry": "CapsLock",
+      "material": "pbt-dye-sub/navy/CapsLock",
+      "legend": "Caps Lock"
+    },
+    "KeyA": {
+      "key": "KeyA",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyA",
+      "material": "pbt-dye-sub/milk/KeyA",
+      "legend": "A ち"
+    },
+    "KeyS": {
+      "key": "KeyS",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyS",
+      "material": "pbt-dye-sub/milk/KeyS",
+      "legend": "S と"
+    },
+    "KeyD": {
+      "key": "KeyD",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyD",
+      "material": "pbt-dye-sub/milk/KeyD",
+      "legend": "D し"
+    },
+    "KeyF": {
+      "key": "KeyF",
+      "profile": "R2-1x1-homing",
+      "donorGeometry": "KeyF",
+      "material": "pbt-dye-sub/milk/KeyF",
+      "legend": "F は"
+    },
+    "KeyG": {
+      "key": "KeyG",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyG",
+      "material": "pbt-dye-sub/milk/KeyG",
+      "legend": "G き"
+    },
+    "KeyH": {
+      "key": "KeyH",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyH",
+      "material": "pbt-dye-sub/milk/KeyH",
+      "legend": "H く"
+    },
+    "KeyJ": {
+      "key": "KeyJ",
+      "profile": "R2-1x1-homing",
+      "donorGeometry": "KeyJ",
+      "material": "pbt-dye-sub/milk/KeyJ",
+      "legend": "J ま"
+    },
+    "KeyK": {
+      "key": "KeyK",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyK",
+      "material": "pbt-dye-sub/milk/KeyK",
+      "legend": "K の"
+    },
+    "KeyL": {
+      "key": "KeyL",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyL",
+      "material": "pbt-dye-sub/milk/KeyL",
+      "legend": "L り"
+    },
+    "Semicolon": {
+      "key": "Semicolon",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "Semicolon",
+      "material": "pbt-dye-sub/milk/Semicolon",
+      "legend": ": ; れ"
+    },
+    "Quote": {
+      "key": "Quote",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "Quote",
+      "material": "pbt-dye-sub/milk/Quote",
+      "legend": "\" ' け"
+    },
+    "Enter": {
+      "key": "EnterBerry",
+      "profile": "R2-2.25x1-standard",
+      "donorGeometry": "EnterBerry",
+      "material": "pbt-dye-sub/berry/EnterBerry",
+      "legend": "Enter"
+    },
+    "PageDown": {
+      "key": "PgDn2",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "PgDn2",
+      "material": "pbt-dye-sub/navy/PgDn2",
+      "legend": "Pg Dn"
+    },
+    "ShiftLeft": {
+      "key": "ShiftLeft",
+      "profile": "R1-2.25x1-standard",
+      "donorGeometry": "ShiftLeft",
+      "material": "pbt-dye-sub/soda/ShiftLeft",
+      "legend": "Shift"
+    },
+    "KeyZ": {
+      "key": "KeyZ",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyZ",
+      "material": "pbt-dye-sub/milk/KeyZ",
+      "legend": "Z っつ"
+    },
+    "KeyX": {
+      "key": "KeyX",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyX",
+      "material": "pbt-dye-sub/milk/KeyX",
+      "legend": "X さ"
+    },
+    "KeyC": {
+      "key": "KeyC",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyC",
+      "material": "pbt-dye-sub/milk/KeyC",
+      "legend": "C そ"
+    },
+    "KeyV": {
+      "key": "KeyV",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyV",
+      "material": "pbt-dye-sub/milk/KeyV",
+      "legend": "V ひ"
+    },
+    "KeyB": {
+      "key": "KeyB",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyB",
+      "material": "pbt-dye-sub/milk/KeyB",
+      "legend": "B こ"
+    },
+    "KeyN": {
+      "key": "KeyN",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyN",
+      "material": "pbt-dye-sub/milk/KeyN",
+      "legend": "N み"
+    },
+    "KeyM": {
+      "key": "KeyM",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyM",
+      "material": "pbt-dye-sub/milk/KeyM",
+      "legend": "M も"
+    },
+    "Comma": {
+      "key": "Comma",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Comma",
+      "material": "pbt-dye-sub/milk/Comma",
+      "legend": "< , ね 、"
+    },
+    "Period": {
+      "key": "Period",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Period",
+      "material": "pbt-dye-sub/milk/Period",
+      "legend": "> . る 。"
+    },
+    "Slash": {
+      "key": "Slash",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Slash",
+      "material": "pbt-dye-sub/milk/Slash",
+      "legend": "? / め ・"
+    },
+    "ShiftRight": {
+      "key": "Shift175",
+      "profile": "R1-1.75x1-standard",
+      "donorGeometry": "Shift175",
+      "material": "pbt-dye-sub/soda/Shift175",
+      "legend": "Shift"
+    },
+    "ArrowUp": {
+      "key": "ArrowUp",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "ArrowUp",
+      "material": "pbt-dye-sub/navy/ArrowUp",
+      "legend": "ArrowUp"
+    },
+    "ControlLeft": {
+      "key": "ControlLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "ControlLeft",
+      "material": "pbt-dye-sub/navy/ControlLeft",
+      "legend": "Control"
+    },
+    "MetaLeft": {
+      "key": "MetaLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "MetaLeft",
+      "material": "pbt-dye-sub/navy/MetaLeft",
+      "legend": "Code"
+    },
+    "AltLeft": {
+      "key": "AltLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "AltLeft",
+      "material": "pbt-dye-sub/navy/AltLeft",
+      "legend": "Alt"
+    },
+    "Space": {
+      "key": "Space",
+      "profile": "R1-6.25x1-space",
+      "donorGeometry": "Space",
+      "material": "pbt-dye-sub/milk/blank",
+      "legend": "Space"
+    },
+    "AltRight": {
+      "key": "AltRight",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "AltRight",
+      "material": "pbt-dye-sub/navy/AltRight",
+      "legend": "Alt"
+    },
+    "Fn": {
+      "key": "Fn",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "Fn",
+      "material": "pbt-dye-sub/navy/Fn",
+      "legend": "Fn"
+    },
+    "ArrowLeft": {
+      "key": "ArrowLeft",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "ArrowLeft",
+      "material": "pbt-dye-sub/navy/ArrowLeft",
+      "legend": "ArrowLeft"
+    },
+    "ArrowDown": {
+      "key": "ArrowDown",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "ArrowDown",
+      "material": "pbt-dye-sub/navy/ArrowDown",
+      "legend": "ArrowDown"
+    },
+    "ArrowRight": {
+      "key": "ArrowRight",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "ArrowRight",
+      "material": "pbt-dye-sub/navy/ArrowRight",
+      "legend": "ArrowRight"
+    }
+  }
+}

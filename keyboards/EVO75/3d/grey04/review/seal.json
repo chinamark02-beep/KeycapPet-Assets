@@ -1,0 +1,24 @@
+{
+  "plan": "0a2c6cc6a93fa633c8ab2aaf5043e54161e7b3e4112f016b28e8bf79c1287795",
+  "files": {
+    "../../../originals/basalt/qwertykeys.png": "7a2b732824599ae0aa46228a576b98207627e0715b556202dddd06d57ced3484",
+    "../../../../../../../EVO75-Basalt-04/EVO75-Section6-front.png": "c2bd8fd8a8de15481e6c2eed3e838be3cb85cfb875f95784243b169837eab432",
+    "cast.json": "78cda516d2b9e75ef0bf7254fa741f6c4925776e7408293663c522b3dd94cba7",
+    "../../../../../../../EVO75-Basalt-04/EVO75-Section6-rear.png": "0c4b72fcd5388bff1b55458cb4a4930280f62cf09222ce6c6ce17d4723fb97e0",
+    "../../../../../keycaps/TUT-Section6/kit.json": "808e147bd1875c16b276ea61405a581b028d027854e00dbffb9118f6e0fba7b1",
+    "../../../../../../../EVO75-Basalt-04/EVO75-compare.png": "bc76d4aeac6f55f61eed8fd915ea5dac0d793d6a885c26f63c22e9cee11b68f7",
+    "assembly-check.json": "7c860317e92703c2503f08767695855a438bba5ada0d831ffdd1ba063ff062ea",
+    "../../../../../../../EVO75-Grey/EVO75-Section6-front.png": "dabcfe2379e48613b6ab58742c147a359b9430e222ffb2e69a0b906926702cbb",
+    "../../../../../../../EVO75-Basalt-04/Before-After.jpg": "03f34e5006a597c3b59ad756e57340be6c7e68a168e97e60bb85256a8d2b38ce",
+    "../../../../../../../EVO75-Basalt-04/EVO75-Section6-typing.png": "9239de4d96decc356d823988d293eb91f091a13b3cda2e7cb635cf16ebf69596",
+    "../../../originals/basalt/port.jpeg": "76e205fa3be4352e6d6294cd4ff6960b5162eef441db90bfbd40d2383644477b",
+    "../../../../../../../EVO75-Basalt-04/EVO75-Section6-port.png": "a10439491f8c9224994302a24a99099807c4122ada264e330910554980f1d916"
+  },
+  "metrics": {
+    "detail/frame/after": 2,
+    "detail/keyset/Basalt.mismatchedCaps": 0,
+    "detail/keyset/Section6.mismatchedCaps": 0,
+    "detail/keyset/Insignia.mismatchedCaps": 0,
+    "material/lock/Section6.changedGeometryOrPosition": 0
+  }
+}

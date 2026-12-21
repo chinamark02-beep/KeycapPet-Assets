@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVO75 × 橡皮管　六款阳极色试装</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(96vw,1740px);color:#1c252d;background:#f9fafb;font:15px/1.4 "Segoe UI","Microsoft YaHei UI",sans-serif}
+header,footer,nav,section{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{margin:18px 0 12px}h1{font-size:24px;letter-spacing:.01em;margin:0}h1 span{font:400 15px "Microsoft YaHei UI";padding-left:15px;color:#61727b}
+a{color:#2f5c77;text-decoration:none}a:hover{text-decoration:underline}nav,section{justify-content:flex-start}
+button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:1px solid transparent;border-radius:7px;padding:7px 14px}
+button:hover{background:#e8edf1}button:focus-visible{outline:2px solid #005781}
+button[aria-pressed=true]{background:#233a4a;color:white}nav button{display:flex;align-items:center;gap:10px;border-color:#d9e0e6}nav{margin-bottom:13px;gap:6px}i{height:20px;width:20px;display:block;background:var(--c);box-shadow:inset 0 0 0 1px #0002;border-radius:50%}
+main{position:relative;background:#8d9294;border-radius:10px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;aspect-ratio:2240/1092;max-height:68vh;margin:auto;width:min(100%,139.48vh)}
+img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#b{clip-path:inset(0 0 0 var(--x))}
+#divider{position:absolute;left:var(--x);width:2px;background:white;box-shadow:0 0 4px #2226;top:0;bottom:0;transform:translateX(-50%)}
+#divider:before{position:absolute;content:"↔";top:50%;left:1px;transform:translate(-50%,-50%);border-radius:50%;background:white;height:38px;width:38px;text-align:center;line-height:35px;font-size:24px}
+[hidden]{display:none!important}label,footer{color:#657482;font-size:14px}section{justify-content:center;gap:6px;padding:12px 0 8px}select{font:inherit;color:#253a49;border:1px solid #b6c5d0;background:white;border-radius:7px;padding:7px 4px;margin-left:6px}
+footer{padding:10px 0 16px;border-top:1px solid #dbe1e6}
+footer div{display:flex;gap:18px}
+#compare{display:flex;gap:12px;align-items:center;margin-left:auto}
+input{accent-color:#274d60;width:100px}
+@media(max-width:970px){button{padding:5px 10px;font-size:14px}#compare{margin-left:0}header{margin:12px 0}h1{font-size:19px}h1 span{font-size:13px;padding-left:7px}footer{font-size:13px}}
+</style>
+<header><h1>EVO75 × 橡皮管<span>阳极配色试装</span></h1><a href="Preview.html">打开 3D 试敲 ↗</a></header>
+<nav aria-label="套件配色"></nav>
+<main style="--x:50%"><img id="a" alt=""><img id="b" alt="" hidden><div id="divider" hidden></div></main>
+<section aria-label="拍摄机位"></section>
+<footer><span id="status"></span><div><a id="original" target="_blank">打开原尺寸图 ↗</a><a id="model">下载 GLB</a></div></footer>
+<script>
+const list=/*catalog*/,shots={left:'左前斜视',typing:'打字',novelty:'F1–F4',detail:'控制区',front:'右前斜视'}
+const $=q=>document.querySelector(q)
+const main=$('main'),nav=$('nav'),a=$('#a'),b=$('#b')
+let active=0,pose='left'
+const colors=['#a2bfce','#a4b498','#b7ada7','#b69a83','#505558','#645269']
+const radio=(el,label,fn)=>{
+ const btn=document.createElement('button');btn.textContent=label;btn.onclick=fn;el.append(btn);return btn
+}
+list.forEach(([,cn],i)=>{const btn=radio(nav,cn,()=>{active=i;update()});const dot=document.createElement('i');dot.style.setProperty('--c',colors[i]);btn.prepend(dot)})
+nav.insertAdjacentHTML('beforeend','<div id="compare"><label>右侧对比<select><option value="">关闭</option></select></label><input hidden aria-label="分隔线位置" type="range" value="50" min="0" max="100"></div>')
+const pick=$('select'),slide=$('input')
+list.forEach(([,cn],i)=>pick.add(new Option(cn,i)))
+pick.onchange=update
+for(const [key,label] of Object.entries(shots))radio($('section'),label,()=>{pose=key;update()})
+function update(){
+ const on=pick.value!==''
+ if(on && +pick.value===active)pick.value=String((active+1)%list.length)
+ for(const [i,btn] of document.querySelectorAll('nav button').entries())btn.setAttribute('aria-pressed',i===active)
+ for(const [i,btn] of document.querySelectorAll('section button').entries())btn.setAttribute('aria-pressed',Object.keys(shots)[i]===pose)
+ for(const [i,item] of Array.from(pick.options).entries())item.disabled=i===active+1
+ const url=i=>'images/'+list[i][0]+'-'+pose+'.png'
+ const name=i=>list[i][1]+' · '+list[i][2]
+ a.src=url(active);a.alt=name(active)+'　'+shots[pose]
+ b.hidden=$('#divider').hidden=slide.hidden=!on
+ if(on){b.src=url(+pick.value);b.alt=name(+pick.value)+'　'+shots[pose]}
+ main.style.cursor=on?'ew-resize':'auto'
+ const close=['novelty','detail'].includes(pose)
+ main.style.aspectRatio=close?'2':'2240/1092'
+ main.style.width=close?'min(100%,136vh)':'min(100%,139.48vh)'
+ $('#status').textContent=on?name(active)+'　↔　'+name(+pick.value)+'　·　拖动分隔线对比':name(active)+'　·　'+shots[pose]
+ $('#original').href=a.src;$('#model').href='calibrated/'+list[active][0]+'.glb';$('#model').download=list[active][0]+'.glb'
+}
+slide.oninput=()=>main.style.setProperty('--x',slide.value+'%')
+function move(e){const rect=main.getBoundingClientRect();slide.value=100*(e.clientX-rect.left)/rect.width;slide.oninput()}
+main.onpointerdown=e=>{if(!b.hidden){main.setPointerCapture(e.pointerId);move(e)}}
+main.onpointermove=e=>{if(main.hasPointerCapture(e.pointerId))move(e)}
+update()
+</script></html>

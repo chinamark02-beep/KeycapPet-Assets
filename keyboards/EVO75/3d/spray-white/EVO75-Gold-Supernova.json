@@ -1,0 +1,573 @@
+{
+  "title": "EVO75-Gold-Supernova",
+  "coating": "Anodized Sand Gold",
+  "base": "f8c02585f142c71310e2aa87601476a85a9c4a3bd7cfd1cc3490b4ab90ffea40",
+  "model": "d2b0db1df335a3cf986240215ee8faddb53a87ba4adffe1416416c2990a6ad74",
+  "caps": "supernova",
+  "source": "59a7c50cfacdb99f2440d071e93f33f4b904bfac2d5a5c9f0db92f3d565a3c70",
+  "keys": {
+    "Escape": {
+      "key": "C03Escape",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Escape",
+      "material": "pbt-dye-sub/ember/C03Escape",
+      "legend": "Esc"
+    },
+    "F1": {
+      "key": "F1",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F1",
+      "material": "pbt-dye-sub/cream/F1",
+      "legend": "F1"
+    },
+    "F2": {
+      "key": "F2",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F2",
+      "material": "pbt-dye-sub/cream/F2",
+      "legend": "F2"
+    },
+    "F3": {
+      "key": "F3",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F3",
+      "material": "pbt-dye-sub/cream/F3",
+      "legend": "F3"
+    },
+    "F4": {
+      "key": "F4",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F4",
+      "material": "pbt-dye-sub/cream/F4",
+      "legend": "F4"
+    },
+    "F5": {
+      "key": "C03F5",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03F5",
+      "material": "pbt-dye-sub/cream/C03F5",
+      "legend": "F5"
+    },
+    "F6": {
+      "key": "C03F6",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03F6",
+      "material": "pbt-dye-sub/cream/C03F6",
+      "legend": "F6"
+    },
+    "F7": {
+      "key": "C03F7",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03F7",
+      "material": "pbt-dye-sub/cream/C03F7",
+      "legend": "F7"
+    },
+    "F8": {
+      "key": "C03F8",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03F8",
+      "material": "pbt-dye-sub/cream/C03F8",
+      "legend": "F8"
+    },
+    "F9": {
+      "key": "F9",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F9",
+      "material": "pbt-dye-sub/cream/F9",
+      "legend": "F9"
+    },
+    "F10": {
+      "key": "F10",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F10",
+      "material": "pbt-dye-sub/cream/F10",
+      "legend": "F10"
+    },
+    "F11": {
+      "key": "F11",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F11",
+      "material": "pbt-dye-sub/cream/F11",
+      "legend": "F11"
+    },
+    "F12": {
+      "key": "F12",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F12",
+      "material": "pbt-dye-sub/cream/F12",
+      "legend": "F12"
+    },
+    "Delete": {
+      "key": "Delete",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "F1",
+      "material": "pbt-dye-sub/cocoa/Delete",
+      "legend": "Del",
+      "artAdaptedFrom": "R3-1x1-standard"
+    },
+    "Backquote": {
+      "key": "C03Backquote",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Backquote",
+      "material": "pbt-dye-sub/tan/C03Backquote",
+      "legend": "~•"
+    },
+    "Digit1": {
+      "key": "C03Digit1",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit1",
+      "material": "pbt-dye-sub/tan/C03Digit1",
+      "legend": "!1"
+    },
+    "Digit2": {
+      "key": "C03Digit2",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit2",
+      "material": "pbt-dye-sub/tan/C03Digit2",
+      "legend": "@2"
+    },
+    "Digit3": {
+      "key": "C03Digit3",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit3",
+      "material": "pbt-dye-sub/tan/C03Digit3",
+      "legend": "#3"
+    },
+    "Digit4": {
+      "key": "C03Digit4",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit4",
+      "material": "pbt-dye-sub/tan/C03Digit4",
+      "legend": "$4"
+    },
+    "Digit5": {
+      "key": "C03Digit5",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit5",
+      "material": "pbt-dye-sub/tan/C03Digit5",
+      "legend": "%5"
+    },
+    "Digit6": {
+      "key": "C03Digit6",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit6",
+      "material": "pbt-dye-sub/tan/C03Digit6",
+      "legend": "^6"
+    },
+    "Digit7": {
+      "key": "C03Digit7",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit7",
+      "material": "pbt-dye-sub/tan/C03Digit7",
+      "legend": "&7"
+    },
+    "Digit8": {
+      "key": "C03Digit8",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit8",
+      "material": "pbt-dye-sub/tan/C03Digit8",
+      "legend": "*8"
+    },
+    "Digit9": {
+      "key": "C03Digit9",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit9",
+      "material": "pbt-dye-sub/tan/C03Digit9",
+      "legend": "(9"
+    },
+    "Digit0": {
+      "key": "C03Digit0",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Digit0",
+      "material": "pbt-dye-sub/tan/C03Digit0",
+      "legend": ")0"
+    },
+    "Minus": {
+      "key": "C03Minus",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Minus",
+      "material": "pbt-dye-sub/tan/C03Minus",
+      "legend": "_-"
+    },
+    "Equal": {
+      "key": "C03Equal",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "C03Equal",
+      "material": "pbt-dye-sub/tan/C03Equal",
+      "legend": "+="
+    },
+    "Backspace": {
+      "key": "C03Backspace",
+      "profile": "R4-2x1-standard",
+      "donorGeometry": "C03Backspace",
+      "material": "pbt-dye-sub/tan/C03Backspace",
+      "legend": "BackSpace"
+    },
+    "Home": {
+      "key": "Home",
+      "profile": "R4-1x1-standard",
+      "donorGeometry": "Home",
+      "material": "pbt-dye-sub/cocoa/Home",
+      "legend": "Home"
+    },
+    "Tab": {
+      "key": "Tab",
+      "profile": "R3-1.5x1-standard",
+      "donorGeometry": "Tab",
+      "material": "pbt-dye-sub/cocoa/Tab",
+      "legend": "Tabulator"
+    },
+    "KeyQ": {
+      "key": "C03KeyQ",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyQ",
+      "material": "pbt-dye-sub/roast/C03KeyQ",
+      "legend": "Q"
+    },
+    "KeyW": {
+      "key": "C03KeyW",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyW",
+      "material": "pbt-dye-sub/roast/C03KeyW",
+      "legend": "W"
+    },
+    "KeyE": {
+      "key": "C03KeyE",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyE",
+      "material": "pbt-dye-sub/roast/C03KeyE",
+      "legend": "E"
+    },
+    "KeyR": {
+      "key": "C03KeyR",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyR",
+      "material": "pbt-dye-sub/roast/C03KeyR",
+      "legend": "R"
+    },
+    "KeyT": {
+      "key": "C03KeyT",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyT",
+      "material": "pbt-dye-sub/roast/C03KeyT",
+      "legend": "T"
+    },
+    "KeyY": {
+      "key": "C03KeyY",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyY",
+      "material": "pbt-dye-sub/roast/C03KeyY",
+      "legend": "Y"
+    },
+    "KeyU": {
+      "key": "C03KeyU",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyU",
+      "material": "pbt-dye-sub/roast/C03KeyU",
+      "legend": "U"
+    },
+    "KeyI": {
+      "key": "C03KeyI",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyI",
+      "material": "pbt-dye-sub/roast/C03KeyI",
+      "legend": "I"
+    },
+    "KeyO": {
+      "key": "C03KeyO",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyO",
+      "material": "pbt-dye-sub/roast/C03KeyO",
+      "legend": "O"
+    },
+    "KeyP": {
+      "key": "C03KeyP",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03KeyP",
+      "material": "pbt-dye-sub/roast/C03KeyP",
+      "legend": "P"
+    },
+    "BracketLeft": {
+      "key": "C03BracketLeft",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03BracketLeft",
+      "material": "pbt-dye-sub/roast/C03BracketLeft",
+      "legend": "{["
+    },
+    "BracketRight": {
+      "key": "C03BracketRight",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "C03BracketRight",
+      "material": "pbt-dye-sub/roast/C03BracketRight",
+      "legend": "}]"
+    },
+    "Backslash": {
+      "key": "C03Backslash",
+      "profile": "R3-1.5x1-standard",
+      "donorGeometry": "C03Backslash",
+      "material": "pbt-dye-sub/roast/C03Backslash",
+      "legend": "|\\"
+    },
+    "PageUp": {
+      "key": "PageUp",
+      "profile": "R3-1x1-standard",
+      "donorGeometry": "KeyQ",
+      "material": "pbt-dye-sub/cocoa/PageUp",
+      "legend": "PgUp",
+      "artAdaptedFrom": "R4-1x1-standard"
+    },
+    "CapsLock": {
+      "key": "C03CapsLock",
+      "profile": "R2-1.75x1-standard",
+      "donorGeometry": "C03CapsLock",
+      "material": "pbt-dye-sub/ember/C03CapsLock",
+      "legend": "Caps Lock"
+    },
+    "KeyA": {
+      "key": "C03KeyA",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyA",
+      "material": "pbt-dye-sub/ember/C03KeyA",
+      "legend": "A"
+    },
+    "KeyS": {
+      "key": "C03KeyS",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyS",
+      "material": "pbt-dye-sub/ember/C03KeyS",
+      "legend": "S"
+    },
+    "KeyD": {
+      "key": "C03KeyD",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyD",
+      "material": "pbt-dye-sub/ember/C03KeyD",
+      "legend": "D"
+    },
+    "KeyF": {
+      "key": "C03KeyF",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyF",
+      "material": "pbt-dye-sub/ember/C03KeyF",
+      "legend": "F"
+    },
+    "KeyG": {
+      "key": "C03KeyG",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyG",
+      "material": "pbt-dye-sub/ember/C03KeyG",
+      "legend": "G"
+    },
+    "KeyH": {
+      "key": "C03KeyH",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyH",
+      "material": "pbt-dye-sub/ember/C03KeyH",
+      "legend": "H"
+    },
+    "KeyJ": {
+      "key": "C03KeyJ",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyJ",
+      "material": "pbt-dye-sub/ember/C03KeyJ",
+      "legend": "J"
+    },
+    "KeyK": {
+      "key": "C03KeyK",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyK",
+      "material": "pbt-dye-sub/ember/C03KeyK",
+      "legend": "K"
+    },
+    "KeyL": {
+      "key": "C03KeyL",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03KeyL",
+      "material": "pbt-dye-sub/ember/C03KeyL",
+      "legend": "L"
+    },
+    "Semicolon": {
+      "key": "C03Semicolon",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03Semicolon",
+      "material": "pbt-dye-sub/ember/C03Semicolon",
+      "legend": ":;"
+    },
+    "Quote": {
+      "key": "C03Quote",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "C03Quote",
+      "material": "pbt-dye-sub/ember/C03Quote",
+      "legend": "\"'"
+    },
+    "Enter": {
+      "key": "Enter",
+      "profile": "R2-2.25x1-standard",
+      "donorGeometry": "Enter",
+      "material": "pbt-dye-sub/rose/Enter",
+      "legend": "Enter"
+    },
+    "PageDown": {
+      "key": "PageDown",
+      "profile": "R2-1x1-standard",
+      "donorGeometry": "KeyA",
+      "material": "pbt-dye-sub/cocoa/PageDown",
+      "legend": "PgDn",
+      "artAdaptedFrom": "R3-1x1-standard"
+    },
+    "ShiftLeft": {
+      "key": "ShiftLeft",
+      "profile": "R1-2.25x1-standard",
+      "donorGeometry": "ShiftLeft",
+      "material": "pbt-dye-sub/cocoa/ShiftLeft",
+      "legend": "Shift"
+    },
+    "KeyZ": {
+      "key": "KeyZ",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyZ",
+      "material": "pbt-dye-sub/cream/KeyZ",
+      "legend": "Z"
+    },
+    "KeyX": {
+      "key": "KeyX",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyX",
+      "material": "pbt-dye-sub/cream/KeyX",
+      "legend": "X"
+    },
+    "KeyC": {
+      "key": "KeyC",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyC",
+      "material": "pbt-dye-sub/cream/KeyC",
+      "legend": "C"
+    },
+    "KeyV": {
+      "key": "KeyV",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyV",
+      "material": "pbt-dye-sub/cream/KeyV",
+      "legend": "V"
+    },
+    "KeyB": {
+      "key": "KeyB",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyB",
+      "material": "pbt-dye-sub/cream/KeyB",
+      "legend": "B"
+    },
+    "KeyN": {
+      "key": "KeyN",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyN",
+      "material": "pbt-dye-sub/cream/KeyN",
+      "legend": "N"
+    },
+    "KeyM": {
+      "key": "KeyM",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "KeyM",
+      "material": "pbt-dye-sub/cream/KeyM",
+      "legend": "M"
+    },
+    "Comma": {
+      "key": "Comma",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Comma",
+      "material": "pbt-dye-sub/cream/Comma",
+      "legend": "<,"
+    },
+    "Period": {
+      "key": "Period",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Period",
+      "material": "pbt-dye-sub/cream/Period",
+      "legend": ">."
+    },
+    "Slash": {
+      "key": "Slash",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "Slash",
+      "material": "pbt-dye-sub/cream/Slash",
+      "legend": "?/"
+    },
+    "ShiftRight": {
+      "key": "Shift175",
+      "profile": "R1-1.75x1-standard",
+      "donorGeometry": "Shift175",
+      "material": "pbt-dye-sub/cocoa/Shift175",
+      "legend": "Shift"
+    },
+    "ArrowUp": {
+      "key": "C03ArrowUp",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "C03ArrowUp",
+      "material": "pbt-dye-sub/ember/C03ArrowUp",
+      "legend": "Up"
+    },
+    "ControlLeft": {
+      "key": "ControlLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "ControlLeft",
+      "material": "pbt-dye-sub/cocoa/ControlLeft",
+      "legend": "Ctrl"
+    },
+    "MetaLeft": {
+      "key": "MetaLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "MetaLeft",
+      "material": "pbt-dye-sub/cocoa/MetaLeft",
+      "legend": "Win"
+    },
+    "AltLeft": {
+      "key": "AltLeft",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "AltLeft",
+      "material": "pbt-dye-sub/cocoa/AltLeft",
+      "legend": "Alt"
+    },
+    "Space": {
+      "key": "Space",
+      "profile": "R1-6.25x1-space",
+      "donorGeometry": "Space",
+      "material": "pbt-dye-sub/cream/blank",
+      "legend": "Space"
+    },
+    "AltRight": {
+      "key": "AltRight",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "AltRight",
+      "material": "pbt-dye-sub/cocoa/AltRight",
+      "legend": "Alt"
+    },
+    "Fn": {
+      "key": "Fn",
+      "profile": "R1-1.25x1-standard",
+      "donorGeometry": "Fn",
+      "material": "pbt-dye-sub/cocoa/Fn",
+      "legend": "Fn"
+    },
+    "ArrowLeft": {
+      "key": "C03ArrowLeft",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "C03ArrowLeft",
+      "material": "pbt-dye-sub/ember/C03ArrowLeft",
+      "legend": "Left"
+    },
+    "ArrowDown": {
+      "key": "C03ArrowDown",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "C03ArrowDown",
+      "material": "pbt-dye-sub/ember/C03ArrowDown",
+      "legend": "Down"
+    },
+    "ArrowRight": {
+      "key": "C03ArrowRight",
+      "profile": "R1-1x1-standard",
+      "donorGeometry": "C03ArrowRight",
+      "material": "pbt-dye-sub/ember/C03ArrowRight",
+      "legend": "Right"
+    }
+  }
+}

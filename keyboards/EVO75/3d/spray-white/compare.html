@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EVO75 · 配色对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f6;color:#1b293a;font:15px/1.45 "Segoe UI","Microsoft YaHei UI",sans-serif}main{margin:0 auto;width:min(96vw,max(810px,calc((100dvh - 203px)*2.05)),1800px);padding:18px 0 8px}
+header,footer,form,nav,label{display:flex;align-items:center;gap:9px}header,footer{justify-content:space-between;flex-wrap:wrap}h1{margin:0;font-size:20px;letter-spacing:.025em}h1 span{font-size:16px;color:#536581;font-weight:500}nav{gap:4px;flex-wrap:wrap}button,select{color:inherit;cursor:pointer;background:white;border:1px solid #d3dae5;font:inherit;border-radius:7px;padding:7px 13px}button:hover,select:hover{border-color:#546c8b}button[aria-pressed=true]{color:white;background:#1e395d;border-color:#1e395d}form{margin:13px 0;gap:12px}form label{flex:1;min-width:0;font-weight:600}select{min-width:0;flex:1;background-color:white}
+section{position:relative;aspect-ratio:2560 / 1248;overflow:hidden;--at:50%;border-radius:9px;background:#343c49;touch-action:none}
+img{width:100%;height:100%;position:absolute;inset:0;user-select:none}#front{clip-path:inset(0 calc(100% - var(--at)) 0 0)}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:none}
+section:focus-within{outline:3px solid #609bfb;outline-offset:3px}
+i{display:block;position:absolute;top:0;bottom:0;left:var(--at);width:2px;transform:translateX(-50%);background:#fff;box-shadow:0 0 3px #1b293a88;pointer-events:none}i:after{content:"‹ ›";display:grid;place-items:center;width:39px;height:39px;color:#183356;background:white;position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 1px 9px #1b293a38;font:600 24px/1 Arial}
+footer{font-size:14px;color:#596779;margin:11px 0}footer button{font-size:14px;padding:5px 13px}
+@media(max-width:690px){main{padding:12px 0}header,footer{justify-content:center}form{display:grid;grid-template-columns:1fr auto;gap:7px}form button{grid-column:2;grid-row:1/3}section{border-radius:3px}button,select{font-size:13px;padding:7px}footer{font-size:12px}i:after{width:28px;height:28px;font-size:19px}}
+</style></head><body>
+<main><header><h1>EVO75 <span>　装配对照</span></h1><nav aria-label="机位"></nav></header>
+<form><label>左<select id="a"></select></label><button type="button" id="flip" aria-label="交换左右搭配">⇄</button><label>右<select id="b"></select></label></form>
+<section><img id="back" draggable="false"><img id="front" draggable="false"><i></i><input id="slider" type="range" min="0" max="1000" value="500" aria-label="拖动分界线"></section>
+<footer>拖动白线对照两种搭配，双击画面可回到中间。<nav><button data-pos="1000">只看左款</button><button data-pos="500">居中</button><button data-pos="0">只看右款</button></nav></footer></main>
+<script>
+const models=__CATALOG__,art=__ART__,get=id=>document.getElementById(id),a=get('a'),b=get('b'),slider=get('slider'),section=document.querySelector('section');
+let pose='left';
+for(const [name,label] of Object.entries({left:'左前斜',typing:'打字位',top:'俯视',front:'右前斜',detail:'回车近景'})){
+ const btn=document.createElement('button');btn.textContent=label;btn.dataset.pose=name;btn.onclick=()=>{pose=name;change()};document.querySelector('header nav').append(btn)
+}
+for(const s of [a,b]){models.forEach(([id,c,k,_,desc],j)=>s.add(new Option(c+' × '+k+(desc==='Skyliner'?'':' · '+desc),j)));s.onchange=()=>{const t=s===a?b:a;if(t.value===s.value)t.value=t.dataset.last!==s.value?t.dataset.last:s.dataset.last;set(500);change()}}
+a.value=3;b.value=2;
+function change(){
+ section.style.aspectRatio=pose==='detail'?'2 / 1':'2560 / 1248'
+ for(const [elem,sel] of [['front',a],['back',b]]){const el=get(elem);el.alt=sel.selectedOptions[0].text;el.src='data:image/webp;base64,'+art[sel.value][pose];sel.dataset.last=sel.value}
+ document.querySelectorAll('[data-pose]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.pose===pose)))
+}
+get('flip').onclick=()=>{[a.value,b.value]=[b.value,a.value];change()};
+function set(n){slider.value=n;section.style.setProperty('--at',slider.value/10+'%');section.querySelector('i').style.visibility=slider.value==0||slider.value==1000?'hidden':'visible'}
+slider.oninput=()=>set(slider.value);section.ondblclick=()=>set(500)
+document.querySelectorAll('[data-pos]').forEach(btn=>btn.onclick=()=>set(btn.dataset.pos))
+change()
+</script></body></html>

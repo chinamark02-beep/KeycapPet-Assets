@@ -1,0 +1,379 @@
+{
+  "assemblies": [
+    {
+      "id": "evo75-ice",
+      "name": "EVO75 · 冰蓝 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "冰蓝",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-ice",
+      "keycaps": "EVO75-Ice",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-ice/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-ice-bird",
+      "name": "EVO75 · 冰蓝 · 土酱飞鸟",
+      "menu": {
+        "model": "EVO75",
+        "color": "冰蓝",
+        "keycaps": "土酱飞鸟"
+      },
+      "combination": "ice-bird",
+      "keycaps": "TUT-Flying-Bird",
+      "keyCount": 80,
+      "layout": "3d/builds/ice-bird/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-ice-calkis",
+      "name": "EVO75 · 冰蓝 · 可尔必思",
+      "menu": {
+        "model": "EVO75",
+        "color": "冰蓝",
+        "keycaps": "可尔必思"
+      },
+      "combination": "ice-calkis",
+      "keycaps": "PBTFans-Calkis",
+      "keyCount": 80,
+      "layout": "3d/builds/ice-calkis/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-ice-skyline",
+      "name": "EVO75 · 冰蓝 · 土酱天际线",
+      "menu": {
+        "model": "EVO75",
+        "color": "冰蓝",
+        "keycaps": "土酱天际线"
+      },
+      "combination": "ice-skyline",
+      "keycaps": "TUT-Skyline",
+      "keyCount": 80,
+      "layout": "3d/builds/ice-skyline/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-ice-hardcourt",
+      "name": "EVO75 · 冰蓝 · 土酱硬地",
+      "menu": {
+        "model": "EVO75",
+        "color": "冰蓝",
+        "keycaps": "土酱硬地"
+      },
+      "combination": "ice-hardcourt",
+      "keycaps": "TUT-Hardcourt",
+      "keyCount": 80,
+      "layout": "3d/builds/ice-hardcourt/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-basalt",
+      "name": "EVO75 · 阳极灰 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "阳极灰",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-basalt",
+      "keycaps": "EVO75-Basalt",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-basalt/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-basalt-hx20-alpha",
+      "name": "EVO75 · 阳极灰 · GLOVE HX20 ALPHA-LED",
+      "menu": {
+        "model": "EVO75",
+        "color": "阳极灰",
+        "keycaps": "GLOVE HX20 ALPHA-LED"
+      },
+      "combination": "basalt-hx20-alpha",
+      "keycaps": "GLOVE-HX20",
+      "keyCount": 80,
+      "layout": "3d/builds/basalt-hx20-alpha/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off",
+          "red"
+        ]
+      }
+    },
+    {
+      "id": "evo75-tyrian",
+      "name": "EVO75 · 阳极紫 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "阳极紫",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-tyrian",
+      "keycaps": "EVO75-Tyrian",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-tyrian/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-sage",
+      "name": "EVO75 · 浅绿 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "浅绿",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-sage",
+      "keycaps": "EVO75-Sage",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-sage/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-light",
+      "name": "EVO75 · 暖银 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "暖银",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-light",
+      "keycaps": "EVO75-Light",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-light/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo75-gold",
+      "name": "EVO75 · 砂金 · 原配键帽",
+      "menu": {
+        "model": "EVO75",
+        "color": "砂金",
+        "keycaps": "原配键帽"
+      },
+      "combination": "stock-gold",
+      "keycaps": "EVO75-Gold",
+      "keyCount": 80,
+      "layout": "3d/builds/stock-gold/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

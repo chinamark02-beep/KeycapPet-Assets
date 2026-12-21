@@ -1,0 +1,24 @@
+{
+  "variant": "Anodized Basalt Grey",
+  "product": "https://www.qwertykeys.com/products/evo75",
+  "images": [
+    {
+      "file": "qwertykeys.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/eac0b2a83ade0d420eba51b9e147d93c.png?v=1792577731&width=5120",
+      "role": "同色正背，原配双色深灰、红色件、镜灰及脚垫",
+      "sha256": "7a2b732824599ae0aa46228a576b98207627e0715b556202dddd06d57ced3484"
+    },
+    {
+      "file": "port.jpeg",
+      "url": "https://keyprokb.com/cdn/shop/files/evoworks-evo75-mechanical-keyboard-anodized-basalt-grey-side-profile.png?v=1756139833&width=2000",
+      "role": "同色实拍，保留用于背面接口及侧壁复核",
+      "sha256": "76e205fa3be4352e6d6294cd4ff6960b5162eef441db90bfbd40d2383644477b"
+    },
+    {
+      "file": "basalt-card.png",
+      "url": "https://lumekeebs.com/cdn/shop/files/AnodizedBasaltGrey_e80f1d79-acd9-44b7-b123-83c51c95851c.png?v=1754293265",
+      "role": "正背配色卡，复查中性灰及高光变化",
+      "sha256": "a554815cc9968c94f1f895737ed76c5890e10a375fa5e2eb1ddf5084945a03cf"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "evo75-tyrian",
+  "source": "EVO75-Tyrian05/models/EVO75-Tyrian.glb",
+  "sha256": "d5583b131ebd9383b1e07bf16064a5bbc53145eede0849a929fd09de701e53f9",
+  "keys": 80,
+  "visible": {
+    "top": 80,
+    "typing": 80,
+    "front": 80,
+    "left": 80,
+    "rear": 14
+  },
+  "minMarginPx": 45,
+  "maxIdleMeanRGB": 0.0423,
+  "maxChordMeanRGB": 0.0455,
+  "maxOutlierPct": 0.0007,
+  "bytes": 20987474,
+  "resources": {
+    "layout.json": {
+      "before": "198569999325f3fc68aaa93f377c351a664b242ed6360446e44fe7e4d8ab0759",
+      "after": "198569999325f3fc68aaa93f377c351a664b242ed6360446e44fe7e4d8ab0759"
+    },
+    "baked\\top\\case.png": {
+      "before": "7ff0971d2f19c517f4e48d617a20b54b01b807eab6f6480cd823378b3db2a036",
+      "after": "3668fba6335d24f69f7ea7d00d95ff4f6f717a1f73f102584c56f850e205bedf"
+    },
+    "baked\\top\\atlas.png": {
+      "before": "36049d5fb950853b8c4f256011d86747c02bb3f5ae797163a93afd0c3bf6dcd3",
+      "after": "36049d5fb950853b8c4f256011d86747c02bb3f5ae797163a93afd0c3bf6dcd3"
+    },
+    "baked\\top\\view.json": {
+      "before": "5e3037c57dafe4295a6f806364c0516b0b278bffdc25d69e812da9c0f71fb5d3",
+      "after": "5e3037c57dafe4295a6f806364c0516b0b278bffdc25d69e812da9c0f71fb5d3"
+    },
+    "baked\\typing\\case.png": {
+      "before": "df2a15fe81c880e8e6b924aa8d07dbf8baf3c5718df8b8ac34d6016e75f0d260",
+      "after": "a27e660e03f1782f447116e7dd8615c92b255fa5e3011b8f596c25e69ff990c9"
+    },
+    "baked\\typing\\atlas.png": {
+      "before": "81b412fdb3b05348addd994eaac70d6a89db053f1be08c675a0860f2c9722a75",
+      "after": "17d33275b5bb970de3a7fbc77d644fd440e8022ad0b7d2524ed3a0faa284dba5"
+    },
+    "baked\\typing\\view.json": {
+      "before": "05ce2e78f02918d69112906931e805a255aa6c32ca73ec1edc13c78693f11075",
+      "after": "05ce2e78f02918d69112906931e805a255aa6c32ca73ec1edc13c78693f11075"
+    },
+    "baked\\front\\case.png": {
+      "before": "8371ee5b13381799573bd32fc505148d101111646f7c507180d2e5b301f80504",
+      "after": "8b49ef2af52897ffd1b369db0bba2f74b8a0f2e50be6f2359cdb8425b2e84e5a"
+    },
+    "baked\\front\\atlas.png": {
+      "before": "3e4ca1480a8a29d1638ee8744a87c4b0910c868992118d35ef94066f3757d771",
+      "after": "94055c19984884a5ba1a4aa84244630be34686cdd5eb19e7a4c09caa053e220a"
+    },
+    "baked\\front\\view.json": {
+      "before": "229acf9f390828a731bf49d6e5409a0987b5a308854c33221e5a05f733f7b0fd",
+      "after": "229acf9f390828a731bf49d6e5409a0987b5a308854c33221e5a05f733f7b0fd"
+    },
+    "baked\\left\\case.png": {
+      "before": "914ed75d8d88f622a6b3821e7563ea319337b9346ebe1895dbe9eef834f26f40",
+      "after": "a1af76ed856b50ca7efc453d141ef43cc36fc06e83e584e7ed120ce7fe918a95"
+    },
+    "baked\\left\\atlas.png": {
+      "before": "55a2aacb6a7bc9a962a71282961c0642f049b6e14a713a60a789c302b5d67ab6",
+      "after": "d68c44cc37c3744880b1a1b1d689b6c62b2a4c220ecc6e9495f70ec70a93e717"
+    },
+    "baked\\left\\view.json": {
+      "before": "a5ad34385b1437543bb29c5b5da025168e5c7319e414cf55981486c47bff4db5",
+      "after": "a5ad34385b1437543bb29c5b5da025168e5c7319e414cf55981486c47bff4db5"
+    },
+    "baked\\rear\\case.png": {
+      "before": "7704cf7882ab7663ee72ccce7f093c5f93c7ddd46dab0b878538d3a3d12fc15d",
+      "after": "1e02652d5a5b501b1940f7db3ac895d9af7b47023ae210f05312d710236f4353"
+    },
+    "baked\\rear\\atlas.png": {
+      "before": "b3f9d9117621d78a30c8095c7a46f99a9cacaf81772306c00658cd3ac3315f37",
+      "after": "c78249cffc2da1be3319ad2a60e17d714b1da049b3bfed2a95b1d26129a961f6"
+    },
+    "baked\\rear\\view.json": {
+      "before": "95bc1f2dc7cf2916843f2655447a2959a2124413353059ed4b41127f8f1d2295",
+      "after": "95bc1f2dc7cf2916843f2655447a2959a2124413353059ed4b41127f8f1d2295"
+    }
+  }
+}

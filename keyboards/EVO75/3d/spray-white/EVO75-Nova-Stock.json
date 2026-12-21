@@ -1,0 +1,172 @@
+{
+  "title": "EVO75-Nova-Stock",
+  "base": "2169e03644f06b80238bfa892d0a6d87c36d83917572d41abed5212394230676",
+  "model": "135e2b73ef0a7ad0533d97090a861c1a91d9576fe8170e48e1063ea359c5f23c",
+  "keys": {
+    "Escape": "pbt-dye-sub/grey/Escape",
+    "F1": "pbt-dye-sub/grey/F1",
+    "F2": "pbt-dye-sub/grey/F2",
+    "F3": "pbt-dye-sub/grey/F3",
+    "F4": "pbt-dye-sub/grey/F4",
+    "F5": "pbt-dye-sub/grey/F5",
+    "F6": "pbt-dye-sub/grey/F6",
+    "F7": "pbt-dye-sub/grey/F7",
+    "F8": "pbt-dye-sub/grey/F8",
+    "F9": "pbt-dye-sub/grey/F9",
+    "F10": "pbt-dye-sub/grey/F10",
+    "F11": "pbt-dye-sub/grey/F11",
+    "F12": "pbt-dye-sub/grey/F12",
+    "Delete": "pbt-dye-sub/red/Delete",
+    "Backquote": "pbt-dye-sub/milk/Backquote",
+    "Digit1": "pbt-dye-sub/milk/Digit1",
+    "Digit2": "pbt-dye-sub/milk/Digit2",
+    "Digit3": "pbt-dye-sub/milk/Digit3",
+    "Digit4": "pbt-dye-sub/milk/Digit4",
+    "Digit5": "pbt-dye-sub/milk/Digit5",
+    "Digit6": "pbt-dye-sub/milk/Digit6",
+    "Digit7": "pbt-dye-sub/milk/Digit7",
+    "Digit8": "pbt-dye-sub/milk/Digit8",
+    "Digit9": "pbt-dye-sub/milk/Digit9",
+    "Digit0": "pbt-dye-sub/milk/Digit0",
+    "Minus": "pbt-dye-sub/milk/Minus",
+    "Equal": "pbt-dye-sub/milk/Equal",
+    "Backspace": "pbt-dye-sub/grey/Backspace",
+    "Home": "pbt-dye-sub/grey/Home",
+    "Tab": "pbt-dye-sub/grey/Tab",
+    "KeyQ": "pbt-dye-sub/milk/KeyQ",
+    "KeyW": "pbt-dye-sub/milk/KeyW",
+    "KeyE": "pbt-dye-sub/milk/KeyE",
+    "KeyR": "pbt-dye-sub/milk/KeyR",
+    "KeyT": "pbt-dye-sub/milk/KeyT",
+    "KeyY": "pbt-dye-sub/milk/KeyY",
+    "KeyU": "pbt-dye-sub/milk/KeyU",
+    "KeyI": "pbt-dye-sub/milk/KeyI",
+    "KeyO": "pbt-dye-sub/milk/KeyO",
+    "KeyP": "pbt-dye-sub/milk/KeyP",
+    "BracketLeft": "pbt-dye-sub/milk/BracketLeft",
+    "BracketRight": "pbt-dye-sub/milk/BracketRight",
+    "Backslash": "pbt-dye-sub/milk/Backslash",
+    "PageUp": "pbt-dye-sub/grey/PageUp",
+    "CapsLock": "pbt-dye-sub/grey/CapsLock",
+    "KeyA": "pbt-dye-sub/milk/KeyA",
+    "KeyS": "pbt-dye-sub/milk/KeyS",
+    "KeyD": "pbt-dye-sub/milk/KeyD",
+    "KeyF": "pbt-dye-sub/milk/KeyF",
+    "KeyG": "pbt-dye-sub/milk/KeyG",
+    "KeyH": "pbt-dye-sub/milk/KeyH",
+    "KeyJ": "pbt-dye-sub/milk/KeyJ",
+    "KeyK": "pbt-dye-sub/milk/KeyK",
+    "KeyL": "pbt-dye-sub/milk/KeyL",
+    "Semicolon": "pbt-dye-sub/milk/Semicolon",
+    "Quote": "pbt-dye-sub/milk/Quote",
+    "Enter": "pbt-dye-sub/red/Enter",
+    "PageDown": "pbt-dye-sub/grey/PageDown",
+    "ShiftLeft": "pbt-dye-sub/grey/ShiftLeft",
+    "KeyZ": "pbt-dye-sub/milk/KeyZ",
+    "KeyX": "pbt-dye-sub/milk/KeyX",
+    "KeyC": "pbt-dye-sub/milk/KeyC",
+    "KeyV": "pbt-dye-sub/milk/KeyV",
+    "KeyB": "pbt-dye-sub/milk/KeyB",
+    "KeyN": "pbt-dye-sub/milk/KeyN",
+    "KeyM": "pbt-dye-sub/milk/KeyM",
+    "Comma": "pbt-dye-sub/milk/Comma",
+    "Period": "pbt-dye-sub/milk/Period",
+    "Slash": "pbt-dye-sub/milk/Slash",
+    "ShiftRight": "pbt-dye-sub/grey/ShiftRight",
+    "ArrowUp": "pbt-dye-sub/grey/ArrowUp",
+    "ControlLeft": "pbt-dye-sub/grey/ControlLeft",
+    "MetaLeft": "pbt-dye-sub/grey/MetaLeft",
+    "AltLeft": "pbt-dye-sub/grey/AltLeft",
+    "Space": "pbt-dye-sub/milk/Space",
+    "AltRight": "pbt-dye-sub/grey/AltRight",
+    "Fn": "pbt-dye-sub/grey/Fn",
+    "ArrowLeft": "pbt-dye-sub/grey/ArrowLeft",
+    "ArrowDown": "pbt-dye-sub/grey/ArrowDown",
+    "ArrowRight": "pbt-dye-sub/grey/ArrowRight"
+  },
+  "recipe": {
+    "anod": [
+      "f0f0ee",
+      0,
+      0.56,
+      "Powder | Nova crown"
+    ],
+    "base.bottom": [
+      "f0f0ee",
+      0,
+      0.56,
+      "Powder | Nova waist"
+    ],
+    "matrixCover": [
+      "9f312d",
+      0.52,
+      0.35
+    ],
+    "matrix": [
+      "471517",
+      0.06,
+      0.52
+    ],
+    "bright": [
+      "ad2724",
+      0.62,
+      0.3
+    ],
+    "brushed": [
+      "d5d6d6",
+      0.72,
+      0.32
+    ],
+    "chrome": [
+      "eeeeee",
+      0.87,
+      0.23
+    ],
+    "halo": [
+      "480d11",
+      0.15,
+      0.32
+    ],
+    "violet": [
+      "a19e9b",
+      0.73,
+      0.285,
+      "Steel | button socket"
+    ],
+    "engraving": [
+      "9d342f",
+      0.54,
+      0.344
+    ],
+    "light": [
+      "441316",
+      0.1,
+      0.35
+    ],
+    "brushed.bottom": [
+      "b4322b",
+      0.48,
+      0.33
+    ],
+    "chrome.bottom": [
+      "babbbd",
+      0.68,
+      0.31
+    ],
+    "rubber.bottom": [
+      "cacac8",
+      0,
+      0.57
+    ],
+    "sole.bottom": [
+      "d5d5d4",
+      0,
+      0.56
+    ],
+    "mirror.bottom": [
+      "ffffff",
+      0.982,
+      0.7
+    ]
+  }
+}

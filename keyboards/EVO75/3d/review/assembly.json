@@ -1,0 +1,26 @@
+{
+  "nodes": 555,
+  "meshInstances": 391,
+  "keys": 80,
+  "profiles": 13,
+  "materials": 106,
+  "triangles": 474522,
+  "stepSolids": 50,
+  "stepIntersections": 0,
+  "sampleCount": 325,
+  "pitchDegrees": 8.000000000000005,
+  "minKeyAabbGapMm": 0.9499931335449219,
+  "footSpreadMm": 0.0,
+  "widthErrorMm": 6.1035156022626325e-06,
+  "artifacts": {
+    "EVO75-Tyrian.html": "20f4f14b21fbc80ec02b084eaa6f561083aca358963bb5886fd536d74f80707a",
+    "EVO75-Tyrian.glb": "b3e0fce086cac55753a3456d056b61937076229eaeafa379e603aca5916efe9f",
+    "EVO75-Tyrian.step": "9293b196eefe784ec1e45ebe24220e036e15885aacce58da0b1384a7cdc2bd21",
+    "EVO75-Tyrian-Back.png": "2a4bb932bc84b7ee9418ec4588a023493a56eec74ece0793eac69189d871e9a9",
+    "EVO75-Tyrian-Compare.png": "d81f731c0965d97ddd3b682f371fba56d06e5af3a7be1ba5a8a5f47cb64bafc6",
+    "EVO75-Tyrian-Front.png": "57cbbbcfc20d5fa4b3a67cf4d1afd18740ef4b49a16935a7de550daed859bfa6",
+    "EVO75-Tyrian-Left.png": "6afc4268802df5383fe5ee26d4ecde4dae7d19d12c393e4256f166f4814e32ad",
+    "EVO75-Tyrian-Light.png": "437d0594c3d14982dc9cbc5d5af238d04c4f52e6130b6403201da6803eff0d74",
+    "EVO75-Tyrian.png": "df0db9cb95864728888ca1faa454f88f1b494844985828f11dd6ead8de340cec"
+  }
+}

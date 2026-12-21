@@ -1,0 +1,41 @@
+{
+  "product": "https://www.qwertykeys.com/products/evo75",
+  "variants": {
+    "basalt": {
+      "file": "basalt/qwertykeys.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/eac0b2a83ade0d420eba51b9e147d93c.png?v=1792577731&width=5120",
+      "sha256": "7a2b732824599ae0aa46228a576b98207627e0715b556202dddd06d57ced3484",
+      "name": "Basalt Grey"
+    },
+    "tyrian": {
+      "file": "official/04.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/e552f2b5d7c22f2b2df3fae588eccf0c.png?v=1792577783&width=5120",
+      "sha256": "6616fb2830ac4744377780a275b97befa5e8fc7536d1a9990d1fe40359a53f77",
+      "name": "Tyrian"
+    },
+    "ice": {
+      "file": "anodized/ice.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/f8cfd53f395c44483b80cd044f1dbc0c.png?v=1792577857&width=2048",
+      "sha256": "0deb9a6c8f8b1dafd9b3eacb706becb314a3b1a188b35610fad11b0b5efadc3f",
+      "name": "Ice Blue"
+    },
+    "sage": {
+      "file": "anodized/sage.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/c729f0030e245c91c468ae0968dcf3e1.png?v=1792577826&width=2048",
+      "sha256": "2bd400191d6f2c8bc9fb73b2266c3b1c3132ce03ca1fe65b2a32d1280a99a1a8",
+      "name": "Light Sage"
+    },
+    "gold": {
+      "file": "anodized/gold.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/8149076890b27145532e9100e0529ba8.png?v=1792577928&width=2048",
+      "sha256": "9042ef07bc82e1ff234def73e5e4aaee2802be29ef08a093bb25a9b9a38c71da",
+      "name": "Sand Gold"
+    },
+    "light": {
+      "file": "anodized/light.png",
+      "url": "https://www.qwertykeys.com/cdn/shop/files/6124458e0bdb932974588e6db9ac8bfd.png?v=1792577967&width=2048",
+      "sha256": "630b4f56e2fdcd2f8ccb762a1811b6ac1e3708c7005e840e883fd0f9b46d7c73",
+      "name": "First Light"
+    }
+  }
+}

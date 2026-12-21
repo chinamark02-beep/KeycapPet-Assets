@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "scope": [
+    "drawing",
+    "model",
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "starburst",
+    "light-guide",
+    "weight",
+    "port"
+  ],
+  "checks": {
+    "drawing/top": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "pass",
+      "source": "../../originals/official/s08.png",
+      "proof": "fields.png",
+      "expected": "F 三分组、左右灯窗和 Delete 开口相互独立，边框不吞掉转角",
+      "observed": "top 行分色与深度。上盖内边环绕六个键区，灯效组件单开孔。",
+      "metrics": []
+    },
+    "drawing/bottom": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/evidence/s02.jpeg",
+      "proof": "fields.png",
+      "expected": "镜面灰配重与磨砂壳体分离，字标正读，四脚齐平",
+      "observed": "bottom 行分色与深度。中央配重有外侧窄沉台，四个圆脚中间向内凹。",
+      "metrics": [],
+      "uncertainty": "肩线、沉台深度和壁厚按图估算，脚垫环面微字未重建。"
+    },
+    "drawing/front": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/04.png",
+      "proof": "edges.png",
+      "expected": "前脸连续，外壳只出现一条窄亮边",
+      "observed": "south 行分色与深度。前脸外轮廓整面连续，短边收圆。",
+      "metrics": [],
+      "uncertainty": "无同色正交前照，前缘小圆角按斜视图估计。"
+    },
+    "drawing/rear": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/evidence/ref04.png",
+      "proof": "edges.png",
+      "expected": "USB-C 和拨杆共槽，后视时接口在右",
+      "observed": "north 行分色与深度。后视开口位于右侧，双槽位于同一台面。",
+      "metrics": [],
+      "uncertainty": "端口与沉槽按规格图比例定位。"
+    },
+    "drawing/left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/evidence/kbdp00.jpeg",
+      "proof": "edges.png",
+      "expected": "侧视上壳圆润，下壳内收，脚垫与桌面共面",
+      "observed": "sideL 行分色与深度。上盖左端从后向前下降，底座中段平直。",
+      "metrics": [],
+      "uncertainty": "参考照片存在透视，曲线半径未实测。"
+    },
+    "drawing/right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/evidence/ref01.png",
+      "proof": "edges.png",
+      "expected": "侧面无多余开孔，底壳自然过渡到前檐",
+      "observed": "sideR 行分色与深度。转到右面观察时前低后高，下壳在后侧圆润内收。",
+      "metrics": [],
+      "uncertainty": "按其他颜色同型号侧面比形，帽高取库内 Cherry 轮廓。"
+    },
+    "drawing/front-left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/04.png",
+      "proof": "corners.png",
+      "expected": "检查 front-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "sw 行分色与深度。左 Ctrl 外窄磨边绕角顺接。",
+      "metrics": [],
+      "uncertainty": "圆角来自正投影描线。"
+    },
+    "drawing/front-right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/61.png",
+      "proof": "corners.png",
+      "expected": "检查 front-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "se 行分色与深度。右方向键角外线同一高度延续，灯效窗未与方向键相通。",
+      "metrics": [],
+      "uncertainty": "角部斜视细节借用异色图核实。"
+    },
+    "drawing/rear-left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/60.png",
+      "proof": "corners.png",
+      "expected": "检查 rear-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "nw 行分色与深度。后外缘绕 Esc 连至 F 区，三列灯窗可见。",
+      "metrics": [],
+      "uncertainty": "外缘圆角和最高点高度为估值。"
+    },
+    "drawing/rear-right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/s08.png",
+      "proof": "corners.png",
+      "expected": "检查 rear-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "ne 行分色与深度。Delete 开口独立，后缘圆角连续弯向右边。",
+      "metrics": [],
+      "uncertainty": "无同色近距离正后斜照片。"
+    },
+    "drawing/keybed": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "fit",
+      "source": "../../originals/official/s08.png",
+      "proof": "fields.png",
+      "expected": "80 键，底行右 Alt + Fn，方向区避开灯键",
+      "observed": "keybed 行分色与深度。拆帽后分件图保留轴芯、外壳、大键导柱及钢丝位置。",
+      "metrics": [],
+      "uncertainty": "轴体与卫星轴基于外观示意，内部电气结构没有测绘。"
+    },
+    "model/top": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "pass",
+      "source": "../../originals/official/s08.png",
+      "proof": "top-beauty.png",
+      "expected": "F 三分组、左右灯窗和 Delete 开口相互独立，边框不吞掉转角",
+      "observed": "Delete 与灯窗之间的壳筋保留，最右一组键区小窗边缘未越界。",
+      "metrics": []
+    },
+    "model/bottom": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/evidence/s02.jpeg",
+      "proof": "bottom-beauty.png",
+      "expected": "镜面灰配重与磨砂壳体分离，字标正读，四脚齐平",
+      "observed": "脚垫共面。两排脚垫宽度不同，空心字朝正下方阅读，背后 USB 投影在右。",
+      "metrics": [],
+      "uncertainty": "肩线、沉台深度和壁厚按图估算，脚垫环面微字未重建。"
+    },
+    "model/front": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/04.png",
+      "proof": "south-beauty.png",
+      "expected": "前脸连续，外壳只出现一条窄亮边",
+      "observed": "无假横缝，Space 及两侧下缘与前梁分离。",
+      "metrics": [],
+      "uncertainty": "无同色正交前照，前缘小圆角按斜视图估计。"
+    },
+    "model/rear": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/evidence/ref04.png",
+      "proof": "north-beauty.png",
+      "expected": "USB-C 和拨杆共槽，后视时接口在右",
+      "observed": "从后看左为圆形拨杆，右为 USB-C，后壳向下收进。",
+      "metrics": [],
+      "uncertainty": "端口与沉槽按规格图比例定位。"
+    },
+    "model/left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/evidence/kbdp00.jpeg",
+      "proof": "sideL-beauty.png",
+      "expected": "侧视上壳圆润，下壳内收，脚垫与桌面共面",
+      "observed": "Esc 侧弧和前沿相接，两枚脚垫底端齐平。",
+      "metrics": [],
+      "uncertainty": "参考照片存在透视，曲线半径未实测。"
+    },
+    "model/right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/evidence/ref01.png",
+      "proof": "sideR-beauty.png",
+      "expected": "侧面无多余开孔，底壳自然过渡到前檐",
+      "observed": "同宽对照下外轮廓接近，模型的后排键帽投影略高，前脚可见。",
+      "metrics": [],
+      "uncertainty": "按其他颜色同型号侧面比形，帽高取库内 Cherry 轮廓。"
+    },
+    "model/front-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/04.png",
+      "proof": "sw-beauty.png",
+      "expected": "检查 front-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "Ctrl 和 Super 之间的缝隙延伸到前框内缘，角部未见断口。",
+      "metrics": [],
+      "uncertainty": "圆角来自正投影描线。"
+    },
+    "model/front-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/61.png",
+      "proof": "se-beauty.png",
+      "expected": "检查 front-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "星芒键外侧和右侧外框之间仍有侧梁，前角无跳阶。",
+      "metrics": [],
+      "uncertainty": "角部斜视细节借用异色图核实。"
+    },
+    "model/rear-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/60.png",
+      "proof": "nw-beauty.png",
+      "expected": "检查 rear-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "Esc 与左窗之间留有实心框筋，侧圆弧延伸到后脸。",
+      "metrics": [],
+      "uncertainty": "外缘圆角和最高点高度为估值。"
+    },
+    "model/rear-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/s08.png",
+      "proof": "ne-beauty.png",
+      "expected": "检查 rear-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "从右后看没有在 Delete 侧壁开 USB，接口在另一侧后肩。",
+      "metrics": [],
+      "uncertainty": "无同色近距离正后斜照片。"
+    },
+    "model/keybed": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "fit",
+      "source": "../../originals/official/s08.png",
+      "proof": "keybed-beauty.png",
+      "expected": "80 键，底行右 Alt + Fn，方向区避开灯键",
+      "observed": "80 个常规轴位。右 Alt 后是 Fn，方向区另设独立按键，灯键不占普通轴位。",
+      "metrics": [],
+      "uncertainty": "轴体与卫星轴基于外观示意，内部电气结构没有测绘。"
+    },
+    "model/export": {
+      "hint": "回读交付几何，核对包络、分件、配合及导出异常",
+      "state": "pass",
+      "source": "../model/EVO75-Tyrian.step",
+      "proof": "assembly.json",
+      "expected": "STEP 回读实体完整，GLB 正向且材质、节点不缺失",
+      "observed": "STEP 回读为 50 个实体。GLB 回读 391 个网格实例。80 键编码、材质贴图、四脚同高和桌面倾角校验完成。",
+      "metrics": [
+        {
+          "file": "assembly.json",
+          "path": "stepIntersections",
+          "max": 0,
+          "unit": "pairs",
+          "basis": "50 件外观 CAD 相交体积大于 0.0001 立方毫米的对数"
+        },
+        {
+          "file": "assembly.json",
+          "path": "widthErrorMm",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "GLB 回读宽度与输入名义宽度的差异，仅检验单位换算"
+        },
+        {
+          "file": "assembly.json",
+          "path": "footSpreadMm",
+          "max": 0.002,
+          "unit": "mm",
+          "basis": "回读四个脚垫相对桌面的高度差，不计实际橡胶形变"
+        }
+      ]
+    },
+    "detail/starburst": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../originals/official/61.png",
+      "proof": "star-beauty.png",
+      "expected": "按钮、灯环及四角沉槽可区分，独立指示窗完整",
+      "observed": "四角短槽与中部环形透光圈分离，右侧三段小窗和 EVO 独立铭牌可见。",
+      "metrics": [],
+      "uncertainty": "外圈透镜细纹与灯内光学结构做了简化。"
+    },
+    "detail/light-guide": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../originals/official/60.png",
+      "proof": "guide-beauty.png",
+      "expected": "两块灯窗开孔数量一致且不与 F 键重叠",
+      "observed": "每侧三列十一排通孔，孔后有独立导光片，F1 边沿与盖板留有间距。",
+      "metrics": [],
+      "uncertainty": "孔数据顶图，导光片厚度、孔径按图拟合。"
+    },
+    "detail/weight": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../originals/evidence/s01.png",
+      "proof": "bottom-beauty.png",
+      "expected": "Evo75 标识方向正确，分隔线、点阵、四脚均存在",
+      "observed": "灰色镜面配重有内框、左右点阵、分隔线及右下字标。",
+      "metrics": [],
+      "uncertainty": "用表面纹理和粗糙度表达蚀刻，未实际切进 STEP。"
+    },
+    "detail/port": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../originals/official/13.jpg",
+      "proof": "port-beauty.png",
+      "expected": "两端圆弧、内腔、接口舌片及圆形拨杆可辨认",
+      "observed": "圆角沉台包围拨杆和 USB-C，舌片与端子在接口内侧。",
+      "metrics": [],
+      "uncertainty": "槽深和端子为外观估计。"
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "iterations/03/typing-beauty.png",
+      "proof": "typing-beauty.png",
+      "expected": "打字机位和焦距不漂移",
+      "observed": "同 1140 × 550 画幅，前后边缘及 Esc 和控制键位置保持，打字视角使用透视相机。",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../originals/official/04.png",
+      "proof": "../../../../../../EVO75-Tyrian-Compare.png",
+      "expected": "保留浅紫与梅紫分色，阳极铝与镜面区别清楚",
+      "observed": "上壳紫色比参考顶图暗。配重右侧反光与留白对照清楚，键帽双色及粉色 Enter 可辨。",
+      "metrics": [],
+      "uncertainty": "颜色来自产品图，铝件光泽、砂纹和反射随照明变化。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "fit",
+      "source": "../../originals/evidence/ref01.png",
+      "proof": "sideR-beauty.png",
+      "expected": "检查未用于拟合的斜面和侧面，避免高光截断",
+      "observed": "右侧轮廓与异色侧图比较，过渡下收，侧面大块高光无硬截线。",
+      "metrics": [],
+      "uncertainty": "只对比形状及高光走向。"
+    }
+  }
+}

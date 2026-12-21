@@ -1,0 +1,42 @@
+{
+  "plan": "565d13d693009a3fabbd874415094e29258d0365f15e6668e462d84e26035b65",
+  "files": {
+    "../../originals/official/s08.png": "afec808faa15c5d6ef65f30647cebbad0ec4037c7016c9a384565074ed083b7e",
+    "fields.png": "8e758e76356f86c6e447e9ae039a828cc2233cce95a27c5cb97f2aa2814d4922",
+    "../../originals/evidence/s02.jpeg": "17dbdc161d1aebb6401aa1f9c622e5c9ad9c7942b919bed6d41a0fca3c067fab",
+    "../../originals/official/04.png": "6616fb2830ac4744377780a275b97befa5e8fc7536d1a9990d1fe40359a53f77",
+    "edges.png": "f18ba91270cf8ea5f90fbec93c622748a266e67596a1961b15001737a718172b",
+    "../../originals/evidence/ref04.png": "f2bdd6f73daadee9c34a2944599c44756f9a109758b95072c4569a7e1f430ba1",
+    "../../originals/evidence/kbdp00.jpeg": "22f1c4afea7b476f4793fac5d84371c0bbfe291d2fd8e3961754c851f65dc4f3",
+    "../../originals/evidence/ref01.png": "3db3375c07dad338cdc7270efdabd1d5b4b2e2f36a25efc7e7f85c6fa251133c",
+    "corners.png": "ded1a30d0fc4c4ff74a2a782d8bb1c1b2570c7454e7d77de45ed730c4f31e524",
+    "../../originals/official/61.png": "89dc6e2e132ebcd38a69db74a31e5baf6ebfc1009ca3d3d6d392c07a36a59238",
+    "../../originals/official/60.png": "b0a18af85bcdcb4571f3d526e64b5048f75a3478a45004309fcfbef3324d391a",
+    "top-beauty.png": "d5938bae99f91624d2a05a81c16ac027a32dfd91119d89c7927f68a963a99fc4",
+    "bottom-beauty.png": "0da4158e3989bbd198459202226ecee398a5b63dd09a94e9cbed568d9c2f564a",
+    "south-beauty.png": "3f352972a9e2c6e1b5bbf17499d90a809b8d8e25cc25ba23d9596109718f9049",
+    "north-beauty.png": "4d2020f78931f1b7af49738b588fbea5e9b16d018494aff77d1fc47f5f157374",
+    "sideL-beauty.png": "4a7627f3dfa24eb30e61da103e89a14e03a4b33dc588723443b936b909855214",
+    "sideR-beauty.png": "25ef12549f345ebd61460ad38c766689cdae726fd5637ac775bcaa2890eebd87",
+    "sw-beauty.png": "ea8817812c99475a029ad589baaea73a6e083cee516c697b4de2973f536e7f84",
+    "se-beauty.png": "4d677b7427ea2896ca5afb8b13625f024bf82b6ffd1f26874273c3877dec2c92",
+    "nw-beauty.png": "9ddb5a9cedeeb847189c1834323d561b21352fe7d1b198263b90002388d6e506",
+    "ne-beauty.png": "94083ed770cc6bbe16f4fe8e96bd22b9ea76ef3713bf3749158c9e7522d78aea",
+    "keybed-beauty.png": "97b3e22952cb950287d62683a89ae54ca19425e3c914222622fcb175ba4f9558",
+    "../model/EVO75-Tyrian.step": "9293b196eefe784ec1e45ebe24220e036e15885aacce58da0b1384a7cdc2bd21",
+    "assembly.json": "e360e308fc22069f71c24ebb186377a2dd32637d144b78c55706f1d83020b2bd",
+    "star-beauty.png": "61995e15bb3749f1efab1eca58dd107a7c6f9d2b95b3c1d81e579d103b5b428e",
+    "guide-beauty.png": "24db91f9984e7b45d5e73c567af879bdccaf47abaa18d1d9d7e8c2ded690fccb",
+    "../../originals/evidence/s01.png": "89bde7fd1cb1a6573862f4e34ee1fa17d050691604899a79bbbaea767c990e7b",
+    "../../originals/official/13.jpg": "29f52b9ebaed10dbdb024631719abfcc6034374628a3fa5ee755a14345534d26",
+    "port-beauty.png": "77618d243b2f881d7a5a193689ac7c389fd1882dfa14ddf783b574b01bd3d5fc",
+    "iterations/03/typing-beauty.png": "23688ccc1232d7b9e53d1085a7c4a33635a68a7c1d62c78b77297a1a06da84d6",
+    "typing-beauty.png": "489604c103ad06a2a35f4dffb90e5d646b947963221f1f60458623b58d634fa7",
+    "../../../../../../EVO75-Tyrian-Compare.png": "d81f731c0965d97ddd3b682f371fba56d06e5af3a7be1ba5a8a5f47cb64bafc6"
+  },
+  "metrics": {
+    "model/export/stepIntersections": 0,
+    "model/export/widthErrorMm": 6.1035156022626325e-06,
+    "model/export/footSpreadMm": 0.0
+  }
+}

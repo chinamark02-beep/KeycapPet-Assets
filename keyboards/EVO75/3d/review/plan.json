@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "scope": [
+    "drawing",
+    "model",
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "starburst",
+    "light-guide",
+    "weight",
+    "port"
+  ],
+  "checks": {
+    "drawing/top": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "F 三分组、左右灯窗和 Delete 开口相互独立，边框不吞掉转角",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/bottom": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "镜面灰配重与磨砂壳体分离，字标正读，四脚齐平",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/front": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "前脸连续，外壳只出现一条窄亮边",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/rear": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "USB-C 和拨杆共槽，后视时接口在右",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "侧视上壳圆润，下壳内收，脚垫与桌面共面",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "侧面无多余开孔，底壳自然过渡到前檐",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/front-left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 front-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/front-right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 front-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/rear-left": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 rear-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/rear-right": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 rear-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "drawing/keybed": {
+      "hint": "原片叠线、独立锚点、窄双线、分色边界与可见内部",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "80 键，底行右 Alt + Fn，方向区避开灯键",
+      "observed": "",
+      "metrics": []
+    },
+    "model/top": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "F 三分组、左右灯窗和 Delete 开口相互独立，边框不吞掉转角",
+      "observed": "",
+      "metrics": []
+    },
+    "model/bottom": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "镜面灰配重与磨砂壳体分离，字标正读，四脚齐平",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "前脸连续，外壳只出现一条窄亮边",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "USB-C 和拨杆共槽，后视时接口在右",
+      "observed": "",
+      "metrics": []
+    },
+    "model/left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "侧视上壳圆润，下壳内收，脚垫与桌面共面",
+      "observed": "",
+      "metrics": []
+    },
+    "model/right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "侧面无多余开孔，底壳自然过渡到前檐",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 front-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "model/front-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 front-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear-left": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 rear-left 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "model/rear-right": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查 rear-right 顶沿和下壳圆角连续性，避免接缝台阶和穿插",
+      "observed": "",
+      "metrics": []
+    },
+    "model/keybed": {
+      "hint": "实拍与模型反绘对照，另查异角度、转面和遮挡",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "80 键，底行右 Alt + Fn，方向区避开灯键",
+      "observed": "",
+      "metrics": []
+    },
+    "model/export": {
+      "hint": "回读交付几何，核对包络、分件、配合及导出异常",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "STEP 回读实体完整，GLB 正向且材质、节点不缺失",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/starburst": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "按钮、灯环及四角沉槽可区分，独立指示窗完整",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/light-guide": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "两块灯窗开孔数量一致且不与 F 键重叠",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/weight": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "Evo75 标识方向正确，分隔线、点阵、四脚均存在",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/port": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "两端圆弧、内腔、接口舌片及圆形拨杆可辨认",
+      "observed": "",
+      "metrics": []
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "打字机位和焦距不漂移",
+      "observed": "",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "保留浅紫与梅紫分色，阳极铝与镜面区别清楚",
+      "observed": "",
+      "metrics": []
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "检查未用于拟合的斜面和侧面，避免高光截断",
+      "observed": "",
+      "metrics": []
+    }
+  }
+}

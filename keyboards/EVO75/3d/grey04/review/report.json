@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "frame",
+    "base",
+    "keyset"
+  ],
+  "checks": {
+    "detail/frame": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Basalt-04/EVO75-Section6-front.png",
+      "expected": "上框在顶图与斜图中维持略冷的中性灰，普通漫反射与高光分开核对，避免蓝青和局部暗斑",
+      "observed": "三组中间调蓝红差由 19、16、20 改为 5、5、8。保留细亮边和左右渐暗的侧壁。",
+      "metrics": [
+        {
+          "file": "cast.json",
+          "path": "after",
+          "unit": "sRGB 8 位级",
+          "max": 5,
+          "basis": "同明度区域的蓝红差偏离参考值上限，用于拦截上一版青偏色",
+          "old": "before",
+          "replay": true
+        }
+      ],
+      "uncertainty": "机位不同，参考点仅匹配相近明度，不能推断原厂色号。"
+    },
+    "detail/base": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Basalt-04/EVO75-Section6-rear.png",
+      "expected": "核对底足附近下壳与后部弧面，保持金属曲面的明度层次与原厂灰度",
+      "observed": "底壳腰线的亮边与上框亮度分开，镜面保留黑白反光及 Evo75 字样。",
+      "metrics": [],
+      "uncertainty": "壳体曲率和镜面粗糙度根据多角度外观拟合。"
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../../../../keycaps/TUT-Section6/kit.json",
+      "proof": "../../../../../../../EVO75-Basalt-04/EVO75-compare.png",
+      "expected": "三个配列的印刷与材质不漂移，保留红色装饰件",
+      "observed": "对空六课 29 颗白、29 颗青、22 颗深灰。原配和主题版本各 80 颗，红色点阵与右下按钮均保留。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Basalt.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        },
+        {
+          "file": "assembly-check.json",
+          "path": "Insignia.mismatchedCaps",
+          "unit": "键",
+          "max": 0,
+          "basis": "GLB 每个印花与来源的颜色像素比对，空格比对底色"
+        }
+      ]
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "../../../../../../../EVO75-Grey/EVO75-Section6-front.png",
+      "proof": "../../../../../../../EVO75-Basalt-04/Before-After.jpg",
+      "expected": "原版与候选版机位、角度、键帽位置与灯位锁定，记额外补光",
+      "observed": "校验相机不变，外壳、轴体与键帽 391 个网格位置和几何未改。增加前方渐变反光板并降低桌面反射。",
+      "metrics": [
+        {
+          "file": "assembly-check.json",
+          "path": "Section6.changedGeometryOrPosition",
+          "unit": "个",
+          "max": 0,
+          "basis": "调色版不可变更实体和键帽位置"
+        }
+      ]
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../../originals/basalt/qwertykeys.png",
+      "proof": "../../../../../../../EVO75-Basalt-04/EVO75-Section6-typing.png",
+      "expected": "打字、前斜和后下机位分别检验中间调与暗部，保留清晰的倒角亮线，不能整体去色",
+      "observed": "灰色前梁有明暗过渡，约束在外壳上的补光不影响原版红色金属，打字机位未检出通道为 255 的像素。",
+      "metrics": [],
+      "uncertainty": "桌面和光源为棚拍模拟。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "fit",
+      "source": "../../../originals/basalt/port.jpeg",
+      "proof": "../../../../../../../EVO75-Basalt-04/EVO75-Section6-port.png",
+      "expected": "同色后部实拍作独立参考，反查后面板和不参与调色的点阵近景",
+      "observed": "从底部斜看红色滑钮的反光与 USB 开口均可辨，点阵近景独立检查了各孔。",
+      "metrics": [],
+      "uncertainty": "侧后参考环境偏冷，未用该实拍做白平衡基准。"
+    }
+  }
+}

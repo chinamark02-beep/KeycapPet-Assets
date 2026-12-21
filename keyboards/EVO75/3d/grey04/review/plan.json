@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "scope": [
+    "material"
+  ],
+  "views": [],
+  "parts": [
+    "frame",
+    "base",
+    "keyset"
+  ],
+  "checks": {
+    "detail/frame": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "上框在顶图与斜图中维持略冷的中性灰，普通漫反射与高光分开核对，避免蓝青和局部暗斑",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/base": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "核对底足附近下壳与后部弧面，保持金属曲面的明度层次与原厂灰度",
+      "observed": "",
+      "metrics": []
+    },
+    "detail/keyset": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "三个配列的印刷与材质不漂移，保留红色装饰件",
+      "observed": "",
+      "metrics": []
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "原版与候选版机位、角度、键帽位置与灯位锁定，记额外补光",
+      "observed": "",
+      "metrics": []
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "打字、前斜和后下机位分别检验中间调与暗部，保留清晰的倒角亮线，不能整体去色",
+      "observed": "",
+      "metrics": []
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "todo",
+      "source": "",
+      "proof": "",
+      "expected": "同色后部实拍作独立参考，反查后面板和不参与调色的点阵近景",
+      "observed": "",
+      "metrics": []
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Basalt": {
+    "usedCaps": 80,
+    "remaps": {},
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      231.0,
+      223.0,
+      222.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "53af4e492e71355b82979247d777ff5e835cd3c7c9b615d45ddbf1559e5d2309",
+    "capColours": {
+      "ash": 56,
+      "coal": 23,
+      "signal": 1
+    },
+    "mismatchedCaps": 0
+  },
+  "Section6": {
+    "usedCaps": 80,
+    "remaps": {
+      "Delete": "Delete4",
+      "PageUp": "PgUp3",
+      "PageDown": "PgDn2",
+      "ShiftRight": "AltShift2"
+    },
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      228.0,
+      222.0,
+      220.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "5a071d7a9d86f227407b091077b803c06e2c9342544e6f23fbc0d9caf58e5492",
+    "capColours": {
+      "bone": 29,
+      "graphite": 22,
+      "teal": 29
+    },
+    "mismatchedCaps": 0
+  },
+  "Insignia": {
+    "usedCaps": 80,
+    "remaps": {
+      "Escape": "Six",
+      "Delete": "Delete4",
+      "PageUp": "PgUp3",
+      "CapsLock": "AgencyBar",
+      "Enter": "Agency",
+      "PageDown": "PgDn2",
+      "ShiftRight": "AltShift2"
+    },
+    "changedGeometryOrPosition": 0,
+    "max99_9": [
+      228.0,
+      222.0,
+      220.0
+    ],
+    "pixelsWithClippedChannel": 0,
+    "sha256": "545f4a6f4957b30e7a44432bee1edad3c22ad3ba4543df0275b7854b7c2e2b8b",
+    "capColours": {
+      "bone": 29,
+      "graphite": 22,
+      "teal": 29
+    },
+    "mismatchedCaps": 0
+  },
+  "cameras": "e621c17ead03ffeb6158d3b6902604d43fc268288a599ffcf5e92eec63a2c669"
+}
