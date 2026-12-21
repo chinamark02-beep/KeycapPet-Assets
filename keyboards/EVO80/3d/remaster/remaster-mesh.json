@@ -1,0 +1,68 @@
+{
+  "variant": "remaster",
+  "bounds": {
+    "isBox3": true,
+    "min": {
+      "x": -178.5,
+      "y": 0,
+      "z": -68.19999694824219
+    },
+    "max": {
+      "x": 178.5,
+      "y": 34.389122009277344,
+      "z": 68.12512969970703
+    }
+  },
+  "dimensions": {
+    "x": 357,
+    "y": 34.389122009277344,
+    "z": 136.32512664794922
+  },
+  "meshCount": 137,
+  "triangles": 93839,
+  "invalidNormals": 0,
+  "invalidPositions": 0,
+  "reversed": 0,
+  "trianglesUnderThreshold": 0,
+  "unreferencedVertices": 0,
+  "nonfiniteMaps": 0,
+  "materials": [
+    "Scarlet | blasted flanks",
+    "Scarlet | lower gasket",
+    "Scarlet | rolled perimeter",
+    "Scarlet | satin upper deck",
+    "Scarlet | pocket wall",
+    "Plate | gunmetal",
+    "Socket | graphite",
+    "Champagne | anodized rim and web",
+    "Champagne | badge recess",
+    "Champagne | satin housing",
+    "Champagne | fine brushed indicator",
+    "Indicator | opal bar",
+    "Indicator | opal icon",
+    "Champagne | channel return",
+    "Socket | bright nickel",
+    "Socket | cavity",
+    "Copper | spray coated insert",
+    "Feet | charcoal silicone"
+  ],
+  "closedRimVertices": 548,
+  "maxJointMismatchMM": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "socketRimSeparationMM": 0,
+  "apertureAxes": [
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072,
+    6.999992776527072
+  ]
+}

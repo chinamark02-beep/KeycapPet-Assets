@@ -1,0 +1,51 @@
+{
+  "assemblies": [
+    {
+      "id": "evo80",
+      "name": "EVO80",
+      "menu": { "model": "EVO80", "color": "猩红", "keycaps": "机主混搭键帽" },
+      "combination": "owner-mix",
+      "keycaps": "EVO80-Owner-Mix",
+      "keyCount": 88,
+      "layout": "2d/runtime/owner-mix/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": [
+          "2d",
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "evo80-ancore-light",
+      "name": "EVO80 · 猩红 · 安可拉的灯",
+      "menu": { "model": "EVO80", "color": "猩红", "keycaps": "安可拉的灯" },
+      "combination": "ancore-light",
+      "keycaps": "Ancore-Light",
+      "keyCount": 88,
+      "layout": "3d/builds/ancore-light/layout.json",
+      "capabilities": {
+        "pawViews": ["typing", "left"],
+        "modes": ["3d"],
+        "views": ["top", "typing", "front", "left", "rear"],
+        "effects": ["tone", "color", "opacity"],
+        "lighting": ["off"]
+      }
+    }
+  ]
+}

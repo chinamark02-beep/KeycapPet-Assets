@@ -1,0 +1,34 @@
+{
+  "variant": "model",
+  "bounds": {
+    "isBox3": true,
+    "min": {
+      "x": -178.5,
+      "y": 0,
+      "z": -68.19999694824219
+    },
+    "max": {
+      "x": 178.5,
+      "y": 34.38142776489258,
+      "z": 68.11347198486328
+    }
+  },
+  "dimensions": {
+    "x": 357,
+    "y": 34.38142776489258,
+    "z": 136.31346893310547
+  },
+  "meshCount": 89,
+  "triangles": 56233,
+  "invalidNormals": 2,
+  "invalidPositions": 0,
+  "reversed": 0,
+  "trianglesUnderThreshold": 0,
+  "unreferencedVertices": 2,
+  "nonfiniteMaps": 0,
+  "materials": [
+    "",
+    "Scarlet · satin front return",
+    "Scarlet · fine blasted upper face"
+  ]
+}

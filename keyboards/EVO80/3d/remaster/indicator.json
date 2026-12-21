@@ -1,0 +1,124 @@
+{
+  "meshSamplesMM": [
+    9.229997253417949,
+    51.22000274658201,
+    42.40125427246092,
+    36.56795654296873
+  ],
+  "localAxisMM": 57.15,
+  "fittingMethod": "Orthogonal projection of landmark coordinates onto each image long axis. No metric claim.",
+  "images": {
+    "product-gallery/12.jpg @ width 900": {
+      "axis": [
+        [
+          145,
+          176
+        ],
+        [
+          653,
+          493
+        ]
+      ],
+      "landmarks": {
+        "light bar centre": [
+          208,
+          266
+        ],
+        "round owl icon centre": [
+          572,
+          502
+        ],
+        "left tip": [
+          483,
+          472
+        ],
+        "right tip": [
+          462,
+          400
+        ]
+      },
+      "fractions": {
+        "light bar centre": 0.16883,
+        "round owl icon centre": 0.8932,
+        "left tip": 0.74058,
+        "right tip": 0.64717
+      },
+      "residuals": {
+        "original-flat": {
+          "light bar centre": -0.0166,
+          "round owl icon centre": 0.01844,
+          "left tip": 0.08445,
+          "right tip": 0.0055
+        },
+        "first-pass": {
+          "light bar centre": -0.00732,
+          "round owl icon centre": 0.00899,
+          "left tip": 0.04682,
+          "right tip": -0.012
+        },
+        "adjusted": {
+          "light bar centre": -0.00732,
+          "round owl icon centre": 0.00304,
+          "left tip": 0.00135,
+          "right tip": -0.00731
+        }
+      }
+    },
+    "alexotos/evo80_3207-768x1024.jpg": {
+      "axis": [
+        [
+          222,
+          335
+        ],
+        [
+          639,
+          655
+        ]
+      ],
+      "landmarks": {
+        "light bar centre": [
+          262,
+          413
+        ],
+        "round owl icon centre": [
+          568,
+          651
+        ],
+        "left tip": [
+          485,
+          614
+        ],
+        "right tip": [
+          477,
+          555
+        ]
+      },
+      "fractions": {
+        "light bar centre": 0.15071,
+        "round owl icon centre": 0.88821,
+        "left tip": 0.72008,
+        "right tip": 0.63967
+      },
+      "residuals": {
+        "original-flat": {
+          "light bar centre": 0.00152,
+          "round owl icon centre": 0.02343,
+          "left tip": 0.10494,
+          "right tip": 0.01299
+        },
+        "first-pass": {
+          "light bar centre": 0.01079,
+          "round owl icon centre": 0.01398,
+          "left tip": 0.06732,
+          "right tip": -0.0045
+        },
+        "adjusted": {
+          "light bar centre": 0.01079,
+          "round owl icon centre": 0.00803,
+          "left tip": 0.02185,
+          "right tip": 0.00018
+        }
+      }
+    }
+  }
+}
