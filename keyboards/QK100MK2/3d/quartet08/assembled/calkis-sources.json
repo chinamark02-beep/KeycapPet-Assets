@@ -1,0 +1,29 @@
+{
+  "name": "QK100 Mk2 · 可尔必思",
+  "source": "pbtfans-calkis",
+  "kitSha256": "672a01f25f44a09102874f92bdfe2fcdee1eaa1c0454c476d4842f1b83c27a67",
+  "mapSha256": "a118aafa0484d93c7fc4c943692d7d0e4a3df8d6cf451a06cd019dcbc06c9266",
+  "palette": {
+    "milk": "#e5e3e1",
+    "navy": "#384990",
+    "soda": "#4897ce",
+    "berry": "#ac3c44"
+  },
+  "refs": {
+    "可尔必思 (1).png": "69905032b88bd433d09b4d84da15023fc564be2a02604218cb7a2dd250efcaff",
+    "可尔必思 (2).png": "1836389a9745831b628792caa1b18d4fce539e6ec7aa1e06d608fd528e23aff6"
+  },
+  "adapted": [],
+  "model": {
+    "model": "qk100mk2-calkis",
+    "keys": 100,
+    "geometries": 16,
+    "verifiedSourcePrints": 99,
+    "materials": 100,
+    "embeddedImages": 101,
+    "sections": {
+      "base": 100
+    }
+  },
+  "sha256": "65e3d4187d32aba05cb6e7e74970ddd8baab5b8df59202bb1a2286b45289e907"
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QK100 Mk2 · 飞鸟 × 可尔必思</title>
+<style>
+:root{color-scheme:light;--ink:#192a3c;--mute:#56697b;--blue:#005ca2;--line:#d3dce5}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.5 'Segoe UI','Microsoft YaHei',sans-serif;background:#f1f4f8}
+main{width:min(96%,1640px);margin:auto;padding:23px 6px}
+header,.tools,nav,.row,footer,.bar,.links,.dots{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,2vw,36px);letter-spacing:-.5px;line-height:1.28}h1 span{font-weight:400;color:var(--mute)}
+h2{font-size:18px;line-height:1.4}small{display:block;font:600 11px/1.4 Arial;letter-spacing:2.2px;color:var(--blue);margin-bottom:4px}
+button,a{color:var(--ink);font:inherit;cursor:pointer;outline-offset:3px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+button{border:0;background:none;padding:7px 13px;border-radius:7px;line-height:1.4}
+button:hover{background:#dbe7f3}button[aria-pressed=true],.primary{background:#19354f;color:#fff}
+.primary{display:inline-flex;align-items:center;gap:14px;border-radius:7px;padding:9px 16px;font-weight:600}.primary:hover{background:#29567e;text-decoration:none}
+.links{gap:18px}.links a:last-child{font-size:14px}
+.tools{margin:17px 0 14px;padding-top:14px;border-top:1px solid var(--line)}
+nav{gap:4px;justify-content:flex-start}.hint{color:var(--mute);font-size:13px}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:white;overflow:hidden;border-radius:10px;border:1px solid #dce3eb}
+.row{padding:12px 18px;justify-content:flex-start}.row span{color:var(--mute);font-size:13px}
+.dots{display:inline-flex;gap:4px;margin-left:auto}.dots b{display:block;background:var(--c);width:17px;height:17px;border:1px solid #13293c20;border-radius:50%}
+.row .shell{font-size:16px;font-weight:600;color:#405670}.row a{font-size:14px;margin-left:12px}
+.zoom{display:block;width:100%;height:auto;padding:0;cursor:zoom-in;border-radius:0}
+img{display:block;width:100%;height:auto;background:#dde5ef}
+footer{align-items:flex-start;color:var(--mute);font-size:14px;margin-top:16px;justify-content:flex-start;gap:9px}
+footer strong{color:var(--ink)}footer a{margin-left:auto}
+dialog{color:var(--ink);border:0;border-radius:14px;padding:0;width:min(97vw,2060px);overflow:hidden;max-height:96vh}
+dialog::backdrop{background:#0d1d32c7}dialog img{width:100%;max-height:calc(96vh - 135px);object-fit:contain}
+.bar{padding:10px 18px}.bar strong{font-size:17px}.bar a{font-size:14px}.bar div{display:flex;align-items:center;gap:6px}
+.bar button{background:#e7eff5}.bar button[aria-pressed=true]{background:#185886}.bar button:hover{background:#d3e3f4;color:var(--ink)}
+@media(max-width:940px){section{grid-template-columns:1fr}.hint{display:none}.tools{gap:5px;margin-top:12px}article{max-width:100%}.links{font-size:14px}}
+@media(max-width:555px){main{padding:15px 5px}.row{padding:9px;gap:5px}.row span{font-size:11px}h2{font-size:15px}button{padding:6px 8px;font-size:13px}.row a{font-size:13px;margin-left:4px}.dots b{width:12px;height:12px}.dots{gap:2px}footer{font-size:13px}.bar{padding:8px;gap:5px}.bar strong{font-size:14px}.bar div{gap:4px}.bar button{padding:5px 8px}dialog img{max-height:calc(96vh - 180px)}}
+.sheet .tools,.sheet .links,.sheet article a,.sheet footer a,.sheet small{display:none}
+.sheet main{padding:26px 2px 16px}.sheet header{margin-bottom:20px}.sheet h1{font-size:30px}.sheet header:after{content:attr(data-view);font-size:19px;color:#475d73;letter-spacing:.5px}
+.sheet .row{padding:14px 17px}.sheet h2{font-size:21px}.sheet .row span{font-size:20px}.sheet .dots b{width:20px;height:20px}.sheet footer{font-size:16px}
+</style>
+<main>
+<header data-view="打字视角   /   56°"><div><small>KEYCAPPET　 /　 QK100 MK2</small><h1>土酱飞鸟 · 可尔必思 <span> / QK100 Mk2</span></h1></div>
+<div class="links"><a href="QK100.html" class="primary">打开三维试装 ↗</a><a href="Compare.png" download>保存对照图</a></div></header>
+<div class="tools"><nav aria-label="机位"></nav><span class="hint">点击图片放大，可单独切换套件或键帽</span></div>
+<section></section>
+<footer><strong>装配说明</strong><span>同一机位、灯位和曝光，每套均为 100 键。飞鸟采用主配色，可尔必思加装同套深蓝数字区。</span><a href="QK100-Quartet-Models.zip" download>下载装机键帽 GLB ↘</a></footer>
+</main>
+<dialog aria-labelledby="zoomName">
+<div class="bar"><strong id="zoomName"></strong><div><button id="swap-case">切换套件</button><button id="swap-keys">切换键帽</button><button id="close">关闭 ✕</button></div></div>
+<img id="photo" alt="">
+<div class="bar"><div><button id="previous">← 上一款</button><button id="next">下一款 →</button></div><a id="full" target="_blank" rel="noopener">查看原图 ↗</a></div>
+</dialog>
+<script>
+const $=s=>document.querySelector(s)
+const kits=[
+ ['bird-silver','土酱飞鸟','阳极银',['#f6f1e7','#efe4d3','#94c6e4','#51a6e0']],
+ ['bird-blue','土酱飞鸟','海蓝',['#f6f1e7','#efe4d3','#94c6e4','#51a6e0']],
+ ['calkis-silver','可尔必思','阳极银',['#e5e3e1','#384990','#4897ce']],
+ ['calkis-blue','可尔必思','海蓝',['#e5e3e1','#384990','#4897ce']]
+]
+const shots=[['','打字'],['-Left','左前斜'],['-Front','右前斜'],['-Top','正俯视'],['-Alpha','字母区'],['-Detail','回车键'],['-Panel','导航与屏幕'],['-Pad','数字区']]
+const headings=['打字视角　 /　 56°','左前斜视　 /　 49°','右前斜视','正交俯视','字母区细节','回车键细节','导航与屏幕','数字区细节']
+const dialog=$('dialog')
+let angle=0,index=0
+const url=key=>'QK100-'+key+shots[angle][0]+'.png'
+function view(n){
+ angle=n
+ $('header').dataset.view=headings[n]
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',n===i))
+ document.querySelectorAll('article img').forEach((img,i)=>{
+   img.src=url(kits[i][0])
+   img.alt=kits[i][1]+' · '+kits[i][2]+' · '+shots[angle][1]
+ })
+}
+function zoom(i){
+ index=(i+kits.length)%kits.length
+ const key=kits[index][0],title=kits[index][1]+' · '+kits[index][2]
+ $('#photo').src=$('#full').href=url(key);$('#photo').alt=title
+ $('#zoomName').textContent=title+' · '+shots[angle][1]
+ $('#swap-case').textContent='换成'+kits[index^1][2]
+ $('#swap-keys').textContent='换成'+kits[index^2][1]
+ if(!dialog.open)dialog.showModal()
+}
+$('#next').onclick=()=>zoom(index+1)
+$('#previous').onclick=()=>zoom(index-1)
+$('#swap-case').onclick=()=>zoom(index^1)
+$('#swap-keys').onclick=()=>zoom(index^2)
+$('#close').onclick=()=>dialog.close()
+dialog.onkeydown=e=>{if(e.key==='ArrowRight')zoom(index+1);if(e.key==='ArrowLeft')zoom(index-1)}
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+shots.forEach(([suffix,label],i)=>{
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>view(i);$('nav').append(b)
+})
+kits.forEach(([slug,title,note,colors],i)=>{
+ const row=document.createElement('article')
+ row.innerHTML='<div class="row"><h2>'+title+'</h2><span class="shell">×　'+note+'</span><div class="dots">'+colors.map(c=>'<b style="--c:'+c+'"></b>').join('')+'</div><a href="QK100.html#'+slug+'">试敲 ↗</a></div><button class="zoom"><img alt=""></button>'
+ row.querySelector('button').onclick=()=>zoom(i)
+ $('section').append(row)
+})
+view(0)
+</script></html>

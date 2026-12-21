@@ -1,0 +1,295 @@
+{
+  "pairs": [
+    [
+      "Backspace",
+      "Delete"
+    ],
+    [
+      "Backslash",
+      "PageUp"
+    ],
+    [
+      "Enter",
+      "PageDown"
+    ],
+    [
+      "ShiftRight",
+      "ArrowUp"
+    ],
+    [
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    [
+      "ArrowDown",
+      "ArrowRight"
+    ],
+    [
+      "KeyA",
+      "KeyS"
+    ],
+    [
+      "Fn",
+      "ArrowLeft"
+    ]
+  ],
+  "variants": {
+    "old": {
+      "gaps": [
+        3.169,
+        3.169,
+        3.16895,
+        3.16895,
+        0.95,
+        0.95,
+        0.95,
+        12.694
+      ],
+      "extra": 2.2190000000000003,
+      "fnError": 2.219000000000001,
+      "arrowError": 0.0
+    },
+    "new": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "blue": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "pink": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "ancore": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "section6": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "designer": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "admin": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "base": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    },
+    "rally": {
+      "gaps": [
+        0.95,
+        0.95,
+        0.94995,
+        0.94995,
+        0.95,
+        0.95,
+        0.95,
+        10.475
+      ],
+      "extra": 4.999999999999449e-05,
+      "fnError": 0.0,
+      "arrowError": 0.0
+    }
+  },
+  "colError": 0.0,
+  "minClearance": 0.5469,
+  "profileToWindow": {
+    "Escape": 0.76,
+    "F1": 0.76,
+    "F2": 0.76,
+    "F3": 0.76,
+    "F4": 0.76,
+    "F5": 0.76,
+    "F6": 0.76,
+    "F7": 0.76,
+    "F8": 0.76,
+    "F9": 0.76,
+    "F10": 0.76,
+    "F11": 0.76,
+    "F12": 0.76,
+    "Home": 0.76,
+    "End": 0.76,
+    "PrintScreen": 0.7519,
+    "Backquote": 0.7564,
+    "Digit1": 0.79,
+    "Digit2": 0.79,
+    "Digit3": 0.79,
+    "Digit4": 0.79,
+    "Digit5": 0.79,
+    "Digit6": 0.79,
+    "Digit7": 0.79,
+    "Digit8": 0.79,
+    "Digit9": 0.79,
+    "Digit0": 0.79,
+    "Minus": 0.79,
+    "Equal": 0.79,
+    "Backspace": 0.79,
+    "Delete": 0.5469,
+    "NumLock": 0.7754,
+    "NumpadDivide": 0.79,
+    "NumpadMultiply": 0.79,
+    "NumpadSubtract": 0.7664,
+    "Tab": 0.841,
+    "KeyQ": 19.84,
+    "KeyW": 19.84,
+    "KeyE": 19.84,
+    "KeyR": 19.84,
+    "KeyT": 19.84,
+    "KeyY": 19.84,
+    "KeyU": 19.84,
+    "KeyI": 19.84,
+    "KeyO": 19.84,
+    "KeyP": 19.84,
+    "BracketLeft": 19.84,
+    "BracketRight": 19.84,
+    "Backslash": 19.63,
+    "PageUp": 0.58,
+    "Numpad7": 0.88,
+    "Numpad8": 19.84,
+    "Numpad9": 19.84,
+    "NumpadAdd": 0.86,
+    "CapsLock": 0.841,
+    "KeyA": 34.1785,
+    "KeyS": 38.89,
+    "KeyD": 38.89,
+    "KeyF": 38.89,
+    "KeyG": 38.89,
+    "KeyH": 38.89,
+    "KeyJ": 38.89,
+    "KeyK": 38.89,
+    "KeyL": 38.89,
+    "Semicolon": 38.89,
+    "Quote": 25.7009,
+    "Enter": 19.63,
+    "PageDown": 0.58,
+    "Numpad4": 0.88,
+    "Numpad5": 19.93,
+    "Numpad6": 19.91,
+    "ShiftLeft": 0.841,
+    "KeyZ": 19.88,
+    "KeyX": 19.88,
+    "KeyC": 19.88,
+    "KeyV": 19.88,
+    "KeyB": 19.88,
+    "KeyN": 19.88,
+    "KeyM": 19.88,
+    "Comma": 19.88,
+    "Period": 19.88,
+    "Slash": 19.88,
+    "ShiftRight": 1.29,
+    "ArrowUp": 0.58,
+    "Numpad1": 0.88,
+    "Numpad2": 19.88,
+    "Numpad3": 19.88,
+    "NumpadEnter": 0.8,
+    "ControlLeft": 0.7879,
+    "MetaLeft": 0.83,
+    "AltLeft": 0.83,
+    "Space": 0.83,
+    "AltRight": 0.83,
+    "MetaRight": 0.83,
+    "Fn": 0.754,
+    "ArrowLeft": 0.83,
+    "ArrowDown": 0.83,
+    "ArrowRight": 0.6269,
+    "Numpad0": 0.8111,
+    "NumpadDecimal": 0.83
+  },
+  "oldPanelRMS": 15.57,
+  "panelRMS": 3.18,
+  "stepOverlaps": 0
+}

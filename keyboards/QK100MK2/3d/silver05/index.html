@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>亮银材质对照 · QK100 MK2</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f5f6f7;color:#19212b;margin:0;font:15px/1.5 "Microsoft YaHei",sans-serif}
+main{margin:auto;width:min(94vw,1800px);padding:3.7vh 0 2vh}
+header,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between}
+h1{margin:0;font-size:clamp(21px,2vw,36px);letter-spacing:-.5px}
+h1 small{display:block;color:#626e7c;font:600 12px/1.8 Arial;letter-spacing:2px}
+a{color:#344e66;text-decoration:none;font-weight:bold;font-size:14px}
+header a:first-child{margin-right:18px}
+a:hover{text-decoration:underline}
+nav{margin:22px 0 14px;gap:6px}
+button{background:transparent;border:1px solid #c7ccd0;border-radius:20px;color:#34404b;cursor:pointer;font:inherit;padding:6px 16px}
+button[aria-pressed="true"]{background:#223240;color:#fff;border-color:#223240}
+button:hover{border-color:#394956}
+#viewer{position:relative;background:#c9cdd1;border-radius:14px;overflow:hidden;height:clamp(320px,Min(66vh,44vw),925px);--x:50%;cursor:ew-resize;touch-action:pan-y;user-select:none}
+#viewer:focus-within{outline:3px solid #48738e;outline-offset:2px}
+img,input,#after{position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:contain;pointer-events:none}
+#after{clip-path:inset(0 0 0 var(--x))}
+#bar{position:absolute;background:white;width:2px;box-shadow:0 0 6px #0004;left:var(--x);inset-block:0;transform:translateX(-1px)}
+#bar:after{content:'‹  ›';background:white;position:absolute;left:50%;transform:translate(-50%,-50%);top:50%;width:38px;font:24px/38px Arial;text-align:center;border-radius:50%;box-shadow:0 2px 7px #0003}
+input{opacity:0}
+.tag{position:absolute;top:16px;border-radius:7px;background:#212c37df;color:white;font-size:13px;padding:5px 13px}
+#old{left:16px}#now{right:16px}
+footer{font-size:14px;padding:14px 0;color:#536171}
+footer span{margin-right:auto}footer button{background:white;padding:5px 14px}
+@media(max-width:680px){nav{margin-top:14px}button{font-size:13px;padding:5px 11px}#viewer{height:55vw;min-height:230px}footer span{width:100%}}
+</style>
+<main>
+<header><h1><small>KEYCAPPET &nbsp; / &nbsp; QK100 MK2</small>阳极亮银 · 同机位对比</h1>
+<div><a href="../QK100Mk2-Silver-TUT-Compare.html">土酱试装 ↗</a><a href="../QK100Mk2-Studio.html#stock-silver">打开三维模型 ↗</a></div></header>
+<nav aria-label="机位"></nav>
+<section id="viewer"><img id="before" alt="调整前"><img id="after" alt="阳极亮银"><div id="bar"></div>
+<span class="tag" id="old">调整前</span><span class="tag" id="now">调整后</span>
+<input aria-label="原版显示比例" type="range" min="0" max="100" value="50"></section>
+<footer><span>左右拖动分界线，或用方向键微调。</span>
+<button data-p="100">只看原版</button><button data-p="50">居中对比</button><button data-p="0">只看新版</button></footer>
+</main>
+<script>
+const el=q=>document.querySelector(q),view=el('#viewer'),range=el('input')
+let current=0
+function split(x){
+ range.value=Math.max(0,Math.min(100,Math.round(x)))
+ view.style.setProperty('--x',range.value+'%')
+ el('#old').hidden=+range.value<13
+ el('#now').hidden=+range.value>87
+ el('#bar').hidden=+range.value===0||+range.value===100
+}
+function move(e){const r=view.getBoundingClientRect();split((e.clientX-r.left)*100/r.width)}
+view.onpointerdown=e=>{if(e.button)return;e.preventDefault();range.focus({preventScroll:true});view.setPointerCapture(e.pointerId);move(e)}
+view.onpointermove=e=>{if(view.hasPointerCapture(e.pointerId))move(e)}
+range.oninput=()=>split(+range.value)
+document.querySelectorAll('footer button').forEach(b=>b.onclick=()=>split(+b.dataset.p))
+for(const [pose,label] of Object.entries({front:'前斜',edge:'右前角',full:'打字',detail:'屏幕窄框',top:'俯视',left:'左斜',rear:'背板',underside:'底壳'})){
+ const b=document.createElement('button'); b.textContent=label
+ b.onclick=async()=>{
+  const token=++current
+  const photos=await Promise.all(['base','final'].map(async s=>{const im=new Image();im.src='views/'+s+'/'+pose+'.png';await im.decode();return im.src}))
+  if(token!==current)return
+  el('#before').src=photos[0];el('#after').src=photos[1]
+  for(const bt of el('nav').children)bt.setAttribute('aria-pressed',bt===b)
+  view.dataset.pose=pose
+ }
+ el('nav').appendChild(b)
+}
+el('nav button').click()
+</script>
+</html>

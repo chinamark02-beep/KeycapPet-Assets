@@ -1,0 +1,31 @@
+{
+  "plan": "cddb4cb132ee317d8d02e7f05e321816beb27ba95263469514d80f99a073b251",
+  "files": {
+    "../../originals/official/34.png": "ab9d952af47bda98c860b240f0eef417f5942c1572258d3ee434c52e37c0ade6",
+    "top.png": "6cd537265a6315d578264db7dd2aead8f65cbd69887b3cd31ec4133887fa1c84",
+    "gap-check.json": "6525d4efb125b334627d200c9111d18b9bc7ab7b410ce942ff419a200b2eace8",
+    "../../originals/official/25.jpg": "20dc6a8c379a0086c774ceb35c34c703364dd133128f8a560d3680c220992e2c",
+    "side.png": "10068622570a980d101650e99b277aa1fbc7804b67e37fff91dfd7318122105a",
+    "../../originals/official/12.jpg": "1208eb6c2eb600e010bb4f32c7640917cbb3a59e825c6750755ae5eab1f95cd9",
+    "typing.png": "804a981d47f54cf8e98eed291f45bdd3aa6b95837c3e92f469ff059fa549eff2",
+    "../../originals/official/09.jpg": "23b326a30e05047416939c0e9369acb37f97c15af4236083638185f89d2089da",
+    "measure.json": "01f09ce8bfa30c63b6a48781564c07ba8c01eead9b3fe2e46d29eb9f7ab69078",
+    "../studio/anchors.json": "026ecfc4a2db03d9bd6762446f5048caa8e5b38603b733b9cd4b45af95d50e93"
+  },
+  "metrics": {
+    "local/adjacent/variants.new.fnError": 0.0,
+    "local/reverse/variants.new.arrowError": 0.0,
+    "detail/navigation/colError": 0.0,
+    "detail/capEdge/variants.new.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.blue.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.pink.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.ancore.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.base.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.rally.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.section6.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.admin.extra": 4.999999999999449e-05,
+    "detail/capEdge/variants.designer.extra": 4.999999999999449e-05,
+    "detail/frame/panelRMS": 3.18,
+    "detail/frame/stepOverlaps": 0
+  }
+}

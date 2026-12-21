@@ -1,0 +1,1068 @@
+{
+  "maxNativeVsWebglMAE": 0.2019,
+  "lightTranslation": {
+    "before": {
+      "KeyA": 204.8,
+      "KeyH": 231.6,
+      "Quote": 223.6,
+      "Numpad6": 208
+    },
+    "after": {
+      "KeyA": 188.8,
+      "KeyH": 192.7,
+      "Quote": 212.8,
+      "Numpad6": 230.6
+    },
+    "restored": {
+      "KeyA": 204.8,
+      "KeyH": 231.6,
+      "Quote": 223.6,
+      "Numpad6": 208
+    }
+  },
+  "views": {
+    "stock-pink-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1081,
+      "changedPixels": 52590
+    },
+    "stock-pink-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0899,
+      "changedPixels": 51901,
+      "blankCrownLuma": {
+        "KeyA": 204.8,
+        "KeyF": 227.6,
+        "KeyH": 231.6,
+        "KeyL": 228.8,
+        "Quote": 223.6,
+        "Numpad4": 212.0,
+        "Numpad6": 208.0
+      }
+    },
+    "stock-pink-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1974,
+      "changedPixels": 36861
+    },
+    "stock-pink-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0744,
+      "changedPixels": 53176
+    },
+    "stock-pink-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0117,
+      "changedPixels": 669
+    },
+    "ancore-light-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1086,
+      "changedPixels": 52590
+    },
+    "ancore-light-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0897,
+      "changedPixels": 51897
+    },
+    "ancore-light-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1973,
+      "changedPixels": 36844
+    },
+    "ancore-light-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0738,
+      "changedPixels": 53161
+    },
+    "ancore-light-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0117,
+      "changedPixels": 669
+    },
+    "stock-blue-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.104,
+      "changedPixels": 52588
+    },
+    "stock-blue-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0886,
+      "changedPixels": 51902,
+      "blankCrownLuma": {
+        "KeyA": 204.2,
+        "KeyF": 225.9,
+        "KeyH": 229.7,
+        "KeyL": 227.9,
+        "Quote": 222.4,
+        "Numpad4": 212.2,
+        "Numpad6": 208.1
+      }
+    },
+    "stock-blue-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1833,
+      "changedPixels": 36868
+    },
+    "stock-blue-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0723,
+      "changedPixels": 53157
+    },
+    "stock-blue-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0126,
+      "changedPixels": 669
+    },
+    "stock-silver-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1075,
+      "changedPixels": 52580
+    },
+    "stock-silver-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0974,
+      "changedPixels": 51901,
+      "blankCrownLuma": {
+        "KeyA": 205.1,
+        "KeyF": 230.8,
+        "KeyH": 234.9,
+        "KeyL": 232.1,
+        "Quote": 226.0,
+        "Numpad4": 213.4,
+        "Numpad6": 208.4
+      }
+    },
+    "stock-silver-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1998,
+      "changedPixels": 36814
+    },
+    "stock-silver-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0766,
+      "changedPixels": 53105
+    },
+    "stock-silver-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0161,
+      "changedPixels": 669
+    },
+    "silver-supernova-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1115,
+      "changedPixels": 52579
+    },
+    "silver-supernova-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0998,
+      "changedPixels": 51969
+    },
+    "silver-supernova-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.2012,
+      "changedPixels": 36805
+    },
+    "silver-supernova-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0815,
+      "changedPixels": 53030
+    },
+    "silver-supernova-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0161,
+      "changedPixels": 630
+    },
+    "silver-skyline-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1113,
+      "changedPixels": 52579
+    },
+    "silver-skyline-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1001,
+      "changedPixels": 51968
+    },
+    "silver-skyline-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.2019,
+      "changedPixels": 36804
+    },
+    "silver-skyline-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.083,
+      "changedPixels": 53034
+    },
+    "silver-skyline-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0161,
+      "changedPixels": 630
+    }
+  },
+  "comparison": {
+    "stock-pink-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 219.8,
+          "KeyF": 236.8,
+          "KeyH": 240.6,
+          "KeyL": 239.6,
+          "Quote": 235.8,
+          "Numpad4": 224.0,
+          "Numpad6": 218.9
+        },
+        "over248": 0.229,
+        "p99": 242.41,
+        "median": 173.6
+      },
+      "new": {
+        "row": {
+          "KeyA": 204.8,
+          "KeyF": 227.6,
+          "KeyH": 231.6,
+          "KeyL": 228.8,
+          "Quote": 223.6,
+          "Numpad4": 212.0,
+          "Numpad6": 208.0
+        },
+        "over248": 0.228,
+        "p99": 237.56,
+        "median": 165.1
+      }
+    },
+    "stock-pink-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 221.0,
+          "KeyF": 237.6,
+          "KeyH": 240.6,
+          "KeyL": 239.8,
+          "Quote": 236.8,
+          "Numpad4": 228.3,
+          "Numpad6": 225.0
+        },
+        "over248": 0.233,
+        "p99": 241.91,
+        "median": 174.0
+      },
+      "new": {
+        "row": {
+          "KeyA": 206.8,
+          "KeyF": 227.8,
+          "KeyH": 231.6,
+          "KeyL": 229.6,
+          "Quote": 224.8,
+          "Numpad4": 215.8,
+          "Numpad6": 213.0
+        },
+        "over248": 0.227,
+        "p99": 236.7,
+        "median": 167.4
+      }
+    },
+    "stock-pink-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 220.8,
+          "KeyF": 237.4,
+          "KeyH": 241.7,
+          "KeyL": 240.7,
+          "Quote": 238.4,
+          "Numpad4": 221.8,
+          "Numpad6": 213.7
+        },
+        "over248": 0.195,
+        "p99": 242.7,
+        "median": 130.5
+      },
+      "new": {
+        "row": {
+          "KeyA": 206.6,
+          "KeyF": 228.4,
+          "KeyH": 233.5,
+          "KeyL": 231.4,
+          "Quote": 225.6,
+          "Numpad4": 212.6,
+          "Numpad6": 205.8
+        },
+        "over248": 0.195,
+        "p99": 237.48,
+        "median": 124.5
+      }
+    },
+    "stock-pink-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 223.0,
+          "KeyF": 238.6,
+          "KeyH": 240.6,
+          "KeyL": 238.8,
+          "Quote": 235.8,
+          "Numpad4": 223.9,
+          "Numpad6": 219.7
+        },
+        "over248": 0.185,
+        "p99": 242.62,
+        "median": 173.7
+      },
+      "new": {
+        "row": {
+          "KeyA": 208.8,
+          "KeyF": 229.6,
+          "KeyH": 232.6,
+          "KeyL": 228.6,
+          "Quote": 223.6,
+          "Numpad4": 210.7,
+          "Numpad6": 207.0
+        },
+        "over248": 0.184,
+        "p99": 237.56,
+        "median": 166.1
+      }
+    },
+    "stock-pink-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 226.9,
+        "median": 182.1
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 219.97,
+        "median": 180.6
+      }
+    },
+    "ancore-light-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 204.1,
+          "KeyF": 231.5,
+          "KeyH": 233.6,
+          "KeyL": 233.5,
+          "Quote": 227.5,
+          "Numpad4": 212.4,
+          "Numpad6": 204.4
+        },
+        "over248": 0.229,
+        "p99": 238.32,
+        "median": 124.0
+      },
+      "new": {
+        "row": {
+          "KeyA": 192.5,
+          "KeyF": 227.3,
+          "KeyH": 229.6,
+          "KeyL": 227.6,
+          "Quote": 212.4,
+          "Numpad4": 203.3,
+          "Numpad6": 197.2
+        },
+        "over248": 0.228,
+        "p99": 234.91,
+        "median": 118.6
+      }
+    },
+    "ancore-light-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 196.1,
+          "KeyF": 230.6,
+          "KeyH": 233.5,
+          "KeyL": 232.6,
+          "Quote": 228.5,
+          "Numpad4": 210.9,
+          "Numpad6": 211.4
+        },
+        "over248": 0.233,
+        "p99": 233.68,
+        "median": 128.7
+      },
+      "new": {
+        "row": {
+          "KeyA": 184.9,
+          "KeyF": 223.6,
+          "KeyH": 228.3,
+          "KeyL": 225.6,
+          "Quote": 216.3,
+          "Numpad4": 194.2,
+          "Numpad6": 194.2
+        },
+        "over248": 0.227,
+        "p99": 231.16,
+        "median": 121.9
+      }
+    },
+    "ancore-light-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 222.1,
+          "KeyF": 229.1,
+          "KeyH": 236.0,
+          "KeyL": 235.2,
+          "Quote": 234.2,
+          "Numpad4": 219.0,
+          "Numpad6": 199.0
+        },
+        "over248": 0.195,
+        "p99": 238.38,
+        "median": 116.2
+      },
+      "new": {
+        "row": {
+          "KeyA": 210.9,
+          "KeyF": 225.0,
+          "KeyH": 233.0,
+          "KeyL": 231.2,
+          "Quote": 225.2,
+          "Numpad4": 218.9,
+          "Numpad6": 208.8
+        },
+        "over248": 0.195,
+        "p99": 234.18,
+        "median": 111.0
+      }
+    },
+    "ancore-light-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 213.4,
+          "KeyF": 233.6,
+          "KeyH": 233.6,
+          "KeyL": 225.7,
+          "Quote": 217.4,
+          "Numpad4": 205.3,
+          "Numpad6": 202.0
+        },
+        "over248": 0.185,
+        "p99": 236.05,
+        "median": 122.6
+      },
+      "new": {
+        "row": {
+          "KeyA": 200.2,
+          "KeyF": 229.6,
+          "KeyH": 229.6,
+          "KeyL": 214.5,
+          "Quote": 205.1,
+          "Numpad4": 194.9,
+          "Numpad6": 191.8
+        },
+        "over248": 0.184,
+        "p99": 233.41,
+        "median": 117.6
+      }
+    },
+    "ancore-light-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 226.9,
+        "median": 182.2
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 219.97,
+        "median": 180.6
+      }
+    },
+    "stock-blue-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 218.1,
+          "KeyF": 234.9,
+          "KeyH": 237.7,
+          "KeyL": 237.7,
+          "Quote": 234.9,
+          "Numpad4": 224.0,
+          "Numpad6": 218.6
+        },
+        "over248": 0.229,
+        "p99": 239.52,
+        "median": 168.2
+      },
+      "new": {
+        "row": {
+          "KeyA": 204.2,
+          "KeyF": 225.9,
+          "KeyH": 229.7,
+          "KeyL": 227.9,
+          "Quote": 222.4,
+          "Numpad4": 212.2,
+          "Numpad6": 208.1
+        },
+        "over248": 0.228,
+        "p99": 234.81,
+        "median": 159.3
+      }
+    },
+    "stock-blue-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 220.1,
+          "KeyF": 235.7,
+          "KeyH": 237.9,
+          "KeyL": 237.7,
+          "Quote": 235.9,
+          "Numpad4": 228.0,
+          "Numpad6": 225.0
+        },
+        "over248": 0.233,
+        "p99": 239.74,
+        "median": 155.3
+      },
+      "new": {
+        "row": {
+          "KeyA": 206.2,
+          "KeyF": 226.9,
+          "KeyH": 229.9,
+          "KeyL": 227.9,
+          "Quote": 223.9,
+          "Numpad4": 215.2,
+          "Numpad6": 212.9
+        },
+        "over248": 0.227,
+        "p99": 234.81,
+        "median": 149.3
+      }
+    },
+    "stock-blue-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 220.0,
+          "KeyF": 234.9,
+          "KeyH": 238.9,
+          "KeyL": 237.9,
+          "Quote": 236.9,
+          "Numpad4": 221.2,
+          "Numpad6": 213.2
+        },
+        "over248": 0.195,
+        "p99": 239.81,
+        "median": 131.6
+      },
+      "new": {
+        "row": {
+          "KeyA": 206.2,
+          "KeyF": 226.2,
+          "KeyH": 231.7,
+          "KeyL": 228.9,
+          "Quote": 224.4,
+          "Numpad4": 212.2,
+          "Numpad6": 205.4
+        },
+        "over248": 0.195,
+        "p99": 235.81,
+        "median": 124.5
+      }
+    },
+    "stock-blue-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 222.1,
+          "KeyF": 236.9,
+          "KeyH": 238.7,
+          "KeyL": 236.9,
+          "Quote": 234.7,
+          "Numpad4": 223.2,
+          "Numpad6": 219.2
+        },
+        "over248": 0.185,
+        "p99": 239.74,
+        "median": 171.3
+      },
+      "new": {
+        "row": {
+          "KeyA": 208.2,
+          "KeyF": 227.9,
+          "KeyH": 230.7,
+          "KeyL": 226.9,
+          "Quote": 222.8,
+          "Numpad4": 210.2,
+          "Numpad6": 207.1
+        },
+        "over248": 0.184,
+        "p99": 235.21,
+        "median": 162.3
+      }
+    },
+    "stock-blue-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.024,
+        "p99": 228.87,
+        "median": 172.8
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 223.86,
+        "median": 172.0
+      }
+    },
+    "stock-silver-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 219.1,
+          "KeyF": 241.1,
+          "KeyH": 244.9,
+          "KeyL": 244.1,
+          "Quote": 240.8,
+          "Numpad4": 225.1,
+          "Numpad6": 219.1
+        },
+        "over248": 0.229,
+        "p99": 245.93,
+        "median": 159.2
+      },
+      "new": {
+        "row": {
+          "KeyA": 205.1,
+          "KeyF": 230.8,
+          "KeyH": 234.9,
+          "KeyL": 232.1,
+          "Quote": 226.0,
+          "Numpad4": 213.4,
+          "Numpad6": 208.4
+        },
+        "over248": 0.228,
+        "p99": 240.65,
+        "median": 152.4
+      }
+    },
+    "stock-silver-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 221.9,
+          "KeyF": 242.1,
+          "KeyH": 245.1,
+          "KeyL": 244.8,
+          "Quote": 242.0,
+          "Numpad4": 230.9,
+          "Numpad6": 226.2
+        },
+        "over248": 0.255,
+        "p99": 246.86,
+        "median": 175.3
+      },
+      "new": {
+        "row": {
+          "KeyA": 207.1,
+          "KeyF": 231.1,
+          "KeyH": 235.1,
+          "KeyL": 233.0,
+          "Quote": 228.0,
+          "Numpad4": 217.2,
+          "Numpad6": 214.4
+        },
+        "over248": 0.227,
+        "p99": 239.93,
+        "median": 165.3
+      }
+    },
+    "stock-silver-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 221.2,
+          "KeyF": 240.9,
+          "KeyH": 245.9,
+          "KeyL": 244.9,
+          "Quote": 242.1,
+          "Numpad4": 222.2,
+          "Numpad6": 212.4
+        },
+        "over248": 0.232,
+        "p99": 246.72,
+        "median": 140.2
+      },
+      "new": {
+        "row": {
+          "KeyA": 207.2,
+          "KeyF": 230.9,
+          "KeyH": 236.9,
+          "KeyL": 233.9,
+          "Quote": 228.1,
+          "Numpad4": 213.1,
+          "Numpad6": 206.1
+        },
+        "over248": 0.195,
+        "p99": 240.65,
+        "median": 133.1
+      }
+    },
+    "stock-silver-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 224.1,
+          "KeyF": 243.1,
+          "KeyH": 245.8,
+          "KeyL": 243.8,
+          "Quote": 240.0,
+          "Numpad4": 225.1,
+          "Numpad6": 219.4
+        },
+        "over248": 0.187,
+        "p99": 246.86,
+        "median": 161.2
+      },
+      "new": {
+        "row": {
+          "KeyA": 209.2,
+          "KeyF": 232.9,
+          "KeyH": 236.1,
+          "KeyL": 232.0,
+          "Quote": 226.0,
+          "Numpad4": 211.4,
+          "Numpad6": 207.4
+        },
+        "over248": 0.184,
+        "p99": 240.72,
+        "median": 153.3
+      }
+    },
+    "stock-silver-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 239.14,
+        "median": 152.9
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 228.14,
+        "median": 151.0
+      }
+    },
+    "silver-supernova-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 113.1,
+          "KeyF": 132.4,
+          "KeyH": 138.1,
+          "KeyL": 136.1,
+          "Quote": 130.7,
+          "Numpad4": 193.4,
+          "Numpad6": 186.6
+        },
+        "over248": 0.223,
+        "p99": 243.65,
+        "median": 123.9
+      },
+      "new": {
+        "row": {
+          "KeyA": 106.2,
+          "KeyF": 125.8,
+          "KeyH": 130.2,
+          "KeyL": 126.9,
+          "Quote": 122.3,
+          "Numpad4": 184.6,
+          "Numpad6": 179.4
+        },
+        "over248": 0.222,
+        "p99": 237.04,
+        "median": 117.2
+      }
+    },
+    "silver-supernova-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 114.5,
+          "KeyF": 132.9,
+          "KeyH": 138.4,
+          "KeyL": 137.2,
+          "Quote": 132.9,
+          "Numpad4": 200.7,
+          "Numpad6": 195.4
+        },
+        "over248": 0.233,
+        "p99": 233.34,
+        "median": 115.6
+      },
+      "new": {
+        "row": {
+          "KeyA": 107.5,
+          "KeyF": 126.7,
+          "KeyH": 130.3,
+          "KeyL": 127.9,
+          "Quote": 123.4,
+          "Numpad4": 190.7,
+          "Numpad6": 187.4
+        },
+        "over248": 0.227,
+        "p99": 227.34,
+        "median": 110.4
+      }
+    },
+    "silver-supernova-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 115.3,
+          "KeyF": 135.7,
+          "KeyH": 144.9,
+          "KeyL": 143.7,
+          "Quote": 137.4,
+          "Numpad4": 188.4,
+          "Numpad6": 180.6
+        },
+        "over248": 0.218,
+        "p99": 243.72,
+        "median": 110.4
+      },
+      "new": {
+        "row": {
+          "KeyA": 108.1,
+          "KeyF": 131.5,
+          "KeyH": 137.9,
+          "KeyL": 134.5,
+          "Quote": 127.4,
+          "Numpad4": 180.4,
+          "Numpad6": 173.5
+        },
+        "over248": 0.194,
+        "p99": 239.57,
+        "median": 104.7
+      }
+    },
+    "silver-supernova-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 116.5,
+          "KeyF": 134.7,
+          "KeyH": 139.2,
+          "KeyL": 136.1,
+          "Quote": 130.6,
+          "Numpad4": 193.4,
+          "Numpad6": 187.6
+        },
+        "over248": 0.185,
+        "p99": 242.65,
+        "median": 122.9
+      },
+      "new": {
+        "row": {
+          "KeyA": 109.3,
+          "KeyF": 128.7,
+          "KeyH": 131.3,
+          "KeyL": 127.1,
+          "Quote": 121.7,
+          "Numpad4": 183.4,
+          "Numpad6": 178.6
+        },
+        "over248": 0.184,
+        "p99": 235.72,
+        "median": 116.4
+      }
+    },
+    "silver-supernova-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 239.14,
+        "median": 153.2
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 228.14,
+        "median": 151.8
+      }
+    },
+    "silver-skyline-typing.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 82.1,
+          "KeyF": 105.1,
+          "KeyH": 245.1,
+          "KeyL": 244.1,
+          "Quote": 241.1,
+          "Numpad4": 227.2,
+          "Numpad6": 221.2
+        },
+        "over248": 0.486,
+        "p99": 247.72,
+        "median": 168.1
+      },
+      "new": {
+        "row": {
+          "KeyA": 77.2,
+          "KeyF": 100.7,
+          "KeyH": 235.1,
+          "KeyL": 232.1,
+          "Quote": 227.1,
+          "Numpad4": 215.2,
+          "Numpad6": 210.2
+        },
+        "over248": 0.222,
+        "p99": 240.0,
+        "median": 159.1
+      }
+    },
+    "silver-skyline-top.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 83.8,
+          "KeyF": 105.0,
+          "KeyH": 245.9,
+          "KeyL": 245.1,
+          "Quote": 242.1,
+          "Numpad4": 232.3,
+          "Numpad6": 228.3
+        },
+        "over248": 0.78,
+        "p99": 248.0,
+        "median": 171.9
+      },
+      "new": {
+        "row": {
+          "KeyA": 78.1,
+          "KeyF": 100.5,
+          "KeyH": 235.9,
+          "KeyL": 233.1,
+          "Quote": 229.1,
+          "Numpad4": 220.0,
+          "Numpad6": 217.2
+        },
+        "over248": 0.229,
+        "p99": 239.93,
+        "median": 162.1
+      }
+    },
+    "silver-skyline-front.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 87.1,
+          "KeyF": 111.4,
+          "KeyH": 245.9,
+          "KeyL": 244.9,
+          "Quote": 240.9,
+          "Numpad4": 222.2,
+          "Numpad6": 214.2
+        },
+        "over248": 0.403,
+        "p99": 247.0,
+        "median": 153.0
+      },
+      "new": {
+        "row": {
+          "KeyA": 82.2,
+          "KeyF": 109.2,
+          "KeyH": 235.9,
+          "KeyL": 232.1,
+          "Quote": 227.1,
+          "Numpad4": 210.3,
+          "Numpad6": 204.4
+        },
+        "over248": 0.194,
+        "p99": 239.86,
+        "median": 145.1
+      }
+    },
+    "silver-skyline-left.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {
+          "KeyA": 85.2,
+          "KeyF": 107.6,
+          "KeyH": 245.9,
+          "KeyL": 244.9,
+          "Quote": 241.1,
+          "Numpad4": 227.2,
+          "Numpad6": 222.1
+        },
+        "over248": 0.669,
+        "p99": 247.93,
+        "median": 166.7
+      },
+      "new": {
+        "row": {
+          "KeyA": 79.3,
+          "KeyF": 103.0,
+          "KeyH": 236.1,
+          "KeyL": 233.1,
+          "Quote": 227.7,
+          "Numpad4": 213.4,
+          "Numpad6": 209.4
+        },
+        "over248": 0.185,
+        "p99": 240.44,
+        "median": 157.1
+      }
+    },
+    "silver-skyline-rear.png": {
+      "nativeAlphaIdentical": true,
+      "old": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 239.14,
+        "median": 153.1
+      },
+      "new": {
+        "row": {},
+        "over248": 0.0,
+        "p99": 228.14,
+        "median": 151.7
+      }
+    }
+  }
+}

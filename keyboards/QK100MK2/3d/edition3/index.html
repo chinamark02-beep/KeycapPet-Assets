@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QK100 Mk2 · 草莓粉 | 金属与光学组件</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f2f0;color:#34272d;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1720px;margin:auto;padding:3vh 4.4vw}
+header,nav,.tools,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding-bottom:1.9vh;border-bottom:1px solid #dfd5d5}
+header div:first-child{display:flex;align-items:center;gap:13px}
+h1{font-size:clamp(23px,2.75vw,40px);line-height:1.2;margin:0;letter-spacing:-1.4px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#85465b}
+.tag:before{content:'';width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#fee7de,#e7b2b0 56%,#b76d7b);border:1px solid #cd95994d}
+.kicker,small{font-size:12px;letter-spacing:1.5px;color:#805d66}
+nav{justify-content:flex-start;gap:5px}
+button{padding:8px 9px;border:1px solid transparent;border-radius:24px;cursor:pointer;color:#614c55;font:500 14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;background:none;transition:.18s}
+button:hover{border-color:#d5b8c2}button[aria-pressed=true]{background:#462e3a;color:#fff}
+.tools{margin:2vh 0}
+#styles{padding:3px;background:#eae2e1;border-radius:22px}#styles button{font-size:13px;padding:5px 13px}
+#styles button[aria-pressed=true]{background:#fffcfb;color:#593846;box-shadow:0 1px 4px #5c32331a}
+stage-area{display:block;position:relative;background:radial-gradient(ellipse at 53% 12%,#f6efed,#e6dcd9 85%);border:1px solid #dbd0d0;border-radius:18px;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(365px,56vh,860px);touch-action:none;outline:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#caption{background:#f7efedc9;padding:3px 7px;border-radius:5px;position:absolute;top:13px;left:19px;color:#855967;font-size:12px;letter-spacing:1px;pointer-events:none}
+#readout{position:absolute;right:19px;bottom:12px;color:#724957;font:600 12px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;pointer-events:none}
+.notes{padding:18px 0 15px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+h2{font-size:19px;margin:0 0 3px}p{color:#705c64;margin:0}#action{border:1px solid #bd8999;color:#883b53;background:#fbefef}
+footer{font-size:12px;color:#816d71;padding:12px 0 0;border-top:1px solid #e3dad8}
+a{color:#87455b;text-decoration:none;border-bottom:1px solid #bf9aa6}
+@media(max-width:720px){main{padding:18px 12px}header{gap:7px}.tools{gap:6px}nav{gap:1px}button{padding:6px 8px;font-size:13px}#styles button{padding:4px 10px}canvas{height:clamp(305px,44vh,420px)}.notes{display:block;padding:13px 0}#action{margin-top:10px}p{font-size:14px}footer{gap:6px}.kicker{font-size:11px}}
+aside{display:none;position:absolute;right:4%;width:26%;top:8%;height:82%;flex-flow:column;justify-content:space-evenly}
+aside button{text-align:left;border-radius:4px;padding:9px 1px;border-top:1px solid #85596755;font-size:13px;line-height:1.5}
+aside b{display:block;font-size:16px;color:#492632;margin-bottom:4px}
+aside button:hover{color:#8e3750;background:#ffffff33;border-color:transparent;border-top-color:#91566a}
+aside.show{display:flex}
+@media(max-width:900px){aside{right:2%;width:24%}aside b{font-size:13px}aside button{font-size:11px}}
+</style>
+<main>
+<header><div><h1>QK100 Mk2</h1><span class="tag">草莓粉</span></div><div class="kicker">KEYCAPPET　/　材质与结构　03</div></header>
+<div class="tools"><nav aria-label="机位" id="poses"></nav><nav aria-label="查看方式" id="styles"></nav></div>
+<stage-area><canvas tabindex="0" aria-label="可拖动的键盘三维模型"></canvas><span id="caption"></span><span id="readout"></span><aside><button data-to="bar"><b>01　声律灯与触控条</b>九段灯随声音变化。滑动调音量，按网纹区中央静音。</button><button data-to="lcd"><b>02　交互彩屏</b>左圆键切主题，右圆键控制主题内功能。</button><button data-to="grid"><b>03　RGB 点阵</b>5 × 5 灯格，右下胶囊键独立切换模式。</button></aside></stage-area>
+<div class="notes"><div><h2></h2><p id="desc"></p></div><button id="action">试敲 Q K 1 0 0</button></div>
+<footer><span>拖动旋转 · 滚轮缩放 · 双击复位 · 按键试敲　/　动画与音量仅作本地演示</span><span><a href="https://qwertykeys.notion.site/QK100-Mk2-User-Manual-32a3d09009428030897bd1c5f671f890" target="_blank" rel="noopener">原厂手册 P.3–4 ↗</a>　<a href="https://www.qwertykeys.com/products/qk100mk2" target="_blank" rel="noopener">Qwertykeys 产品介绍 ↗</a></span></footer>
+</main><script>/*BUNDLE*/</script></html>

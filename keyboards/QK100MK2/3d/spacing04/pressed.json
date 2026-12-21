@@ -1,0 +1,258 @@
+{
+  "typing-Delete": [
+    {
+      "key": 4576,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4604,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4621,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4638,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4653,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4670,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "typing-PageUp": [
+    {
+      "key": 4556,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4569,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4588,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4599,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4614,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4627,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "typing-PageDown": [
+    {
+      "key": 4554,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4574,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4601,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4615,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4634,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 4648,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "typing-ArrowUp": [
+    {
+      "key": 4690,
+      "dotMatrix": 1866,
+      "other": 0
+    },
+    {
+      "key": 4714,
+      "dotMatrix": 1866,
+      "other": 0
+    },
+    {
+      "key": 4729,
+      "dotMatrix": 1866,
+      "other": 0
+    },
+    {
+      "key": 4743,
+      "dotMatrix": 1866,
+      "other": 0
+    },
+    {
+      "key": 4758,
+      "dotMatrix": 1866,
+      "other": 0
+    },
+    {
+      "key": 4777,
+      "dotMatrix": 1866,
+      "other": 0
+    }
+  ],
+  "top-Delete": [
+    {
+      "key": 5178,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "top-PageUp": [
+    {
+      "key": 5179,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5180,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5180,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5180,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5180,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5180,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "top-PageDown": [
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    },
+    {
+      "key": 5181,
+      "dotMatrix": 0,
+      "other": 0
+    }
+  ],
+  "top-ArrowUp": [
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    },
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    },
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    },
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    },
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    },
+    {
+      "key": 5182,
+      "dotMatrix": 2186,
+      "other": 0
+    }
+  ]
+}

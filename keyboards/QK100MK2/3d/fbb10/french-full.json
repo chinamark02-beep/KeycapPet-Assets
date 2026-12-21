@@ -1,0 +1,16 @@
+{
+  "model": "fbb-french",
+  "keys": 147,
+  "geometries": 23,
+  "verifiedSourcePrints": 147,
+  "frontPrints": 0,
+  "materials": 147,
+  "embeddedImages": 149,
+  "sections": {
+    "base": 87,
+    "compat": 27,
+    "pad": 17,
+    "space": 2,
+    "novel": 14
+  }
+}

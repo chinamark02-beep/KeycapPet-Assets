@@ -1,0 +1,30 @@
+{
+  "name": "QK100 Mk2 · FBB 红警",
+  "source": "fbb-red-alert",
+  "kitSha256": "26782ca2385236fda2fb9273ce4fb4e7ceba21be317909eb07de45ae467059a0",
+  "mapSha256": "7de2b24b426e248aeffd5b7447dcc421dee4309a1e6a683cc1ad604a8c36f36d",
+  "palette": {
+    "ivory": "#e5dfd0",
+    "grey": "#a5a39a",
+    "alert": "#ac2426"
+  },
+  "refs": {
+    "FBB红警.png": "c621fd45fb8b178580a9d0dfdecfb10f94191fb8115333c22c9dfe31c41d3268"
+  },
+  "adapted": [
+    "End"
+  ],
+  "model": {
+    "model": "qk100mk2-red",
+    "keys": 100,
+    "geometries": 16,
+    "verifiedSourcePrints": 99,
+    "frontPrints": 0,
+    "materials": 100,
+    "embeddedImages": 101,
+    "sections": {
+      "base": 100
+    }
+  },
+  "sha256": "c411b676460ff6198a823e7ef8a14ea6cfb8bc7768a870da903c808dfc299ed6"
+}

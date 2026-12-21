@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "scope": [
+    "material",
+    "local"
+  ],
+  "views": [
+    "typing",
+    "front",
+    "rear"
+  ],
+  "parts": [
+    "deck",
+    "side",
+    "weight"
+  ],
+  "checks": {
+    "local/adjacent": {
+      "hint": "沿原有交界向相邻件追踪，核对保留区未被破坏",
+      "state": "pass",
+      "source": "../../../../../../QK100MK2-Silver/views/base/detail.png",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/detail.png",
+      "expected": "键帽、屏幕、点阵、触控条与黑色开孔保持原有亮度关系，边缘无发白溢色。",
+      "observed": "屏幕与数字区之间的亮银窄框更亮，触控、点阵和键帽没有跟着泛白。六张正向视图内其余实心区域没有超过两级的变化。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "checks.otherFront",
+          "max": 0,
+          "unit": "px",
+          "basis": "屏幕及其他不属于外壳或键帽的实心像素，允许每通道两级内的取整。"
+        },
+        {
+          "file": "results.json",
+          "path": "checks.keys",
+          "max": 0,
+          "unit": "px",
+          "basis": "七视角键帽纯色掩膜区域，排除多物体混合的覆盖边缘，阈值两级。"
+        }
+      ]
+    },
+    "local/reverse": {
+      "hint": "反向或贴面复测，复现旧缺陷并确认新件未引入遮挡",
+      "state": "pass",
+      "source": "../../../../../../QK100MK2-Silver/views/base/left.png",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/left.png",
+      "expected": "左斜视角与后下视角中，侧壁与顶面反射可分，暗面可见。",
+      "observed": "左斜的顶面中位数为 238，侧面为 160，前板为 111。背面两个红色开关保持原色，拨档标字透出底层变化。",
+      "metrics": []
+    },
+    "detail/deck": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../originals/official/06.jpg",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/front.png",
+      "expected": "斜视上梁和前沿亮银，接近 06 与 07 官图，亮部保留层次。",
+      "observed": "前斜铝框中位数由 217.3 提到 236.7，前沿变亮且键帽边缘仍有阴影。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "new.deviation",
+          "max": 9,
+          "unit": "sRGB 0–255",
+          "basis": "以 06、07 斜拍上框交叠亮度附近的 235 为视觉锚点，允许约 4% 亮度差。此为图像对照值。",
+          "old": "old.deviation",
+          "replay": true
+        }
+      ]
+    },
+    "detail/side": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../../../../../QK100MK2-Silver/views/base/edge.png",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/edge.png",
+      "expected": "前脸和侧脸明暗有过渡，不能接近纯黑或整面泛白。",
+      "observed": "前脸中位数维持 114.3，5 至 95 分位的跨度由 41.4 增至 84.7。右前角的亮带在分件线处连续。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "new.spanDeficit",
+          "max": 0,
+          "unit": "sRGB 0–255",
+          "basis": "参考 06 前脸从暗区到反射区约 75 级，取 60 级为本次前斜明暗跨度的参考下限。",
+          "old": "old.spanDeficit",
+          "replay": true
+        }
+      ]
+    },
+    "detail/weight": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../../../../../QK100MK2-Silver/views/base/rear.png",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/rear.png",
+      "expected": "配重与铝壳分材质，背板的大面可见金属反射。",
+      "observed": "配重中位数为 137，侧边约为 206。上边缘明暗随位置变化，配重上的字样保持可辨。",
+      "metrics": [],
+      "uncertainty": "沿用原配重造型，以官图估计反射强度，无法从单一视角精确求得材质参数。"
+    },
+    "material/lock": {
+      "hint": "基线与调材质后的相机、几何、键位和图例",
+      "state": "pass",
+      "source": "../../../../../../QK100MK2-Silver/views/base/full.png",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/full.png",
+      "expected": "复核 5 个机位、100 键位置与几何遮挡一致。",
+      "observed": "五个标准机位及两处放大视图的相机、物体掩膜和透明度相同。原生键位表与原来的 100 个按键一致。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "checks.cameraDiff",
+          "max": 0,
+          "unit": "视图",
+          "basis": "同机位相机矩阵与机位数据须保持相同。"
+        },
+        {
+          "file": "results.json",
+          "path": "checks.maskDiff",
+          "max": 0,
+          "unit": "px",
+          "basis": "几何可见区域不能改变。"
+        },
+        {
+          "file": "results.json",
+          "path": "checks.alphaDiff",
+          "max": 0,
+          "unit": "px",
+          "basis": "透明度边界保持相同。"
+        },
+        {
+          "file": "results.json",
+          "path": "checks.otherSKUs",
+          "max": 1,
+          "unit": "通道级",
+          "basis": "蓝色、粉色的打字和前斜复测只容许一级取整。"
+        }
+      ]
+    },
+    "material/look": {
+      "hint": "原始参考、选定样片与真实渲染，分区核对反射、曝光和透光",
+      "state": "fit",
+      "source": "../../originals/official/05.jpg",
+      "proof": "../../../../../../QK100MK2-Silver/compare.png",
+      "expected": "同机位交付渲染的型材高光提升，不能明显剪白。",
+      "observed": "首轮顶框过亮，第二轮过暗。第三轮收窄亮带，第四轮补上键帽对反射光的遮挡，七视角外壳各区域接近饱和的最高比例为 0.005%。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "checks.clip",
+          "max": 0.001,
+          "unit": "比例",
+          "basis": "金属区任一通道达到 254 的像素占比控制在千分之一内，避免出现成片剪白。"
+        }
+      ],
+      "uncertainty": "相机曝光与官图照明不一致。只对照明暗关系和颜色倾向，粗糙度与微粒尺度均为外观拟合。"
+    },
+    "material/holdout": {
+      "hint": "另一视角或运动姿态验证材质响应",
+      "state": "pass",
+      "source": "../../originals/official/09.jpg",
+      "proof": "../../../../../../QK100MK2-Silver/views/final/top.png",
+      "expected": "俯视与按压测试中保持字样、边界清晰。",
+      "observed": "俯视顶框中位数 205.7，Delete 单列与屏幕的界线清晰。两种尺寸、五个机位的 RGB 到达检查通过，48 帧按键未出现其他按键串动。",
+      "metrics": [
+        {
+          "file": "results.json",
+          "path": "checks.mae",
+          "max": 2,
+          "unit": "通道级",
+          "basis": "沿用桌宠原生合成与 WebGL 的不透明区平均误差上限。"
+        },
+        {
+          "file": "results.json",
+          "path": "checks.stray",
+          "max": 0,
+          "unit": "px",
+          "basis": "局部按压仅允许本键与点阵范围内变化。"
+        }
+      ]
+    }
+  }
+}

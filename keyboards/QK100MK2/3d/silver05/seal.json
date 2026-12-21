@@ -1,0 +1,35 @@
+{
+  "plan": "6d41291562dc9829e664c97f43e062f6de83aa81ada9a5cd799a6bf9a0ee5cc3",
+  "files": {
+    "../../../../../../QK100MK2-Silver/views/base/detail.png": "5eddab7467970565ee69098fec04a41b765031a89e5ebf3e4a0850992811a38b",
+    "../../../../../../QK100MK2-Silver/views/final/detail.png": "07ec9338df6d3ca56707debaef14e948a0eef9120b38d07f334ddc33202c8842",
+    "results.json": "bee6d0ee62bc3a0222461692e3fc93b76faf8afc193fdcb2166b1740d8e4c5f6",
+    "../../../../../../QK100MK2-Silver/views/base/left.png": "6576025833c3d6f826a2810841ea421e529c74ca7af526b51f5e5524837d14bd",
+    "../../../../../../QK100MK2-Silver/views/final/left.png": "7a01840b03559ec7f6a513b5eb09f3eb6c01119b23a0f0705047c19ff191051e",
+    "../../originals/official/06.jpg": "a9dcf755998298236f241f07e43bc41434f764b4ab37288154ae7a0f9f609651",
+    "../../../../../../QK100MK2-Silver/views/final/front.png": "c28de3cf728bc61dcddd7e35f68f1fc43d148d717370563b1eacf39faf1b2e6b",
+    "../../../../../../QK100MK2-Silver/views/base/edge.png": "8ba7e286791eb4ec4ac2e04f85e160eceba00b85aa087ef6e8552650f1d51be6",
+    "../../../../../../QK100MK2-Silver/views/final/edge.png": "c34f4c8087b772f6d93d18cd93425064059da450a2d4ed58d7d820e196a42b1f",
+    "../../../../../../QK100MK2-Silver/views/base/rear.png": "c6ae93e727d81a001ee55930c1d4ebd3071b0db37d86284cd2562c431af4a9c0",
+    "../../../../../../QK100MK2-Silver/views/final/rear.png": "35b3259793b352cc16b6c5efafb70287da340f6ecde4336230739330220d69c4",
+    "../../../../../../QK100MK2-Silver/views/base/full.png": "af44c7fcd0d33219b59107abf86e872983b287e7e6a7d6b225a67c5eca692980",
+    "../../../../../../QK100MK2-Silver/views/final/full.png": "315e00c8cd9ba1744c27b7cd145281aea847efbae403fc7ee4d4c1d5c30cc70b",
+    "../../originals/official/05.jpg": "04363f1fe0b44fd88d18afc8587343d28c467861af05d51d0eff91ecc698b83c",
+    "../../../../../../QK100MK2-Silver/compare.png": "8e32d51c3c1ee64ff89d48735e912ef685a44e0ebcd156d668506f9f6f46d77e",
+    "../../originals/official/09.jpg": "23b326a30e05047416939c0e9369acb37f97c15af4236083638185f89d2089da",
+    "../../../../../../QK100MK2-Silver/views/final/top.png": "8ebed983f55b8f47aa3a120129bd27e64d302d223d55b639a63c4cf3fd5454be"
+  },
+  "metrics": {
+    "local/adjacent/checks.otherFront": 0,
+    "local/adjacent/checks.keys": 0,
+    "detail/deck/new.deviation": 1.7,
+    "detail/side/new.spanDeficit": 0,
+    "material/lock/checks.cameraDiff": 0,
+    "material/lock/checks.maskDiff": 0,
+    "material/lock/checks.alphaDiff": 0,
+    "material/lock/checks.otherSKUs": 1,
+    "material/look/checks.clip": 5e-05,
+    "material/holdout/checks.mae": 0.2065,
+    "material/holdout/checks.stray": 0
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "scope": [
+    "local"
+  ],
+  "views": [],
+  "parts": [
+    "navigation",
+    "capEdge",
+    "frame"
+  ],
+  "checks": {
+    "local/adjacent": {
+      "hint": "沿原有交界向相邻件追踪，核对保留区未被破坏",
+      "state": "pass",
+      "source": "../../originals/official/34.png",
+      "proof": "top.png",
+      "expected": "Home、End 及下排方向键对齐各自列，Fn 保留半键空位。",
+      "observed": "Home 与 ↓ 均和 Delete 共线。Fn 至 ← 底缘为 10.475 mm，留下比普通键缝多出的 0.5U。",
+      "metrics": [
+        {
+          "file": "gap-check.json",
+          "path": "variants.new.fnError",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "0.95 + 0.5U，保留坐标四舍五入误差",
+          "old": "variants.old.fnError",
+          "replay": true
+        }
+      ]
+    },
+    "local/reverse": {
+      "hint": "反向或贴面复测，复现旧缺陷并确认新件未引入遮挡",
+      "state": "pass",
+      "source": "../../originals/official/25.jpg",
+      "proof": "side.png",
+      "expected": "核对斜视和按压，键帽不碰相邻键或框。",
+      "observed": "从左侧斜视按下 PgUp、Enter 和 ↑，能分辨邻键侧壁。亮银俯视与打字视角的原生按压测试共 48 帧，除 ↑ 的点阵联动，变化像素均限于按键范围。",
+      "metrics": [
+        {
+          "file": "gap-check.json",
+          "path": "variants.new.arrowError",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "箭头键两缝与 A、S 实测差异不超过数值舍入精度"
+        }
+      ]
+    },
+    "detail/navigation": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../originals/official/12.jpg",
+      "proof": "typing.png",
+      "expected": "四个相邻组合不能额外插入列间距。",
+      "observed": "按 15U 从首个主键定位 Delete，四行首尾连续，↑、↓ 和 Home 位于同一列。",
+      "metrics": [
+        {
+          "file": "gap-check.json",
+          "path": "colError",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "同一导航列中心偏差，布局导出精度 0.0001 mm"
+        }
+      ]
+    },
+    "detail/capEdge": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "pass",
+      "source": "../../originals/official/09.jpg",
+      "proof": "measure.json",
+      "expected": "原配相邻键帽底缘名义间隙 0.95 mm，须取自网格。",
+      "observed": "九套装配中四排网格最外缘间距均在 0.94995 至 0.95000 mm，旧版超出 2.219 mm。",
+      "metrics": [
+        {
+          "file": "gap-check.json",
+          "path": "variants.new.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.blue.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.pink.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.ancore.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.base.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.rally.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.section6.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.admin.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "variants.designer.extra",
+          "max": 0.001,
+          "unit": "mm",
+          "basis": "逐键顶点与基准 A、S 的间隙差，仅允许数值舍入",
+          "old": "variants.old.extra",
+          "replay": true
+        }
+      ]
+    },
+    "detail/frame": {
+      "hint": "具名细节，核对起止位置、方向和承接，保留反例",
+      "state": "fit",
+      "source": "../../originals/official/25.jpg",
+      "proof": "../studio/anchors.json",
+      "expected": "面板和上盖开口随装配移动，定位板连续且不切断轴孔。",
+      "observed": "100 颗原配键帽的下沿轮廓都在相应开孔内，最小平面间隔约 0.547 mm。控制区按右边配准后回到原九点均方根误差 3.18 px。",
+      "metrics": [
+        {
+          "file": "gap-check.json",
+          "path": "panelRMS",
+          "max": 3.19,
+          "unit": "px",
+          "basis": "旧版在同一官图上的九点 RMS 为 3.18，留 0.01 px 输出舍入误差",
+          "old": "oldPanelRMS",
+          "replay": true
+        },
+        {
+          "file": "gap-check.json",
+          "path": "stepOverlaps",
+          "max": 0,
+          "unit": "pairs",
+          "basis": "CAD 独立件不允许体积相交"
+        }
+      ],
+      "uncertainty": "跨屏间距由官图按标准键距估计。机壳外缘和开孔距离未经卡尺或原厂图纸验证。"
+    }
+  }
+}

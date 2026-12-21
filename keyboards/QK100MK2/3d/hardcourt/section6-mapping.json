@@ -1,0 +1,702 @@
+[
+  {
+    "code": "Escape",
+    "cap": "Escape",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F1",
+    "cap": "F1",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F2",
+    "cap": "F2",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F3",
+    "cap": "F3",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F4",
+    "cap": "F4",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F5",
+    "cap": "F5",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F6",
+    "cap": "F6",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F7",
+    "cap": "F7",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F8",
+    "cap": "F8",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F9",
+    "cap": "F9",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F10",
+    "cap": "F10",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F11",
+    "cap": "F11",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "F12",
+    "cap": "F12",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Home",
+    "cap": "Home",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "End",
+    "cap": "End4",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "PrintScreen",
+    "cap": "PrintScreen",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Backquote",
+    "cap": "Backquote",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit1",
+    "cap": "Digit1",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit2",
+    "cap": "Digit2",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit3",
+    "cap": "Digit3",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit4",
+    "cap": "Digit4",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit5",
+    "cap": "Digit5",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit6",
+    "cap": "Digit6",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit7",
+    "cap": "Digit7",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit8",
+    "cap": "Digit8",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit9",
+    "cap": "Digit9",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Digit0",
+    "cap": "Digit0",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Minus",
+    "cap": "Minus",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Equal",
+    "cap": "Equal",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Backspace",
+    "cap": "Backspace",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-2x1-standard"
+  },
+  {
+    "code": "Delete",
+    "cap": "Delete4",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "NumLock",
+    "cap": "NumLock",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "NumpadDivide",
+    "cap": "NumpadDivide",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "NumpadMultiply",
+    "cap": "NumpadMultiply",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "NumpadSubtract",
+    "cap": "NumpadSubtract",
+    "row": 4,
+    "fitRow": 4,
+    "profile": "R4-1x1-standard"
+  },
+  {
+    "code": "Tab",
+    "cap": "Tab",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1.5x1-standard"
+  },
+  {
+    "code": "KeyQ",
+    "cap": "KeyQ",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyW",
+    "cap": "KeyW",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyE",
+    "cap": "KeyE",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyR",
+    "cap": "KeyR",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyT",
+    "cap": "KeyT",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyY",
+    "cap": "KeyY",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyU",
+    "cap": "KeyU",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyI",
+    "cap": "KeyI",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyO",
+    "cap": "KeyO",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "KeyP",
+    "cap": "KeyP",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "BracketLeft",
+    "cap": "BracketLeft",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "BracketRight",
+    "cap": "BracketRight",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "Backslash",
+    "cap": "Backslash",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1.5x1-standard"
+  },
+  {
+    "code": "PageUp",
+    "cap": "PgUp3",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "Numpad7",
+    "cap": "Numpad7",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "Numpad8",
+    "cap": "Numpad8",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "Numpad9",
+    "cap": "Numpad9",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x1-standard"
+  },
+  {
+    "code": "NumpadAdd",
+    "cap": "NumpadAdd",
+    "row": 3,
+    "fitRow": 3,
+    "profile": "R3-1x2-standard"
+  },
+  {
+    "code": "CapsLock",
+    "cap": "CapsLock",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1.75x1-standard"
+  },
+  {
+    "code": "KeyA",
+    "cap": "KeyA",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyS",
+    "cap": "KeyS",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyD",
+    "cap": "KeyD",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyF",
+    "cap": "KeyF",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-homing"
+  },
+  {
+    "code": "KeyG",
+    "cap": "KeyG",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyH",
+    "cap": "KeyH",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyJ",
+    "cap": "KeyJ",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-homing"
+  },
+  {
+    "code": "KeyK",
+    "cap": "KeyK",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "KeyL",
+    "cap": "KeyL",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "Semicolon",
+    "cap": "Semicolon",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "Quote",
+    "cap": "Quote",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "Enter",
+    "cap": "Enter",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-2.25x1-standard"
+  },
+  {
+    "code": "PageDown",
+    "cap": "PgDn2",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "Numpad4",
+    "cap": "Numpad4",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "Numpad5",
+    "cap": "Numpad5",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-homing"
+  },
+  {
+    "code": "Numpad6",
+    "cap": "Numpad6",
+    "row": 2,
+    "fitRow": 2,
+    "profile": "R2-1x1-standard"
+  },
+  {
+    "code": "ShiftLeft",
+    "cap": "ShiftLeft",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-2.25x1-standard"
+  },
+  {
+    "code": "KeyZ",
+    "cap": "KeyZ",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyX",
+    "cap": "KeyX",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyC",
+    "cap": "KeyC",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyV",
+    "cap": "KeyV",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyB",
+    "cap": "KeyB",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyN",
+    "cap": "KeyN",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "KeyM",
+    "cap": "KeyM",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Comma",
+    "cap": "Comma",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Period",
+    "cap": "Period",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Slash",
+    "cap": "Slash",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "ShiftRight",
+    "cap": "ShiftRight",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-2.75x1-standard"
+  },
+  {
+    "code": "ArrowUp",
+    "cap": "ArrowUp",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Numpad1",
+    "cap": "Numpad1",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Numpad2",
+    "cap": "Numpad2",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Numpad3",
+    "cap": "Numpad3",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "NumpadEnter",
+    "cap": "NumpadEnter",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x2-standard"
+  },
+  {
+    "code": "ControlLeft",
+    "cap": "ControlLeft",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1.25x1-standard"
+  },
+  {
+    "code": "MetaLeft",
+    "cap": "MetaLeft",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1.25x1-standard"
+  },
+  {
+    "code": "AltLeft",
+    "cap": "AltLeft",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1.25x1-standard"
+  },
+  {
+    "code": "Space",
+    "cap": "Space",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-6.25x1-space"
+  },
+  {
+    "code": "AltRight",
+    "cap": "AltRight",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1.25x1-standard"
+  },
+  {
+    "code": "MetaRight",
+    "cap": "MetaRight",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1.25x1-standard"
+  },
+  {
+    "code": "Fn",
+    "cap": "Kana",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "ArrowLeft",
+    "cap": "ArrowLeft",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "ArrowDown",
+    "cap": "ArrowDown",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "ArrowRight",
+    "cap": "ArrowRight",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  },
+  {
+    "code": "Numpad0",
+    "cap": "Numpad0",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-2x1-standard"
+  },
+  {
+    "code": "NumpadDecimal",
+    "cap": "NumpadDecimal",
+    "row": 1,
+    "fitRow": 1,
+    "profile": "R1-1x1-standard"
+  }
+]

@@ -1,0 +1,491 @@
+{
+  "changed": [
+    "baked/front/case.png",
+    "baked/front/panel.png",
+    "baked/left/case.png",
+    "baked/left/panel.png",
+    "baked/rear/case.png",
+    "baked/top/case.png",
+    "baked/typing/atlas.png",
+    "baked/typing/case.png",
+    "baked/typing/panel.png"
+  ],
+  "assets": {
+    "layout.json": "fcef0614025487139cc66a833afc73ab281ceb956aa95ae9183caf9bef77803b",
+    "baked/leds.json": "421c0fcfb0480322abe847efb2451785b65006411aa80608096a01d290eaea74",
+    "baked/front/atlas.png": "c6406925c8f08044f431139b64cb92148ba4ccd23ed33ca631ef8d816c4fdabc",
+    "baked/front/case.png": "3927e7c16666a7bf77c4e1c769a0c87fc9146cbeda8b509265aba678f31d32be",
+    "baked/front/led-atlas.png": "7f9a13efb95b53fcac728db24fd92418a515be904f215da99837b0ebb7e40534",
+    "baked/front/led-plate.png": "e2cb00b756a95ecb2ebcf6596d9032c7e7e4f7bc0158c99df80c53059bebb8ca",
+    "baked/front/panel.png": "e8237342414c47c438322047b267de7ccc82bb9a2e355705423375486ee83c9a",
+    "baked/front/view.json": "295de8bbe363cbf5fa66b5ba3a4bfe8ff6709f9f0a869515510618422585e566",
+    "baked/left/atlas.png": "3e2bdf38723f63948dad4ee43f30a8dda469446a419b27229541712b3f0dbec5",
+    "baked/left/case.png": "1594e23d9ae13778beefa71d2d99b8770607e1cc162fc8f6118f0e768b23779b",
+    "baked/left/led-atlas.png": "3effaa925370fe2beb19630dd81ace8e7135400ffe621831dd1dad533f8e2d8c",
+    "baked/left/led-plate.png": "5a3693af88d0daf7f4e70f574063b491fb3e07fce92d1cdb27abb23b11bdf526",
+    "baked/left/panel.png": "41d95e834420d7fed3847c2c836175bd25f29f58324009020527bbcacc60586d",
+    "baked/left/view.json": "710e07883d4a66b459280af106dc4cdd2e4e8f500089665894d30b522d3dce19",
+    "baked/rear/atlas.png": "20ba09539bd11185be1e28c827e9b16be5bdc31692afa3787d51c3d0d7c1a4b0",
+    "baked/rear/case.png": "48b5ecf3291d923a0e678287f935fba09a8d3f552a2ca8aba5945ba8db8ef25d",
+    "baked/rear/led-atlas.png": "0e405708e19375f83771548b1c250070447232643997cfba4fd9e7730efbc7c1",
+    "baked/rear/led-plate.png": "4fe103612fd01e09560758f37cce3e690506494df1f289e8cf6b08a31565e94c",
+    "baked/rear/view.json": "ec097e1600de8e50afb9acd08855345e9d6baca8c106bc81fafb61f58de33cbd",
+    "baked/top/atlas.png": "b5af2c3d54b350884c8069246c4167813aa104ffa8c5d37eb537aea36535dec6",
+    "baked/top/case.png": "c50336723b57bfd3fafe3b2e5d52da0ca669a8d125491bf9700ef569a0ec05d6",
+    "baked/top/led-atlas.png": "5d4b17adcb841cb925f71f0f843d2a1c70778f8505c9e46f7a895ae2f2362410",
+    "baked/top/led-plate.png": "b939acd31de3ba483e39278bc7c11ed11c877082ff8f730fac4190f68bf9c1bc",
+    "baked/top/panel.png": "8b3657cc55ca4857e65de7b69cb464ef56591cf8836221d021d024cd884ceb13",
+    "baked/top/view.json": "f7235eae67348feb6be54c8285a7d4507d4f12f88d419a2a7bf17e08341a7223",
+    "baked/typing/atlas.png": "bbd7698dc5f6c24361c12ced1b5e4acf1fe48723e3f3bd0bf79ac1db57a116f2",
+    "baked/typing/case.png": "65f8a63e7f30320d0f2ead589dbb965bf37d9b1a4448441f48038f09a70cd385",
+    "baked/typing/led-atlas.png": "6b71eb6c38c28be0b260e3397c765ddb137698a24421d61246059a68ba7f485f",
+    "baked/typing/led-plate.png": "7200e6af10a0543605b87a3e5494f7c5ceb024693f82e4571291f60c7f06a7db",
+    "baked/typing/panel.png": "f851ae4ad687430cecb77d3b2bce8f194691a6a573d235ad582fa229ae7a3f52",
+    "baked/typing/view.json": "7345996d959e9bd1402743d29882e3d83f8e46c9dc262eae28ec1601eb0d6147"
+  },
+  "exports": {
+    "QK100Mk2-Silver-TUT-admin-Detail.png": "18aa8d8ec8d2c32603c3d3cd7ca45f9ea001a3ea16632395af6f3864c41957a1",
+    "QK100Mk2-Silver-TUT-admin-Front.png": "ac81b6bc8fde6009834f3d462b12998f4a84c5d4958c697a7f875af5336241cc",
+    "QK100Mk2-Silver-TUT-admin-Top.png": "ab4b523c12d53a471920764fa7c847eeada18f2200fac77fc1545c3c920d8fd9",
+    "QK100Mk2-Silver-TUT-admin.png": "7baa2f3fe6bd3b0c066f4c9db486831a355a99ea1b32836cac4f2f271c4372d9",
+    "QK100Mk2-Silver-TUT-Compare.html": "75469e54e5a86da82b57f7985648a595a1e51e452c98cc05bbf3db8a585465bc",
+    "QK100Mk2-Silver-TUT-Compare.png": "fb2cc895da035fe21ec57b11db1db2eefd5e3c81576afb4862fced91447e9430",
+    "QK100Mk2-Silver-TUT-designer-Detail.png": "8472fffd91a556faa7419ad75ce29da3a10510dd9aac0f3d4c17338b648d63ae",
+    "QK100Mk2-Silver-TUT-designer-Front.png": "a7bc031c8c2b302d09aa90a0150734e554c3a976098645cbf5207c894f19b5c5",
+    "QK100Mk2-Silver-TUT-designer-Top.png": "7ad7c3cf398fa5bce0f4b9331f223f8c68a7229d0f454a9ea101e9e58aa0d6a7",
+    "QK100Mk2-Silver-TUT-designer.png": "a4ae7babde845c929796bdc7194425f69e769a6e828f9ad4c59b1529b881408a",
+    "QK100Mk2-Silver-TUT-section6-Detail.png": "f420f9f981e56769720d9bfa4b2d50a07663786b9a7cf527e639ce4d536622b0",
+    "QK100Mk2-Silver-TUT-section6-Front.png": "e1f1c8b913a050199eea4ee0e306c383a242d83652c4b645b4a246ce8f231dfe",
+    "QK100Mk2-Silver-TUT-section6-Top.png": "c5146070700af4a1ca1439fce4ae892861a31a273ffc932e6fa9cc2e726d8478",
+    "QK100Mk2-Silver-TUT-section6.png": "163b1ed2af7d99a5291e7e5c5a7ed3cbcf2531cc00d0524bc33b8d2ae2227fcf",
+    "QK100Mk2-Silver-TUT-Stock.png": "8c74524acf316f41a0c40658f7df3d20a7c9dc33533b0dfb688884426fdc0adc",
+    "QK100Mk2-Silver-TUT.html": "b68b190f1684d9549d2cb698662539ed2fc86c360d8c84344ec1c5f0ed8641ed",
+    "QK100Mk2-Studio.html": "a305d22629c0b4cf7abee3fb4af7904e37262762d4c4c58f9e31f4bdb7d5026b"
+  },
+  "old": {
+    "deviation": 17.7,
+    "faceSpan": 41.4,
+    "samples": {
+      "detail": {
+        "deck": [
+          207.7,
+          218.7,
+          227.3
+        ],
+        "front": [
+          108.0,
+          113.7,
+          120.0
+        ],
+        "side": [
+          73.3,
+          82.3,
+          87.3
+        ],
+        "return": [
+          93.7,
+          161.0,
+          215.0
+        ],
+        "keys": [
+          46.3,
+          151.7,
+          230.0
+        ]
+      },
+      "edge": {
+        "deck": [
+          197.3,
+          216.7,
+          233.0
+        ],
+        "front": [
+          112.0,
+          122.3,
+          129.7
+        ],
+        "side": [
+          55.3,
+          61.0,
+          82.0
+        ],
+        "return": [
+          73.7,
+          107.0,
+          191.7
+        ],
+        "keys": [
+          39.0,
+          133.0,
+          222.0
+        ]
+      },
+      "front": {
+        "deck": [
+          186.3,
+          217.3,
+          242.3
+        ],
+        "front": [
+          86.3,
+          114.3,
+          127.7
+        ],
+        "side": [
+          55.0,
+          69.3,
+          91.0
+        ],
+        "return": [
+          77.0,
+          98.0,
+          133.3
+        ],
+        "keys": [
+          50.3,
+          138.3,
+          244.3
+        ]
+      },
+      "left": {
+        "deck": [
+          205.7,
+          225.3,
+          238.7
+        ],
+        "front": [
+          100.0,
+          116.0,
+          130.0
+        ],
+        "side": [
+          104.3,
+          113.7,
+          120.3
+        ],
+        "return": [
+          98.0,
+          114.7,
+          127.3
+        ],
+        "keys": [
+          69.0,
+          155.3,
+          245.0
+        ]
+      },
+      "rear": {
+        "side": [
+          124.0,
+          135.7,
+          142.3
+        ],
+        "return": [
+          171.3,
+          195.3,
+          225.7
+        ],
+        "weight": [
+          93.7,
+          121.7,
+          149.0
+        ],
+        "keys": [
+          100.3,
+          139.3,
+          188.7
+        ]
+      },
+      "top": {
+        "deck": [
+          164.3,
+          171.3,
+          173.7
+        ],
+        "keys": [
+          65.0,
+          170.3,
+          245.3
+        ]
+      },
+      "typing": {
+        "deck": [
+          187.3,
+          217.0,
+          242.3
+        ],
+        "front": [
+          102.7,
+          125.7,
+          138.3
+        ],
+        "side": [
+          114.3,
+          145.3,
+          157.4
+        ],
+        "return": [
+          98.3,
+          113.5,
+          152.3
+        ],
+        "keys": [
+          60.7,
+          153.7,
+          244.3
+        ]
+      }
+    },
+    "spanDeficit": 18.6
+  },
+  "new": {
+    "deviation": 1.7,
+    "faceSpan": 84.7,
+    "samples": {
+      "detail": {
+        "deck": [
+          229.3,
+          236.7,
+          242.3
+        ],
+        "front": [
+          119.0,
+          135.7,
+          155.5
+        ],
+        "side": [
+          89.7,
+          101.7,
+          110.7
+        ],
+        "return": [
+          156.0,
+          207.3,
+          234.7
+        ],
+        "keys": [
+          46.3,
+          151.7,
+          230.0
+        ]
+      },
+      "edge": {
+        "deck": [
+          215.3,
+          235.3,
+          243.7
+        ],
+        "front": [
+          91.7,
+          103.0,
+          140.3
+        ],
+        "side": [
+          123.7,
+          143.3,
+          154.0
+        ],
+        "return": [
+          131.3,
+          209.7,
+          226.0
+        ],
+        "keys": [
+          39.0,
+          133.0,
+          222.0
+        ]
+      },
+      "front": {
+        "deck": [
+          219.7,
+          236.7,
+          245.7
+        ],
+        "front": [
+          92.0,
+          114.3,
+          176.7
+        ],
+        "side": [
+          90.7,
+          103.3,
+          155.3
+        ],
+        "return": [
+          157.6,
+          209.7,
+          226.3
+        ],
+        "keys": [
+          50.3,
+          138.3,
+          244.3
+        ]
+      },
+      "left": {
+        "deck": [
+          223.0,
+          238.0,
+          244.7
+        ],
+        "front": [
+          97.3,
+          111.0,
+          191.3
+        ],
+        "side": [
+          143.3,
+          160.0,
+          179.7
+        ],
+        "return": [
+          123.3,
+          217.0,
+          231.0
+        ],
+        "keys": [
+          69.0,
+          155.3,
+          245.0
+        ]
+      },
+      "rear": {
+        "side": [
+          187.3,
+          206.3,
+          217.7
+        ],
+        "return": [
+          145.3,
+          218.0,
+          232.7
+        ],
+        "weight": [
+          94.0,
+          137.0,
+          159.3
+        ],
+        "keys": [
+          100.3,
+          139.3,
+          188.7
+        ]
+      },
+      "top": {
+        "deck": [
+          175.3,
+          205.7,
+          223.3
+        ],
+        "keys": [
+          65.0,
+          170.3,
+          245.3
+        ]
+      },
+      "typing": {
+        "deck": [
+          219.0,
+          233.3,
+          244.7
+        ],
+        "front": [
+          121.0,
+          138.7,
+          188.7
+        ],
+        "side": [
+          118.0,
+          124.3,
+          184.7
+        ],
+        "return": [
+          113.2,
+          187.2,
+          226.7
+        ],
+        "keys": [
+          60.7,
+          153.7,
+          244.3
+        ]
+      }
+    },
+    "spanDeficit": 0
+  },
+  "iterations": {
+    "a": [
+      242.3,
+      247.3,
+      250.3
+    ],
+    "b": [
+      213.0,
+      228.7,
+      244.3
+    ],
+    "c": [
+      226.0,
+      236.7,
+      245.7
+    ],
+    "d": [
+      219.7,
+      236.7,
+      245.7
+    ]
+  },
+  "checks": {
+    "maskDiff": 0,
+    "alphaDiff": 0,
+    "cameraDiff": 0,
+    "keys": 0,
+    "clip": 5e-05,
+    "otherFront": 0,
+    "otherSKUs": 1,
+    "mae": 0.2065,
+    "stray": 0
+  },
+  "native": {
+    "stock-silver-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.1129,
+      "changedPixels": 52578
+    },
+    "stock-silver-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0997,
+      "changedPixels": 51898,
+      "blankCrownLuma": {
+        "KeyA": 219.1,
+        "KeyF": 241.1,
+        "KeyH": 244.9,
+        "KeyL": 244.1,
+        "Quote": 240.8,
+        "Numpad4": 225.1,
+        "Numpad6": 219.1
+      }
+    },
+    "stock-silver-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.2065,
+      "changedPixels": 36793
+    },
+    "stock-silver-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1678,
+      "changedPixels": 35838
+    },
+    "stock-silver-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0176,
+      "changedPixels": 669
+    }
+  }
+}

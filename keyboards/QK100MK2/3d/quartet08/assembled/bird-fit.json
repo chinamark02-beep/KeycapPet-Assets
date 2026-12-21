@@ -1,0 +1,802 @@
+{
+  "Escape": {
+    "art": "Escape",
+    "shape": "Escape",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sky"
+  },
+  "F1": {
+    "art": "F1",
+    "shape": "F1",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F2": {
+    "art": "F2",
+    "shape": "F2",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F3": {
+    "art": "F3",
+    "shape": "F3",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F4": {
+    "art": "F4",
+    "shape": "F4",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F5": {
+    "art": "F5",
+    "shape": "F5",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "F6": {
+    "art": "F6",
+    "shape": "F6",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "F7": {
+    "art": "F7",
+    "shape": "F7",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "F8": {
+    "art": "F8",
+    "shape": "F8",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "F9": {
+    "art": "F9",
+    "shape": "F9",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F10": {
+    "art": "F10",
+    "shape": "F10",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F11": {
+    "art": "F11",
+    "shape": "F11",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "F12": {
+    "art": "F12",
+    "shape": "F12",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "Home": {
+    "art": "Home",
+    "shape": "Home",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sky"
+  },
+  "End": {
+    "art": "End4",
+    "shape": "End4",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sky"
+  },
+  "PrintScreen": {
+    "art": "PrintScreen",
+    "shape": "PrintScreen",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "linen"
+  },
+  "Backquote": {
+    "art": "Backquote",
+    "shape": "Backquote",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "Digit1": {
+    "art": "Digit1",
+    "shape": "Digit1",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit2": {
+    "art": "Digit2",
+    "shape": "Digit2",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit3": {
+    "art": "Digit3",
+    "shape": "Digit3",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit4": {
+    "art": "Digit4",
+    "shape": "Digit4",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit5": {
+    "art": "Digit5",
+    "shape": "Digit5",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit6": {
+    "art": "Digit6",
+    "shape": "Digit6",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit7": {
+    "art": "Digit7",
+    "shape": "Digit7",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit8": {
+    "art": "Digit8",
+    "shape": "Digit8",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit9": {
+    "art": "Digit9",
+    "shape": "Digit9",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Digit0": {
+    "art": "Digit0",
+    "shape": "Digit0",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Minus": {
+    "art": "Minus",
+    "shape": "Minus",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Equal": {
+    "art": "Equal",
+    "shape": "Equal",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Backspace": {
+    "art": "Backspace",
+    "shape": "Backspace",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Delete": {
+    "art": "Delete4",
+    "shape": "Delete4",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sky"
+  },
+  "NumLock": {
+    "art": "NumLock",
+    "shape": "NumLock",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sky"
+  },
+  "NumpadDivide": {
+    "art": "NumpadDivide",
+    "shape": "NumpadDivide",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "azure"
+  },
+  "NumpadMultiply": {
+    "art": "NumpadMultiply",
+    "shape": "NumpadMultiply",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "NumpadSubtract": {
+    "art": "NumpadSubtract",
+    "shape": "NumpadSubtract",
+    "kit": "tut-flying-bird",
+    "row": 4,
+    "fitRow": 4,
+    "color": "sand"
+  },
+  "Tab": {
+    "art": "Tab",
+    "shape": "Tab",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sand"
+  },
+  "KeyQ": {
+    "art": "KeyQ",
+    "shape": "KeyQ",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sky"
+  },
+  "KeyW": {
+    "art": "KeyW",
+    "shape": "KeyW",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyE": {
+    "art": "KeyE",
+    "shape": "KeyE",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyR": {
+    "art": "KeyR",
+    "shape": "KeyR",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyT": {
+    "art": "KeyT",
+    "shape": "KeyT",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyY": {
+    "art": "KeyY",
+    "shape": "KeyY",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyU": {
+    "art": "KeyU",
+    "shape": "KeyU",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyI": {
+    "art": "KeyI",
+    "shape": "KeyI",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyO": {
+    "art": "KeyO",
+    "shape": "KeyO",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "KeyP": {
+    "art": "KeyP",
+    "shape": "KeyP",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "BracketLeft": {
+    "art": "BracketLeft",
+    "shape": "BracketLeft",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sand"
+  },
+  "BracketRight": {
+    "art": "BracketRight",
+    "shape": "BracketRight",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sand"
+  },
+  "Backslash": {
+    "art": "Backslash",
+    "shape": "Backslash",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sand"
+  },
+  "PageUp": {
+    "art": "PageUp3",
+    "shape": "PageUp3",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sky"
+  },
+  "Numpad7": {
+    "art": "Numpad7",
+    "shape": "Numpad7",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "Numpad8": {
+    "art": "Numpad8",
+    "shape": "Numpad8",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "Numpad9": {
+    "art": "Numpad9",
+    "shape": "Numpad9",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "linen"
+  },
+  "NumpadAdd": {
+    "art": "NumpadAdd",
+    "shape": "NumpadAdd",
+    "kit": "tut-flying-bird",
+    "row": 3,
+    "fitRow": 3,
+    "color": "sand"
+  },
+  "CapsLock": {
+    "art": "CapsLock",
+    "shape": "CapsLock",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "azure"
+  },
+  "KeyA": {
+    "art": "KeyA",
+    "shape": "KeyA",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyS": {
+    "art": "KeyS",
+    "shape": "KeyS",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyD": {
+    "art": "KeyD",
+    "shape": "KeyD",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyF": {
+    "art": "KeyF",
+    "shape": "KeyF",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyG": {
+    "art": "KeyG",
+    "shape": "KeyG",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyH": {
+    "art": "KeyH",
+    "shape": "KeyH",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyJ": {
+    "art": "KeyJ",
+    "shape": "KeyJ",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyK": {
+    "art": "KeyK",
+    "shape": "KeyK",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "KeyL": {
+    "art": "KeyL",
+    "shape": "KeyL",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "Semicolon": {
+    "art": "Semicolon",
+    "shape": "Semicolon",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "sand"
+  },
+  "Quote": {
+    "art": "Quote",
+    "shape": "Quote",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "azure"
+  },
+  "Enter": {
+    "art": "Enter",
+    "shape": "Enter",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "PageDown": {
+    "art": "PageDown2",
+    "shape": "PageDown2",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "sky"
+  },
+  "Numpad4": {
+    "art": "Numpad4",
+    "shape": "Numpad4",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "Numpad5": {
+    "art": "Numpad5",
+    "shape": "Numpad5",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "linen"
+  },
+  "Numpad6": {
+    "art": "Numpad6",
+    "shape": "Numpad6",
+    "kit": "tut-flying-bird",
+    "row": 2,
+    "fitRow": 2,
+    "color": "sky"
+  },
+  "ShiftLeft": {
+    "art": "ShiftLeft",
+    "shape": "ShiftLeft",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sky"
+  },
+  "KeyZ": {
+    "art": "KeyZ",
+    "shape": "KeyZ",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyX": {
+    "art": "KeyX",
+    "shape": "KeyX",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyC": {
+    "art": "KeyC",
+    "shape": "KeyC",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyV": {
+    "art": "KeyV",
+    "shape": "KeyV",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyB": {
+    "art": "KeyB",
+    "shape": "KeyB",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyN": {
+    "art": "KeyN",
+    "shape": "KeyN",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "KeyM": {
+    "art": "KeyM",
+    "shape": "KeyM",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "Comma": {
+    "art": "Comma",
+    "shape": "Comma",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Period": {
+    "art": "Period",
+    "shape": "Period",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Slash": {
+    "art": "Slash",
+    "shape": "Slash",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "ShiftRight": {
+    "art": "ShiftRight",
+    "shape": "ShiftRight",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sky"
+  },
+  "ArrowUp": {
+    "art": "ArrowUp",
+    "shape": "ArrowUp",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Numpad1": {
+    "art": "Numpad1",
+    "shape": "Numpad1",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "Numpad2": {
+    "art": "Numpad2",
+    "shape": "Numpad2",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "Numpad3": {
+    "art": "Numpad3",
+    "shape": "Numpad3",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "azure"
+  },
+  "NumpadEnter": {
+    "art": "NumpadEnter",
+    "shape": "NumpadEnter",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sky"
+  },
+  "ControlLeft": {
+    "art": "ControlLeft",
+    "shape": "ControlLeft",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "azure"
+  },
+  "MetaLeft": {
+    "art": "MetaLeft",
+    "shape": "MetaLeft",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sky"
+  },
+  "AltLeft": {
+    "art": "AltLeft",
+    "shape": "AltLeft",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Space": {
+    "art": "Space",
+    "shape": "Space",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "AltRight": {
+    "art": "AltRight",
+    "shape": "AltRight",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "MetaRight": {
+    "art": "MetaRight",
+    "shape": "MetaRight",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Fn": {
+    "art": "Fn1",
+    "shape": "Fn1",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sky"
+  },
+  "ArrowLeft": {
+    "art": "ArrowLeft",
+    "shape": "ArrowLeft",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "ArrowDown": {
+    "art": "ArrowDown",
+    "shape": "ArrowDown",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "ArrowRight": {
+    "art": "ArrowRight",
+    "shape": "ArrowRight",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "sand"
+  },
+  "Numpad0": {
+    "art": "Numpad0",
+    "shape": "Numpad0",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  },
+  "NumpadDecimal": {
+    "art": "NumpadDecimal",
+    "shape": "NumpadDecimal",
+    "kit": "tut-flying-bird",
+    "row": 1,
+    "fitRow": 1,
+    "color": "linen"
+  }
+}

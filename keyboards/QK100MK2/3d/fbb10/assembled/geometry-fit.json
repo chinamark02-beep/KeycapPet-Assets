@@ -1,0 +1,802 @@
+{
+  "Escape": {
+    "art": "Escape",
+    "shape": "Escape",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "F1": {
+    "art": "F1",
+    "shape": "F1",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F2": {
+    "art": "F2",
+    "shape": "F2",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F3": {
+    "art": "F3",
+    "shape": "F3",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F4": {
+    "art": "F4",
+    "shape": "F4",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F5": {
+    "art": "F5",
+    "shape": "F5",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "F6": {
+    "art": "F6",
+    "shape": "F6",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "F7": {
+    "art": "F7",
+    "shape": "F7",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "F8": {
+    "art": "F8",
+    "shape": "F8",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "F9": {
+    "art": "F9",
+    "shape": "F9",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F10": {
+    "art": "F10",
+    "shape": "F10",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F11": {
+    "art": "F11",
+    "shape": "F11",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "F12": {
+    "art": "F12",
+    "shape": "F12",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Home": {
+    "art": "Home",
+    "shape": "Home",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "End": {
+    "art": "End",
+    "shape": "F1",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "PrintScreen": {
+    "art": "PrintScreen",
+    "shape": "PrintScreen",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "Backquote": {
+    "art": "Backquote",
+    "shape": "Backquote",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit1": {
+    "art": "Digit1",
+    "shape": "Digit1",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit2": {
+    "art": "Digit2",
+    "shape": "Digit2",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit3": {
+    "art": "Digit3",
+    "shape": "Digit3",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit4": {
+    "art": "Digit4",
+    "shape": "Digit4",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit5": {
+    "art": "Digit5",
+    "shape": "Digit5",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit6": {
+    "art": "Digit6",
+    "shape": "Digit6",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit7": {
+    "art": "Digit7",
+    "shape": "Digit7",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit8": {
+    "art": "Digit8",
+    "shape": "Digit8",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit9": {
+    "art": "Digit9",
+    "shape": "Digit9",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Digit0": {
+    "art": "Digit0",
+    "shape": "Digit0",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Minus": {
+    "art": "Minus",
+    "shape": "Minus",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Equal": {
+    "art": "Equal",
+    "shape": "Equal",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "ivory"
+  },
+  "Backspace": {
+    "art": "Backspace",
+    "shape": "Backspace",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "Delete": {
+    "art": "Delete",
+    "shape": "F1",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "NumLock": {
+    "art": "NumLock",
+    "shape": "NumLock",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "NumpadDivide": {
+    "art": "NumpadDivide",
+    "shape": "NumpadDivide",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "NumpadMultiply": {
+    "art": "NumpadMultiply",
+    "shape": "NumpadMultiply",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "NumpadSubtract": {
+    "art": "NumpadSubtract",
+    "shape": "NumpadSubtract",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 4,
+    "color": "warmgray"
+  },
+  "Tab": {
+    "art": "Tab",
+    "shape": "Tab",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "warmgray"
+  },
+  "KeyQ": {
+    "art": "KeyQ",
+    "shape": "KeyQ",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyW": {
+    "art": "KeyW",
+    "shape": "KeyW",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyE": {
+    "art": "KeyE",
+    "shape": "KeyE",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyR": {
+    "art": "KeyR",
+    "shape": "KeyR",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyT": {
+    "art": "KeyT",
+    "shape": "KeyT",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyY": {
+    "art": "KeyY",
+    "shape": "KeyY",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyU": {
+    "art": "KeyU",
+    "shape": "KeyU",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyI": {
+    "art": "KeyI",
+    "shape": "KeyI",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyO": {
+    "art": "KeyO",
+    "shape": "KeyO",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "KeyP": {
+    "art": "KeyP",
+    "shape": "KeyP",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "BracketLeft": {
+    "art": "BracketLeft",
+    "shape": "BracketLeft",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "BracketRight": {
+    "art": "BracketRight",
+    "shape": "BracketRight",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "Backslash": {
+    "art": "Backslash",
+    "shape": "Backslash",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "PageUp": {
+    "art": "PageUp",
+    "shape": "KeyQ",
+    "kit": "fbb-geometry",
+    "row": 4,
+    "fitRow": 3,
+    "color": "warmgray"
+  },
+  "Numpad7": {
+    "art": "Numpad7",
+    "shape": "Numpad7",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "Numpad8": {
+    "art": "Numpad8",
+    "shape": "Numpad8",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "Numpad9": {
+    "art": "Numpad9",
+    "shape": "Numpad9",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "ivory"
+  },
+  "NumpadAdd": {
+    "art": "NumpadAdd",
+    "shape": "NumpadAdd",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 3,
+    "color": "warmgray"
+  },
+  "CapsLock": {
+    "art": "CapsLock",
+    "shape": "CapsLock",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "warmgray"
+  },
+  "KeyA": {
+    "art": "KeyA",
+    "shape": "KeyA",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyS": {
+    "art": "KeyS",
+    "shape": "KeyS",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyD": {
+    "art": "KeyD",
+    "shape": "KeyD",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyF": {
+    "art": "KeyF",
+    "shape": "KeyF",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyG": {
+    "art": "KeyG",
+    "shape": "KeyG",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyH": {
+    "art": "KeyH",
+    "shape": "KeyH",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyJ": {
+    "art": "KeyJ",
+    "shape": "KeyJ",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyK": {
+    "art": "KeyK",
+    "shape": "KeyK",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "KeyL": {
+    "art": "KeyL",
+    "shape": "KeyL",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "Semicolon": {
+    "art": "Semicolon",
+    "shape": "Semicolon",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "Quote": {
+    "art": "Quote",
+    "shape": "Quote",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "Enter": {
+    "art": "Enter",
+    "shape": "Enter",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "warmgray"
+  },
+  "PageDown": {
+    "art": "PageDown",
+    "shape": "KeyA",
+    "kit": "fbb-geometry",
+    "row": 3,
+    "fitRow": 2,
+    "color": "warmgray"
+  },
+  "Numpad4": {
+    "art": "Numpad4",
+    "shape": "Numpad4",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "Numpad5": {
+    "art": "Numpad5",
+    "shape": "Numpad5",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "Numpad6": {
+    "art": "Numpad6",
+    "shape": "Numpad6",
+    "kit": "fbb-geometry",
+    "row": 2,
+    "fitRow": 2,
+    "color": "ivory"
+  },
+  "ShiftLeft": {
+    "art": "ShiftLeft",
+    "shape": "ShiftLeft",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "KeyZ": {
+    "art": "KeyZ",
+    "shape": "KeyZ",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyX": {
+    "art": "KeyX",
+    "shape": "KeyX",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyC": {
+    "art": "KeyC",
+    "shape": "KeyC",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyV": {
+    "art": "KeyV",
+    "shape": "KeyV",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyB": {
+    "art": "KeyB",
+    "shape": "KeyB",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyN": {
+    "art": "KeyN",
+    "shape": "KeyN",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "KeyM": {
+    "art": "KeyM",
+    "shape": "KeyM",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "Comma": {
+    "art": "Comma",
+    "shape": "Comma",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "Period": {
+    "art": "Period",
+    "shape": "Period",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "Slash": {
+    "art": "Slash",
+    "shape": "Slash",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "ShiftRight": {
+    "art": "ShiftRight",
+    "shape": "ShiftRight",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "ArrowUp": {
+    "art": "ArrowUp",
+    "shape": "ArrowUp",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "Numpad1": {
+    "art": "Numpad1",
+    "shape": "Numpad1",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "Numpad2": {
+    "art": "Numpad2",
+    "shape": "Numpad2",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "Numpad3": {
+    "art": "Numpad3",
+    "shape": "Numpad3",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "NumpadEnter": {
+    "art": "NumpadEnter",
+    "shape": "NumpadEnter",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "ControlLeft": {
+    "art": "ControlLeft",
+    "shape": "ControlLeft",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "MetaLeft": {
+    "art": "MetaLeft",
+    "shape": "MetaLeft",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "AltLeft": {
+    "art": "AltLeft",
+    "shape": "AltLeft",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "Space": {
+    "art": "Space",
+    "shape": "Space",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "AltRight": {
+    "art": "AltRight",
+    "shape": "AltRight",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "MetaRight": {
+    "art": "MetaRight",
+    "shape": "MetaRight",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "Fn": {
+    "art": "Fn1",
+    "shape": "Fn1",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "ArrowLeft": {
+    "art": "ArrowLeft",
+    "shape": "ArrowLeft",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "ArrowDown": {
+    "art": "ArrowDown",
+    "shape": "ArrowDown",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "ArrowRight": {
+    "art": "ArrowRight",
+    "shape": "ArrowRight",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "warmgray"
+  },
+  "Numpad0": {
+    "art": "Numpad0",
+    "shape": "Numpad0",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  },
+  "NumpadDecimal": {
+    "art": "NumpadDecimal",
+    "shape": "NumpadDecimal",
+    "kit": "fbb-geometry",
+    "row": 1,
+    "fitRow": 1,
+    "color": "ivory"
+  }
+}

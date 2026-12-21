@@ -1,0 +1,96 @@
+{
+  "red": {
+    "name": "QK100 Mk2 · FBB 红警",
+    "source": "fbb-red-alert",
+    "kitSha256": "26782ca2385236fda2fb9273ce4fb4e7ceba21be317909eb07de45ae467059a0",
+    "mapSha256": "7de2b24b426e248aeffd5b7447dcc421dee4309a1e6a683cc1ad604a8c36f36d",
+    "palette": {
+      "ivory": "#e5dfd0",
+      "grey": "#a5a39a",
+      "alert": "#ac2426"
+    },
+    "refs": {
+      "FBB红警.png": "c621fd45fb8b178580a9d0dfdecfb10f94191fb8115333c22c9dfe31c41d3268"
+    },
+    "adapted": [
+      "End"
+    ],
+    "model": {
+      "model": "qk100mk2-red",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 99,
+      "frontPrints": 0,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "c411b676460ff6198a823e7ef8a14ea6cfb8bc7768a870da903c808dfc299ed6"
+  },
+  "french": {
+    "name": "QK100 Mk2 · FBB 法语",
+    "source": "fbb-french",
+    "kitSha256": "fbc9363689e506a1a312213f6e7da9c34e7f1aa4b9d1a04e05330496bed5568a",
+    "mapSha256": "4a6e0356ec7e27fbe08c917b42487ea6eab968c83d2259ec98adff18dca3e43b",
+    "palette": {
+      "cream": "#e1dbcf",
+      "grey": "#aaa799",
+      "rouge": "#941f21",
+      "navy": "#113b6e"
+    },
+    "refs": {
+      "FBB法语.png": "0f4c3c61d978c365a19f65031a671fafde16617b79c442b62a624cdc1893300e"
+    },
+    "adapted": [
+      "End"
+    ],
+    "model": {
+      "model": "qk100mk2-french",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 100,
+      "frontPrints": 0,
+      "materials": 100,
+      "embeddedImages": 102,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "39624964a6f573cd615e98aa12d192b0d2b6700b77d11d23d38bcef088c9afac"
+  },
+  "geometry": {
+    "name": "QK100 Mk2 · FBB 几何",
+    "source": "fbb-geometry",
+    "kitSha256": "892d5d3c8419b1e60ffec8853aeb59ff4a386125de1a8426c2da3a54096c517b",
+    "mapSha256": "1bd623e771ec56fb13d11b2e5df4611220a055176d16f1131128d0fdc029eeec",
+    "palette": {
+      "ivory": "#dedad1",
+      "warmgray": "#afa99e",
+      "ocean": "#056695"
+    },
+    "refs": {
+      "FBB几何.png": "4b36283d78578e8d5d95f100c5f240eb9fc39bb9cdb6849a0cd9e19de01126a7"
+    },
+    "adapted": [
+      "End",
+      "Delete",
+      "PageUp",
+      "PageDown"
+    ],
+    "model": {
+      "model": "qk100mk2-geometry",
+      "keys": 100,
+      "geometries": 19,
+      "verifiedSourcePrints": 141,
+      "frontPrints": 44,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "589c59e7f9e5fa94f1b1f11de81ed8318122645b47dcace053fc16e0b074a0a9"
+  }
+}

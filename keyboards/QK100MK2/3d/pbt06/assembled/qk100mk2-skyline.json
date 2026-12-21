@@ -1,0 +1,11 @@
+{
+  "model": "qk100mk2-skyline",
+  "keys": 100,
+  "geometries": 16,
+  "verifiedSourcePrints": 99,
+  "materials": 100,
+  "embeddedImages": 101,
+  "sections": {
+    "base": 100
+  }
+}

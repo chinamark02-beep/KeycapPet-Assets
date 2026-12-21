@@ -1,0 +1,31 @@
+{
+  "name": "QK100 Mk2 · FBB 法语",
+  "source": "fbb-french",
+  "kitSha256": "fbc9363689e506a1a312213f6e7da9c34e7f1aa4b9d1a04e05330496bed5568a",
+  "mapSha256": "4a6e0356ec7e27fbe08c917b42487ea6eab968c83d2259ec98adff18dca3e43b",
+  "palette": {
+    "cream": "#e1dbcf",
+    "grey": "#aaa799",
+    "rouge": "#941f21",
+    "navy": "#113b6e"
+  },
+  "refs": {
+    "FBB法语.png": "0f4c3c61d978c365a19f65031a671fafde16617b79c442b62a624cdc1893300e"
+  },
+  "adapted": [
+    "End"
+  ],
+  "model": {
+    "model": "qk100mk2-french",
+    "keys": 100,
+    "geometries": 16,
+    "verifiedSourcePrints": 100,
+    "frontPrints": 0,
+    "materials": 100,
+    "embeddedImages": 102,
+    "sections": {
+      "base": 100
+    }
+  },
+  "sha256": "39624964a6f573cd615e98aa12d192b0d2b6700b77d11d23d38bcef088c9afac"
+}

@@ -1,0 +1,878 @@
+{
+  "blue": {
+    "name": "Aquamarine Blue",
+    "keys": {
+      "Escape": {
+        "cap": "#3667ad",
+        "ink": "#f1f6ff"
+      },
+      "F1": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F2": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F3": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F4": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F5": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F6": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F7": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F8": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F9": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F10": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F11": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "F12": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Home": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "End": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "PrintScreen": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Backquote": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit1": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit2": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit3": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit4": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit5": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit6": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit7": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit8": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit9": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Digit0": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Minus": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Equal": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Backspace": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "Delete": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "NumLock": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "NumpadDivide": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "NumpadMultiply": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "NumpadSubtract": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "Tab": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "KeyQ": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyW": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyE": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyR": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyT": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyY": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyU": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyI": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyO": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyP": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "BracketLeft": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "BracketRight": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Backslash": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "PageUp": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "Numpad7": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad8": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad9": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "NumpadAdd": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "CapsLock": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "KeyA": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyS": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyD": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyF": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyG": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyH": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyJ": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyK": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyL": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Semicolon": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Quote": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Enter": {
+        "cap": "#3667ad",
+        "ink": "#f1f6ff"
+      },
+      "PageDown": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "Numpad4": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad5": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad6": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "ShiftLeft": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "KeyZ": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyX": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyC": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyV": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyB": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyN": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "KeyM": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Comma": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Period": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Slash": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "ShiftRight": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "ArrowUp": {
+        "cap": "#a8c9e9",
+        "ink": "#244262"
+      },
+      "Numpad1": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad2": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "Numpad3": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "NumpadEnter": {
+        "cap": "#3667ad",
+        "ink": "#f1f6ff"
+      },
+      "ControlLeft": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "MetaLeft": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "AltLeft": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "Space": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "AltRight": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "MetaRight": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "Fn": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "ArrowLeft": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "ArrowDown": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "ArrowRight": {
+        "cap": "#b5d2ee",
+        "ink": "#244262"
+      },
+      "Numpad0": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      },
+      "NumpadDecimal": {
+        "cap": "#edf6ff",
+        "ink": "#275484"
+      }
+    },
+    "case": {
+      "pink": "#bed3ea",
+      "shade": "#162337",
+      "rose": "#c9cdd3",
+      "trim": "#828d9d",
+      "silk": "#e2e6ee",
+      "polished": "#9ca6b3",
+      "rimmed": "#e2e8f1",
+      "mirror": "#d7dce2",
+      "satin": "#d2dce7",
+      "gasket": "#46515f",
+      "dark": "#232b37",
+      "smoke": "#1d222b",
+      "touch": "#464a50",
+      "black": "#0e1015",
+      "foil": "#bfc3c7",
+      "chrome": "#eff2f6",
+      "rubber": "#93979d"
+    },
+    "special": {
+      "rgb.button": "#e1e5eb",
+      "rgb.plate": "#d0d3da",
+      "strip.nameplate": "#b4bac1",
+      "strip.glyph": "#e5e7e9",
+      "strip.symbol0": "#e5e7e9",
+      "strip.symbol1": "#e5e7e9",
+      "strip.back": "#ccd1d7",
+      "lower.weight": "#d6d9dd",
+      "lower.slider.0": "#b9d5ed",
+      "lower.slider.1": "#b9d5ed",
+      "lower.hatchscrew.0": "#9daec2",
+      "lower.hatchscrew.1": "#9daec2"
+    }
+  },
+  "silver": {
+    "name": "Radiant Silver",
+    "keys": {
+      "Escape": {
+        "cap": "#69696c",
+        "ink": "#181819"
+      },
+      "F1": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F2": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F3": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F4": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F5": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "F6": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "F7": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "F8": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "F9": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F10": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F11": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "F12": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Home": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "End": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "PrintScreen": {
+        "cap": "#e6af4b",
+        "ink": "#232326"
+      },
+      "Backquote": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit1": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit2": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit3": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit4": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit5": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit6": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit7": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit8": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit9": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Digit0": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Minus": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Equal": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Backspace": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "Delete": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "NumLock": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "NumpadDivide": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "NumpadMultiply": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "NumpadSubtract": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "Tab": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "KeyQ": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyW": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyE": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyR": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyT": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyY": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyU": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyI": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyO": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyP": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "BracketLeft": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "BracketRight": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Backslash": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "PageUp": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "Numpad7": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad8": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad9": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "NumpadAdd": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "CapsLock": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "KeyA": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyS": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyD": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyF": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyG": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyH": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyJ": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyK": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyL": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Semicolon": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Quote": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Enter": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "PageDown": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "Numpad4": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad5": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad6": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "ShiftLeft": {
+        "cap": "#e6af4b",
+        "ink": "#232326"
+      },
+      "KeyZ": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyX": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyC": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyV": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyB": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyN": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "KeyM": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Comma": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Period": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Slash": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "ShiftRight": {
+        "cap": "#e6af4b",
+        "ink": "#232326"
+      },
+      "ArrowUp": {
+        "cap": "#e6af4b",
+        "ink": "#232326"
+      },
+      "Numpad1": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad2": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "Numpad3": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "NumpadEnter": {
+        "cap": "#b2b2b3",
+        "ink": "#232326"
+      },
+      "ControlLeft": {
+        "cap": "#658bc1",
+        "ink": "#232326"
+      },
+      "MetaLeft": {
+        "cap": "#e9c3bd",
+        "ink": "#232326"
+      },
+      "AltLeft": {
+        "cap": "#bcbcbf",
+        "ink": "#232326"
+      },
+      "Space": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "AltRight": {
+        "cap": "#bcbcbf",
+        "ink": "#232326"
+      },
+      "MetaRight": {
+        "cap": "#e9c3bd",
+        "ink": "#232326"
+      },
+      "Fn": {
+        "cap": "#658bc1",
+        "ink": "#232326"
+      },
+      "ArrowLeft": {
+        "cap": "#658bc1",
+        "ink": "#232326"
+      },
+      "ArrowDown": {
+        "cap": "#e9c3bd",
+        "ink": "#232326"
+      },
+      "ArrowRight": {
+        "cap": "#658bc1",
+        "ink": "#232326"
+      },
+      "Numpad0": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      },
+      "NumpadDecimal": {
+        "cap": "#f4f4f4",
+        "ink": "#232326"
+      }
+    },
+    "case": {
+      "pink": "#f0f1f3",
+      "shade": "#1b1b1e",
+      "rose": "#929296",
+      "trim": "#56565a",
+      "silk": "#bababf",
+      "polished": "#707074",
+      "rimmed": "#d5d5d9",
+      "mirror": "#cdced0",
+      "satin": "#aaabae",
+      "gasket": "#434345",
+      "dark": "#262629",
+      "smoke": "#1e1e22",
+      "touch": "#414144",
+      "black": "#0f0f11",
+      "foil": "#98989a",
+      "chrome": "#efeff1",
+      "rubber": "#6e6e71"
+    },
+    "special": {
+      "rgb.button": "#da4d29",
+      "rgb.plate": "#959598",
+      "strip.nameplate": "#858589",
+      "strip.glyph": "#e3e3e5",
+      "strip.symbol0": "#e3e3e5",
+      "strip.symbol1": "#e3e3e5",
+      "strip.back": "#909094",
+      "lower.weight": "#9da0a6",
+      "lower.slider.0": "#dc4c27",
+      "lower.slider.1": "#dc4c27",
+      "lower.hatchscrew.0": "#b3b3b6",
+      "lower.hatchscrew.1": "#b3b3b6"
+    }
+  }
+}

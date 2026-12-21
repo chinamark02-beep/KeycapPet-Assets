@@ -1,0 +1,149 @@
+{
+  "stock-pink-top": {
+    "visible": 100,
+    "projection": "OrthographicCamera",
+    "mae": 0.1118,
+    "changedPixels": 52591
+  },
+  "stock-pink-typing": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0925,
+    "changedPixels": 51903,
+    "blankCrownLuma": {
+      "KeyA": 219.8,
+      "KeyF": 236.8,
+      "KeyH": 240.6,
+      "KeyL": 239.6,
+      "Quote": 235.8,
+      "Numpad4": 224.0,
+      "Numpad6": 218.9
+    }
+  },
+  "stock-pink-front": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.2033,
+    "changedPixels": 36860
+  },
+  "stock-pink-left": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.165,
+    "changedPixels": 35882
+  },
+  "stock-pink-rear": {
+    "visible": 16,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0126,
+    "changedPixels": 669
+  },
+  "ancore-light-top": {
+    "visible": 100,
+    "projection": "OrthographicCamera",
+    "mae": 0.1116,
+    "changedPixels": 52591
+  },
+  "ancore-light-typing": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0922,
+    "changedPixels": 51903
+  },
+  "ancore-light-front": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.2032,
+    "changedPixels": 36844
+  },
+  "ancore-light-left": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.165,
+    "changedPixels": 35862
+  },
+  "ancore-light-rear": {
+    "visible": 16,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0126,
+    "changedPixels": 669
+  },
+  "stock-blue-top": {
+    "visible": 100,
+    "projection": "OrthographicCamera",
+    "mae": 0.1079,
+    "changedPixels": 52589
+  },
+  "stock-blue-typing": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0909,
+    "changedPixels": 51907,
+    "blankCrownLuma": {
+      "KeyA": 218.1,
+      "KeyF": 234.9,
+      "KeyH": 237.7,
+      "KeyL": 237.7,
+      "Quote": 234.9,
+      "Numpad4": 224.0,
+      "Numpad6": 218.6
+    }
+  },
+  "stock-blue-front": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.1878,
+    "changedPixels": 36865
+  },
+  "stock-blue-left": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.1518,
+    "changedPixels": 35889
+  },
+  "stock-blue-rear": {
+    "visible": 16,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0134,
+    "changedPixels": 669
+  },
+  "stock-silver-top": {
+    "visible": 100,
+    "projection": "OrthographicCamera",
+    "mae": 0.1088,
+    "changedPixels": 52578
+  },
+  "stock-silver-typing": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0918,
+    "changedPixels": 51898,
+    "blankCrownLuma": {
+      "KeyA": 219.1,
+      "KeyF": 241.1,
+      "KeyH": 244.9,
+      "KeyL": 244.1,
+      "Quote": 240.8,
+      "Numpad4": 225.1,
+      "Numpad6": 219.1
+    }
+  },
+  "stock-silver-front": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.1979,
+    "changedPixels": 36795
+  },
+  "stock-silver-left": {
+    "visible": 100,
+    "projection": "PerspectiveCamera",
+    "mae": 0.1634,
+    "changedPixels": 35835
+  },
+  "stock-silver-rear": {
+    "visible": 16,
+    "projection": "PerspectiveCamera",
+    "mae": 0.0165,
+    "changedPixels": 669
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "red": {
+    "set": {
+      "model": "fbb-red-alert",
+      "keys": 145,
+      "geometries": 23,
+      "verifiedSourcePrints": 141,
+      "frontPrints": 0,
+      "materials": 142,
+      "embeddedImages": 143,
+      "sections": {
+        "base": 87,
+        "compat": 23,
+        "pad": 17,
+        "space": 2,
+        "novel": 16
+      }
+    },
+    "model": {
+      "counts": {
+        "meshes": 579,
+        "keys": 100,
+        "marks": 99,
+        "display": 1,
+        "dots": 25,
+        "bars": 9,
+        "switches": 100,
+        "silver": true
+      },
+      "matchedKeycapMaterialMaps": 100,
+      "maxDeviationMM": 1.9073486328125e-06,
+      "dimensionsMm": [
+        415.05,
+        38.655,
+        131.594
+      ],
+      "bytes": 21981296,
+      "sha256": "b47408b8655b1859116c3ce4a390ac689275207207ec94c9a0e82971d3f3cde8",
+      "matchedMountedBinary": true
+    },
+    "web": {
+      "active": "阳极银　×　FBB 红警",
+      "visible": 100,
+      "pose": "typing",
+      "metalness": 0.92,
+      "roughness": 0.358,
+      "frame": "#f0f1f3",
+      "palette": "#f0f1f3",
+      "leftView": {
+        "azimuth": -31.78,
+        "elevation": 49,
+        "roll": 20
+      },
+      "leftMatrix": [
+        0.9347550342899373,
+        -0.24607187991223742,
+        0.25628432606399404,
+        0,
+        0.08276069418577345,
+        0.8522934505617883,
+        0.5164751123020058,
+        0,
+        -0.3455194543980224,
+        -0.46156744257577137,
+        0.8170506732061085,
+        0,
+        -109.42118162104066,
+        -488.8023901727028,
+        739.3272015546814,
+        1
+      ],
+      "travel": 100,
+      "atRest": 100
+    },
+    "matchedViews": 12,
+    "nav": [
+      "End"
+    ],
+    "menu": {
+      "model": "QK100 Mk2",
+      "color": "亮银",
+      "keycaps": "FBB 红警"
+    },
+    "rgb": [
+      "top",
+      "typing",
+      "front",
+      "left",
+      "rear"
+    ],
+    "keycapModelHash": "63da92dfe89a641aa582aa264d65db0b08c1d0ceaf9fb6b2c9d099fb096f3df5"
+  },
+  "french": {
+    "set": {
+      "model": "fbb-french",
+      "keys": 147,
+      "geometries": 23,
+      "verifiedSourcePrints": 147,
+      "frontPrints": 0,
+      "materials": 147,
+      "embeddedImages": 149,
+      "sections": {
+        "base": 87,
+        "compat": 27,
+        "pad": 17,
+        "space": 2,
+        "novel": 14
+      }
+    },
+    "model": {
+      "counts": {
+        "meshes": 579,
+        "keys": 100,
+        "marks": 100,
+        "display": 1,
+        "dots": 25,
+        "bars": 9,
+        "switches": 100,
+        "silver": true
+      },
+      "matchedKeycapMaterialMaps": 100,
+      "maxDeviationMM": 1.9073486328125e-06,
+      "dimensionsMm": [
+        415.05,
+        38.655,
+        131.594
+      ],
+      "bytes": 22297124,
+      "sha256": "611c5a24344bc78da5151d69b0c945beef4fa16fefa6a2bc16f5972325c28060",
+      "matchedMountedBinary": true
+    },
+    "web": {
+      "active": "阳极银　×　FBB 法语",
+      "visible": 100,
+      "pose": "typing",
+      "metalness": 0.92,
+      "roughness": 0.358,
+      "frame": "#f0f1f3",
+      "palette": "#f0f1f3",
+      "leftView": {
+        "azimuth": -31.78,
+        "elevation": 49,
+        "roll": 20
+      },
+      "leftMatrix": [
+        0.9347550342899373,
+        -0.24607187991223742,
+        0.25628432606399404,
+        0,
+        0.08276069418577345,
+        0.8522934505617883,
+        0.5164751123020058,
+        0,
+        -0.3455194543980224,
+        -0.46156744257577137,
+        0.8170506732061085,
+        0,
+        -109.42118162104066,
+        -488.8023901727028,
+        739.3272015546814,
+        1
+      ],
+      "travel": 100,
+      "atRest": 100
+    },
+    "matchedViews": 12,
+    "nav": [
+      "End"
+    ],
+    "menu": {
+      "model": "QK100 Mk2",
+      "color": "亮银",
+      "keycaps": "FBB 法语"
+    },
+    "rgb": [
+      "top",
+      "typing",
+      "front",
+      "left",
+      "rear"
+    ],
+    "keycapModelHash": "a1d545d94a0891d4a389feabcc6ac9d149b8255b56aa2853d5160913dac43707"
+  },
+  "geometry": {
+    "set": {
+      "model": "fbb-geometry",
+      "keys": 145,
+      "geometries": 28,
+      "verifiedSourcePrints": 194,
+      "frontPrints": 55,
+      "materials": 142,
+      "embeddedImages": 143,
+      "sections": {
+        "base": 87,
+        "compat": 19,
+        "pad": 17,
+        "space": 2,
+        "novel": 20
+      }
+    },
+    "model": {
+      "counts": {
+        "meshes": 579,
+        "keys": 100,
+        "marks": 99,
+        "display": 1,
+        "dots": 25,
+        "bars": 9,
+        "switches": 100,
+        "silver": true
+      },
+      "matchedKeycapMaterialMaps": 100,
+      "maxDeviationMM": 1.9073486328125e-06,
+      "dimensionsMm": [
+        415.05,
+        38.655,
+        131.594
+      ],
+      "bytes": 22602716,
+      "sha256": "c51b8d319f8bd3772540a9e78daec8e4181976b459e93aa7f8e2e9ed4318a11d",
+      "matchedMountedBinary": true
+    },
+    "web": {
+      "active": "阳极银　×　FBB 几何",
+      "visible": 100,
+      "pose": "typing",
+      "metalness": 0.92,
+      "roughness": 0.358,
+      "frame": "#f0f1f3",
+      "palette": "#f0f1f3",
+      "leftView": {
+        "azimuth": -31.78,
+        "elevation": 49,
+        "roll": 20
+      },
+      "leftMatrix": [
+        0.9347550342899373,
+        -0.24607187991223742,
+        0.25628432606399404,
+        0,
+        0.08276069418577345,
+        0.8522934505617883,
+        0.5164751123020058,
+        0,
+        -0.3455194543980224,
+        -0.46156744257577137,
+        0.8170506732061085,
+        0,
+        -109.42118162104066,
+        -488.8023901727028,
+        739.3272015546814,
+        1
+      ],
+      "travel": 100,
+      "atRest": 100
+    },
+    "matchedViews": 12,
+    "nav": [
+      "End",
+      "Delete",
+      "PageUp",
+      "PageDown"
+    ],
+    "menu": {
+      "model": "QK100 Mk2",
+      "color": "亮银",
+      "keycaps": "FBB 几何"
+    },
+    "rgb": [
+      "top",
+      "typing",
+      "front",
+      "left",
+      "rear"
+    ],
+    "keycapModelHash": "58330c4afd528f68d9d0282a035fcc7612f34668ebc8ea266a663984803033b1"
+  }
+}

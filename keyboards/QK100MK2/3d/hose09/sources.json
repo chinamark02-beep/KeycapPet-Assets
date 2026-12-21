@@ -1,0 +1,39 @@
+{
+  "hose": {
+    "name": "QK100 Mk2 · 怪物橡皮管",
+    "source": "monster-rubber-hose",
+    "kitSha256": "500f8b0e90a431e8e082b93c4e17e555e46fa6b3d4aa7c4988654cf08fe273d8",
+    "mapSha256": "184216e7131e5fa876c90aa6506b43cf01089ce22f34bf85cf0c42a76d662ba5",
+    "palette": {
+      "white": "#efebed",
+      "pearl": "#e1ddd9",
+      "mint": "#cfeabb",
+      "sky": "#70c4ee",
+      "apricot": "#f4c78b",
+      "lilac": "#bc9adc",
+      "berry": "#ed88b1"
+    },
+    "refs": {
+      "橡皮管 (1).png": "73db7c6dc9f7e3637a1cdc2a8de7fef324a0690803ab709c24bc65e22591ba88",
+      "橡皮管 (2).png": "10f65e717524eb40a0344617730b21c45dc792a648a6381676db4f0d2115d257"
+    },
+    "adapted": [
+      "End",
+      "Delete",
+      "PageUp",
+      "PageDown"
+    ],
+    "model": {
+      "model": "qk100mk2-hose",
+      "keys": 100,
+      "geometries": 16,
+      "verifiedSourcePrints": 99,
+      "materials": 100,
+      "embeddedImages": 101,
+      "sections": {
+        "base": 100
+      }
+    },
+    "sha256": "5a9f5ac7e96102f7db4380d5e7a9914bc29703ca26b3c8d718b6ae5196994856"
+  }
+}

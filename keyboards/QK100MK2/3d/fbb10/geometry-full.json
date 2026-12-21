@@ -1,0 +1,16 @@
+{
+  "model": "fbb-geometry",
+  "keys": 145,
+  "geometries": 28,
+  "verifiedSourcePrints": 194,
+  "frontPrints": 55,
+  "materials": 142,
+  "embeddedImages": 143,
+  "sections": {
+    "base": 87,
+    "compat": 19,
+    "pad": 17,
+    "space": 2,
+    "novel": 20
+  }
+}

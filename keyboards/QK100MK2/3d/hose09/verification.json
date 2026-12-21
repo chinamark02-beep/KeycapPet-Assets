@@ -1,0 +1,549 @@
+{
+  "views": {
+    "silver-hose-top": {
+      "visible": 100,
+      "projection": "OrthographicCamera",
+      "mae": 0.111,
+      "changedPixels": 52579
+    },
+    "silver-hose-typing": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.1005,
+      "changedPixels": 51969
+    },
+    "silver-hose-front": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.2018,
+      "changedPixels": 36807
+    },
+    "silver-hose-left": {
+      "visible": 100,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0825,
+      "changedPixels": 53031
+    },
+    "silver-hose-rear": {
+      "visible": 16,
+      "projection": "PerspectiveCamera",
+      "mae": 0.0161,
+      "changedPixels": 630
+    }
+  },
+  "nativeRGB": {
+    "executable": "51f18bf4f77c46aebbe59a1ec8a1f863c176f9cd13943c986825cf7a57c895dc",
+    "group": "silver-hose",
+    "ledProfile": "421c0fcfb0480322abe847efb2451785b65006411aa80608096a01d290eaea74",
+    "views": {
+      "top": {
+        "source": "F4",
+        "distant": "Backslash",
+        "travelSeconds": 0.2524766666666667,
+        "events": {
+          "off": [
+            "-",
+            "off",
+            0,
+            null
+          ],
+          "rainbow": [
+            "-",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "rainbow2": [
+            "-",
+            "rainbow",
+            0.77,
+            null
+          ],
+          "held": [
+            "F4=6,Backslash=6",
+            "off",
+            0,
+            null
+          ],
+          "heldRainbow": [
+            "F4=6,Backslash=6",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "mid": [
+            "F4=3",
+            "off",
+            0,
+            null
+          ],
+          "idle": [
+            "-",
+            "ripple",
+            0.1,
+            null
+          ],
+          "start": [
+            "-",
+            "ripple",
+            0.034,
+            "F4@0"
+          ],
+          "arrive": [
+            "-",
+            "ripple",
+            0.286477,
+            "F4@0"
+          ],
+          "double": [
+            "-",
+            "ripple",
+            0.034,
+            "F4@0,Backslash@0.003"
+          ],
+          "settled": [
+            "-",
+            "ripple",
+            1.55,
+            "F4@0,Backslash@0.003"
+          ]
+        },
+        "widths": {
+          "640": {
+            "startAtSource": 73,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 121,
+            "rainbowPixels": 49626,
+            "chordLightPixels": 49622,
+            "overlapPixels": 2542,
+            "idleMismatch": 0
+          },
+          "1010": {
+            "startAtSource": 114,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 116,
+            "rainbowPixels": 120373
+          }
+        },
+        "addresses": 100
+      },
+      "typing": {
+        "source": "AltLeft",
+        "distant": "ArrowRight",
+        "travelSeconds": 0.31456012345679013,
+        "events": {
+          "off": [
+            "-",
+            "off",
+            0,
+            null
+          ],
+          "rainbow": [
+            "-",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "rainbow2": [
+            "-",
+            "rainbow",
+            0.77,
+            null
+          ],
+          "held": [
+            "AltLeft=6,ArrowRight=6",
+            "off",
+            0,
+            null
+          ],
+          "heldRainbow": [
+            "AltLeft=6,ArrowRight=6",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "mid": [
+            "AltLeft=3",
+            "off",
+            0,
+            null
+          ],
+          "idle": [
+            "-",
+            "ripple",
+            0.1,
+            null
+          ],
+          "start": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0"
+          ],
+          "arrive": [
+            "-",
+            "ripple",
+            0.34856,
+            "AltLeft@0"
+          ],
+          "double": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0,ArrowRight@0.003"
+          ],
+          "settled": [
+            "-",
+            "ripple",
+            1.55,
+            "AltLeft@0,ArrowRight@0.003"
+          ]
+        },
+        "widths": {
+          "640": {
+            "startAtSource": 119,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 111,
+            "rainbowPixels": 44934,
+            "chordLightPixels": 44901,
+            "overlapPixels": 2041,
+            "idleMismatch": 0
+          },
+          "1010": {
+            "startAtSource": 147,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 140,
+            "rainbowPixels": 109489
+          }
+        },
+        "addresses": 100
+      },
+      "front": {
+        "source": "AltLeft",
+        "distant": "ArrowRight",
+        "travelSeconds": 0.31456012345679013,
+        "events": {
+          "off": [
+            "-",
+            "off",
+            0,
+            null
+          ],
+          "rainbow": [
+            "-",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "rainbow2": [
+            "-",
+            "rainbow",
+            0.77,
+            null
+          ],
+          "held": [
+            "AltLeft=6,ArrowRight=6",
+            "off",
+            0,
+            null
+          ],
+          "heldRainbow": [
+            "AltLeft=6,ArrowRight=6",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "mid": [
+            "AltLeft=3",
+            "off",
+            0,
+            null
+          ],
+          "idle": [
+            "-",
+            "ripple",
+            0.1,
+            null
+          ],
+          "start": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0"
+          ],
+          "arrive": [
+            "-",
+            "ripple",
+            0.34856,
+            "AltLeft@0"
+          ],
+          "double": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0,ArrowRight@0.003"
+          ],
+          "settled": [
+            "-",
+            "ripple",
+            1.55,
+            "AltLeft@0,ArrowRight@0.003"
+          ]
+        },
+        "widths": {
+          "640": {
+            "startAtSource": 70,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 64,
+            "rainbowPixels": 35002,
+            "chordLightPixels": 34898,
+            "overlapPixels": 1802,
+            "idleMismatch": 0
+          },
+          "1010": {
+            "startAtSource": 122,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 76,
+            "rainbowPixels": 84903
+          }
+        },
+        "addresses": 100
+      },
+      "left": {
+        "source": "AltLeft",
+        "distant": "Fn",
+        "travelSeconds": 0.2322453086419753,
+        "events": {
+          "off": [
+            "-",
+            "off",
+            0,
+            null
+          ],
+          "rainbow": [
+            "-",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "rainbow2": [
+            "-",
+            "rainbow",
+            0.77,
+            null
+          ],
+          "held": [
+            "AltLeft=6,Fn=6",
+            "off",
+            0,
+            null
+          ],
+          "heldRainbow": [
+            "AltLeft=6,Fn=6",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "mid": [
+            "AltLeft=3",
+            "off",
+            0,
+            null
+          ],
+          "idle": [
+            "-",
+            "ripple",
+            0.1,
+            null
+          ],
+          "start": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0"
+          ],
+          "arrive": [
+            "-",
+            "ripple",
+            0.266245,
+            "AltLeft@0"
+          ],
+          "double": [
+            "-",
+            "ripple",
+            0.034,
+            "AltLeft@0,Fn@0.003"
+          ],
+          "settled": [
+            "-",
+            "ripple",
+            1.55,
+            "AltLeft@0,Fn@0.003"
+          ]
+        },
+        "widths": {
+          "640": {
+            "startAtSource": 86,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 81,
+            "rainbowPixels": 42665,
+            "chordLightPixels": 42653,
+            "overlapPixels": 2115,
+            "idleMismatch": 0
+          },
+          "1010": {
+            "startAtSource": 105,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 118,
+            "rainbowPixels": 103941
+          }
+        },
+        "addresses": 100
+      },
+      "rear": {
+        "source": "F6",
+        "distant": "End",
+        "travelSeconds": 0.19966888888888887,
+        "events": {
+          "off": [
+            "-",
+            "off",
+            0,
+            null
+          ],
+          "rainbow": [
+            "-",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "rainbow2": [
+            "-",
+            "rainbow",
+            0.77,
+            null
+          ],
+          "held": [
+            "F6=6,End=6",
+            "off",
+            0,
+            null
+          ],
+          "heldRainbow": [
+            "F6=6,End=6",
+            "rainbow",
+            0.14,
+            null
+          ],
+          "mid": [
+            "F6=3",
+            "off",
+            0,
+            null
+          ],
+          "idle": [
+            "-",
+            "ripple",
+            0.1,
+            null
+          ],
+          "start": [
+            "-",
+            "ripple",
+            0.034,
+            "F6@0"
+          ],
+          "arrive": [
+            "-",
+            "ripple",
+            0.233669,
+            "F6@0"
+          ],
+          "double": [
+            "-",
+            "ripple",
+            0.034,
+            "F6@0,End@0.003"
+          ],
+          "settled": [
+            "-",
+            "ripple",
+            1.55,
+            "F6@0,End@0.003"
+          ]
+        },
+        "widths": {
+          "640": {
+            "startAtSource": 8,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 9,
+            "rainbowPixels": 1696,
+            "chordLightPixels": 1515,
+            "overlapPixels": 420,
+            "idleMismatch": 0
+          },
+          "1010": {
+            "startAtSource": 7,
+            "startAtDistant": 0,
+            "arrivalAtDistant": 8,
+            "rainbowPixels": 4189
+          }
+        },
+        "addresses": 16
+      }
+    }
+  },
+  "keyTravel": {
+    "hose-silver": {
+      "active": "亮银　×　橡皮管",
+      "visible": 100,
+      "pose": "typing",
+      "metalness": 0.92,
+      "roughness": 0.358,
+      "frame": "#f0f1f3",
+      "palette": "#f0f1f3",
+      "leftView": {
+        "azimuth": -31.78,
+        "elevation": 49,
+        "roll": 20
+      },
+      "leftMatrix": [
+        0.9347550342899373,
+        -0.24607187991223742,
+        0.25628432606399404,
+        0,
+        0.08276069418577345,
+        0.8522934505617883,
+        0.5164751123020058,
+        0,
+        -0.3455194543980224,
+        -0.46156744257577137,
+        0.8170506732061085,
+        0,
+        -109.42118162104066,
+        -488.8023901727028,
+        739.3272015546814,
+        1
+      ],
+      "travel": 100,
+      "atRest": 100
+    }
+  },
+  "files": {
+    "Keycaps.html": "e8ca157430f4ec3e0b2e3baf8c0c96040a24f2f0142acf45125eba0777daf4d5",
+    "Keycaps.png": "ffdd2814fc0e5a3b3edab3649ae447e47e009c06e24d9941e46a47e8c583be3a",
+    "Monster-Rubber-Hose.glb": "19bb16cd90f812746aa2cf609f403d5013bd552579245af0feecfbee73747e7d",
+    "QK100-Alpha.png": "216834f68c34580bff99131c4d4cc90108c35a94a7b66efd8a0fcbab8e7fec5a",
+    "QK100-Detail.png": "40523f2584b082723708531e32212536500fd318207468797462192120d2a179",
+    "QK100-Esc.png": "4641dcd207b0df0eed5133cfbc70d1bb96e87512c186c70e5148161961fa1f12",
+    "QK100-Front.png": "dc626a9c4afd7620a0040e74723719644239fd689b596d218705991170a9f408",
+    "QK100-Left.png": "eb579ca06d8bbcd74ae2773544921ea999de0f4dd4ddfa115f2b55c8d31f1d82",
+    "QK100-Pad.png": "d3b49d4ad0357b8dd38ba87dabab0afeaa1718846535e146320735481b212c85",
+    "QK100-Panel.png": "1dbac324c691fd8bd9b30472a438234602920f7faffbf2745c6bb94a421ad23b",
+    "QK100-Row.png": "28197af793ba49ca28c793c31fa488f1c218fb97102d9ffb8f868845462c772c",
+    "QK100-Silver-RubberHose.glb": "9ceea12b687fb52920a2fb012ddae2c4fdbf62baec5fd069f119ed103a06d6dd",
+    "QK100-Top.png": "d036ea343fd40627623fb1a1d75251d4d6fb597b7af8d81672f33846b2563ef6",
+    "QK100.html": "d386c36f9a21e96cbb16d63119c9a21938adb1c1055f2259cd5552d4e58976f1",
+    "QK100.png": "ac645aa93bfa749d44c7c7e8b879c9e13c99b011fd4473695a00e35368a839e8"
+  }
+}

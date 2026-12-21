@@ -1,0 +1,210 @@
+{
+  "kits": {
+    "monster-supernova": {
+      "model": "monster-supernova",
+      "keys": 181,
+      "geometries": 24,
+      "verifiedSourcePrints": 176,
+      "materials": 177,
+      "embeddedImages": 178,
+      "sections": {
+        "base": 87,
+        "pad": 17,
+        "compat": 25,
+        "space": 3,
+        "novel": 49
+      },
+      "name": "怪物超新星",
+      "sha256": "59a7c50cfacdb99f2440d071e93f33f4b904bfac2d5a5c9f0db92f3d565a3c70",
+      "fitted": {
+        "model": "qk100mk2-supernova-color03",
+        "keys": 100,
+        "geometries": 16,
+        "verifiedSourcePrints": 99,
+        "materials": 100,
+        "embeddedImages": 101,
+        "sections": {
+          "base": 100
+        }
+      },
+      "fittedSha256": "b7b119ac16d3c3ebb049869a85deea28e9d53e26e63c965de426bb95e3f58efe",
+      "sources": {
+        "怪物超新星 (1).png": "d346ec2c232163b7db0eb06981fee91a273907bfe74e395098e89a9bd096952a",
+        "怪物超新星 (2).png": "cdcfad9431b7665eb2e06495807dfa445311c90db0031ee19d708421be596973"
+      },
+      "lightDelta": {
+        "cocoa": 28,
+        "cream": 45,
+        "ember": 56,
+        "roast": 42,
+        "tan": 47
+      },
+      "adjustedRows": [
+        "End",
+        "Delete",
+        "PageUp",
+        "PageDown"
+      ]
+    },
+    "tut-skyline": {
+      "model": "tut-skyline",
+      "keys": 152,
+      "geometries": 23,
+      "verifiedSourcePrints": 148,
+      "materials": 149,
+      "embeddedImages": 150,
+      "sections": {
+        "base": 87,
+        "pad": 17,
+        "novel": 11,
+        "compat": 34,
+        "space": 3
+      },
+      "name": "土酱天际线",
+      "sha256": "4f9061e092e697c1c051e4cbb826da8489f2b2a22e30bec05a58eae9f224abec",
+      "fitted": {
+        "model": "qk100mk2-skyline",
+        "keys": 100,
+        "geometries": 16,
+        "verifiedSourcePrints": 99,
+        "materials": 100,
+        "embeddedImages": 101,
+        "sections": {
+          "base": 100
+        }
+      },
+      "fittedSha256": "98bb9e69d82fd52efff0d14ff2cf14b49afa12ec79b7e6b40a54d3a48047b621",
+      "sources": {
+        "土酱天际线.png": "d144dbe7bd1dd877461db956ea66e6bb529437ae0e87377f537e05e42db3a8df"
+      },
+      "lightDelta": {
+        "cloud": 32,
+        "navy": 50,
+        "sky": 69
+      },
+      "adjustedRows": []
+    }
+  },
+  "assembly": {
+    "nova": {
+      "active": "怪物超新星 · Color 03",
+      "visible": 100,
+      "pose": "typing",
+      "silver": 0.92,
+      "travel": 100,
+      "atRest": 100
+    },
+    "skyline": {
+      "active": "土酱天际线",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92,
+      "travel": 100,
+      "atRest": 100
+    },
+    "stock": {
+      "active": "亮银原配",
+      "visible": 100,
+      "pose": "front",
+      "silver": 0.92
+    }
+  },
+  "angles": {
+    "nova": {
+      "QK100-nova.png": "1439dbf87268ab947c94dd460edf529a7f314e2cf7be4f288e5692227350a5f6",
+      "QK100-nova-Top.png": "f9c683dcbf2d5b790ae50061a1b57c75a10c79b0458b0b5eacf649783e01f0cf",
+      "QK100-nova-Front.png": "a4f19c9722d7d89541a38c79ef9be1ccbf34c7d3687fdcfa49d47dfcd68fd2c9",
+      "QK100-nova-Left.png": "c069b826bbc991d5c5bd3adaeb190e9fdf94d0ac57e3a73860716bbe327cc00f",
+      "QK100-nova-Panel.png": "cbcf7db83272b7c2de63935ecd1cabf3977f613867007075a593262fbf351382",
+      "QK100-nova-Detail.png": "e2cf4b4e7353a93c786f2557b15c32a25883c3bbf0568ca9a80d0bd51b8fd4a4"
+    },
+    "skyline": {
+      "QK100-skyline.png": "86f4f75de4b45e51de33ad1f649b85e299188181522b0817ca011c61a87a1f1c",
+      "QK100-skyline-Top.png": "41672a238f970a8b0ec741281073782d280cf345ba6650ef029a22bf485f33e8",
+      "QK100-skyline-Front.png": "317110814532a7234f8628b07d66d51e5c052c49870f0bbbc7e2b3c1f110757d",
+      "QK100-skyline-Left.png": "dfaf6b0689e8b973fb92687da4ecc84d7621aec47f3bd235509d53171516bfac",
+      "QK100-skyline-Panel.png": "02bd445dfb6e584f0d3c5aebb6e7a92442fe40dd9b7d8945371b66b5e1f37e22",
+      "QK100-skyline-Detail.png": "b73c1afb809311504b66f5c739506dceb202afeaecaa948e095bb97eb0619ec7"
+    }
+  },
+  "samples": {
+    "nova": {
+      "trial": {
+        "typing": {
+          "ember": "#e77a5f",
+          "cream": "#efe9e5",
+          "tan": "#e2b798",
+          "roast": "#6c5651"
+        },
+        "top": {
+          "ember": "#e9795e",
+          "cream": "#f0e9e6",
+          "tan": "#e4b899",
+          "roast": "#6c5651"
+        },
+        "front": {
+          "ember": "#e7816a",
+          "cream": "#f0ebe8",
+          "tan": "#e4bb9e",
+          "roast": "#776562"
+        }
+      },
+      "second": {
+        "typing": {
+          "ember": "#de7151",
+          "cream": "#e5dddb",
+          "tan": "#cca285",
+          "roast": "#573d35"
+        },
+        "top": {
+          "ember": "#df7151",
+          "cream": "#e7dfdc",
+          "tan": "#cea486",
+          "roast": "#573c34"
+        },
+        "front": {
+          "ember": "#de775c",
+          "cream": "#e7e0de",
+          "tan": "#cea68a",
+          "roast": "#614c48"
+        }
+      }
+    },
+    "skyline": {
+      "trial": {
+        "typing": {
+          "navy": "#41609f",
+          "sky": "#4d8acd",
+          "cloud": "#f7f6f5"
+        },
+        "top": {
+          "navy": "#4261a0",
+          "sky": "#4d8bcf",
+          "cloud": "#f7f7f6"
+        },
+        "front": {
+          "navy": "#506aa2",
+          "sky": "#598fcf",
+          "cloud": "#f7f7f6"
+        }
+      },
+      "second": {
+        "typing": {
+          "navy": "#2f5ba1",
+          "sky": "#2b76bb",
+          "cloud": "#f6f6f5"
+        },
+        "top": {
+          "navy": "#305ca3",
+          "sky": "#2a77bd",
+          "cloud": "#f6f6f5"
+        },
+        "front": {
+          "navy": "#3c60a3",
+          "sky": "#3c7bbd",
+          "cloud": "#f6f6f5"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "QK100 Mk2 · FBB 几何",
+  "source": "fbb-geometry",
+  "kitSha256": "892d5d3c8419b1e60ffec8853aeb59ff4a386125de1a8426c2da3a54096c517b",
+  "mapSha256": "1bd623e771ec56fb13d11b2e5df4611220a055176d16f1131128d0fdc029eeec",
+  "palette": {
+    "ivory": "#dedad1",
+    "warmgray": "#afa99e",
+    "ocean": "#056695"
+  },
+  "refs": {
+    "FBB几何.png": "4b36283d78578e8d5d95f100c5f240eb9fc39bb9cdb6849a0cd9e19de01126a7"
+  },
+  "adapted": [
+    "End",
+    "Delete",
+    "PageUp",
+    "PageDown"
+  ],
+  "model": {
+    "model": "qk100mk2-geometry",
+    "keys": 100,
+    "geometries": 19,
+    "verifiedSourcePrints": 141,
+    "frontPrints": 44,
+    "materials": 100,
+    "embeddedImages": 101,
+    "sections": {
+      "base": 100
+    }
+  },
+  "sha256": "589c59e7f9e5fa94f1b1f11de81ed8318122645b47dcace053fc16e0b074a0a9"
+}

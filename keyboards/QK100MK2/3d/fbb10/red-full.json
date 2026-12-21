@@ -1,0 +1,16 @@
+{
+  "model": "fbb-red-alert",
+  "keys": 145,
+  "geometries": 23,
+  "verifiedSourcePrints": 141,
+  "frontPrints": 0,
+  "materials": 142,
+  "embeddedImages": 143,
+  "sections": {
+    "base": 87,
+    "compat": 23,
+    "pad": 17,
+    "space": 2,
+    "novel": 16
+  }
+}

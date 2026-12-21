@@ -1,0 +1,32 @@
+{
+  "name": "QK100 Mk2 · 土酱飞鸟",
+  "source": "tut-flying-bird",
+  "kitSha256": "8ce52807c7c2bccb2a2640d0d38f6f6dc12c3ca2a625b8492a83ad13c077aa74",
+  "mapSha256": "f3337534108eb04a744975905b26d35334fc466f0625cd88cf270b887039c8ef",
+  "palette": {
+    "linen": "#f6f1e7",
+    "sand": "#efe4d3",
+    "sky": "#94c6e4",
+    "azure": "#51a6e0",
+    "red": "#ae2f3b",
+    "mist": "#b4d6e5",
+    "glass": "#e9ddcf",
+    "lagoon": "#5ea0c5"
+  },
+  "refs": {
+    "土酱飞鸟.png": "1486d077f4d3cf3d104a6059a0a4248ddb1817d42208517d4212b2be560900ba"
+  },
+  "adapted": [],
+  "model": {
+    "model": "qk100mk2-bird",
+    "keys": 100,
+    "geometries": 16,
+    "verifiedSourcePrints": 99,
+    "materials": 100,
+    "embeddedImages": 101,
+    "sections": {
+      "base": 100
+    }
+  },
+  "sha256": "f1414fc1a783fcee2369170df181a2009ff9ca9dbbf2ebe9c5594e99695ce26a"
+}

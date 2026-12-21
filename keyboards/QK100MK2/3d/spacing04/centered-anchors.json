@@ -1,0 +1,132 @@
+{
+  "reference": "20dc6a8c379a0086c774ceb35c34c703364dd133128f8a560d3680c220992e2c",
+  "geometry": "6f35c3a10e3af480ed28e413da85c792a62946a3a744cf2ff5011f9c6cc1a882",
+  "method": "Manual source centres. Scale by numpad 19.05 mm pitch, align back and right tangents. 25.jpg is a secondary official image of another finish. Manufacturer views may share geometry. No machining tolerance inferred.",
+  "scaleXY": [
+    16.951006124234468,
+    16.929133858267715
+  ],
+  "landmarks": [
+    {
+      "part": "display.lens",
+      "original": [
+        767.5,
+        1743.75
+      ],
+      "projected": [
+        748.47,
+        1748.74
+      ],
+      "pixelError": 19.67
+    },
+    {
+      "part": "control.0",
+      "original": [
+        661.25,
+        2150.0
+      ],
+      "projected": [
+        644.48,
+        2151.65
+      ],
+      "pixelError": 16.86
+    },
+    {
+      "part": "control.1",
+      "original": [
+        758.75,
+        2150.0
+      ],
+      "projected": [
+        739.74,
+        2151.65
+      ],
+      "pixelError": 19.08
+    },
+    {
+      "part": "pixel.0",
+      "original": [
+        726.25,
+        2431.25
+      ],
+      "projected": [
+        709.14,
+        2430.39
+      ],
+      "pixelError": 17.13
+    },
+    {
+      "part": "pixel.24",
+      "original": [
+        863.75,
+        2565.0
+      ],
+      "projected": [
+        845.57,
+        2564.34
+      ],
+      "pixelError": 18.2
+    },
+    {
+      "part": "grid.pill",
+      "original": [
+        851.25,
+        2645.0
+      ],
+      "projected": [
+        834.75,
+        2649.37
+      ],
+      "pixelError": 17.07
+    },
+    {
+      "part": "touch.surface",
+      "original": [
+        1372.5,
+        1312.5
+      ],
+      "projected": [
+        1367.05,
+        1313.41
+      ],
+      "pixelError": 5.53
+    },
+    {
+      "part": "level.0",
+      "original": [
+        1023.75,
+        1222.5
+      ],
+      "projected": [
+        1012.77,
+        1223.68
+      ],
+      "pixelError": 11.04
+    },
+    {
+      "part": "level.8",
+      "original": [
+        1470.0,
+        1222.5
+      ],
+      "projected": [
+        1461.23,
+        1223.68
+      ],
+      "pixelError": 8.85
+    }
+  ],
+  "peak": {
+    "part": "display.lens",
+    "original": [
+      767.5,
+      1743.75
+    ],
+    "projected": [
+      748.47,
+      1748.74
+    ],
+    "pixelError": 19.67
+  },
+  "rms": 15.57
+}

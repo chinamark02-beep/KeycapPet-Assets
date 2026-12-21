@@ -1,0 +1,22 @@
+{
+  "stepSolids": 78,
+  "stepValid": true,
+  "volumeChecks": 106,
+  "overlaps": [],
+  "envelope": [
+    -0.0,
+    -130.81,
+    -9.45,
+    415.05,
+    0.0,
+    1.19
+  ],
+  "scope": "front deck only, dimensions inferred, no switches, electronics, rear or base",
+  "sha256": {
+    "QK100Mk2-panel.step": "799cb05fbdebc03de5a2226a9444011f671868f12b6694abd3ce06f2d002edf3",
+    "panel.json": "70ad74ea81c9422b1e20e53738ef51cf4f0ca7fb6badc09eac816e93113ca892",
+    "layout.json": "f96feb3cf4b067e30fdf847e4b775a54545b610e4a5e834e0632517b81cf5e68",
+    "solid.py": "45261d4ad889fa65b3c400a8026f2790425192d100c892dec88dcff994460dfc",
+    "export.py": "dbdb23a4d364865c8b3ddeca9cdfb70e58c222b03ab29a30ae01630194d40586"
+  }
+}
