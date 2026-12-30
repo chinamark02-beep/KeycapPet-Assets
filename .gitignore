@@ -1,20 +1,20 @@
+# Local build, QA and rendering outputs
 /artifacts/
-/keycaps/node_modules/
 /build/
+/work/
+/outputs/
+/.codex-attachments/
+/.venv/
 __pycache__/
 *.pyc
-/src/native/*.exe
-/src/native/integration.log
-/src/native/runtimes/
-/src/native/Microsoft.Web.WebView2.Core.dll
-/vendor/webview2/
-/src/three/node_modules/
-/src/three/pet3d.html
-/src/installer/*.msi
-# Generated rendering logs, caches and local-only image metadata
-/**/*.log
-/**/.cache/
-*.blend1
+.pytest_cache/
+.ruff_cache/
+*.blend[0-9]*
+*.blend@
+/keycaps/node_modules/
+*.log
+.cache/
+
 # Keep source photos containing personal paths or camera metadata local.
 /keyboards/DP104/originals/s4.jpg
 /keyboards/DP104/originals/s6.jpg
@@ -63,6 +63,12 @@ id_ed25519
 /keyboards/Matrix-SOLO-60/originals/open.jpg
 /keycaps/EVO80-Owner-Mix/originals/cherry-profile-chart.jpg
 
+*.dpapi
+
+# Release packages stay local. These four modelling manifests are inputs.
 *.zip
 catalog.json
-*.dpapi
+!/keyboards/EVO75/3d/finish-b/catalog.json
+!/keyboards/EVO75/3d/ice-hose/catalog.json
+!/keyboards/EVO75/3d/spray-white/catalog.json
+!/keyboards/EVO75/3d/tyrian05/catalog.json
