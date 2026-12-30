@@ -1,5 +1,13 @@
 # KeycapPet 素材库
 
+## 桌宠换装
+
+请从 [KeycapPet 公开版](https://github.com/chinamark02-beep/KeycapPet-Public/releases/latest) 安装 1.16.2 或更新版本。在托盘菜单打开 **素材库 → 公共素材**，选中需要的键盘，点击 **下载并安装**，再点击 **应用到桌面**。公共素材无需 GitHub 登录。
+
+手动下载请打开 [32 套运行时素材](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/tag/keycappet)，为每套搭配选择对应 ZIP 并直接导入桌宠。仓库源码包与重建实验包用于建模研究，不能作为键盘包导入。
+
+参考图、品牌、键帽图样和第三方模型的权利归各自权利人。请查阅对应目录的来源和许可说明。程序的 GPL 许可只适用于程序代码，使用第三方素材前请核实相应授权。
+
 ### 键帽材质 · 第二版
 
 [材质核验索引](keycaps/material-audit.json)记录 35 个键帽目录下 40 份独立 GLB 的文件指纹和实际引用的表面贴图。13 套原配的取键和重建方式见[原配材质](keycaps/stock_finish.md)。从键帽目录的 `3d/model/` 选择新版源资产。旧装配、以前的验收记录、桌宠按压帧和安装包保留原状。
