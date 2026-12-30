@@ -110,7 +110,11 @@ def snapshot(scene, mapping, kit=False):
                 spiral = coords[obj.name]
             else:
                 assert code not in caps, code
-                caps[code] = coords[obj.name]
+                # The second UV set can split shared vertices at seams.
+                # Compare every face corner in winding order at full precision.
+                indices = np.empty(len(obj.data.loops), dtype=np.int32)
+                obj.data.loops.foreach_get('vertex_index', indices)
+                caps[code] = coords[obj.name][indices]
                 if (kit and obj.get('art')) or (not kit and code != 'Escape'):
                     images = textures(shader.inputs['Base Color'])
                     assert obj.data.uv_layers and images, (code, 'legend')

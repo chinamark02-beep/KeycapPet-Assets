@@ -2,7 +2,7 @@
 from pathlib import Path
 from graphlib import TopologicalSorter, CycleError
 from itertools import combinations
-import json,sys,shutil,subprocess,os
+import json,sys,subprocess,os
 import numpy as np
 from PIL import Image
 W,H,N=1680,720,88
@@ -54,7 +54,7 @@ def plan(d):
             colors[i]=next(c for c in range(N) if c not in adj(i))
         for c in sorted(set(colors.values())):
             members=[i+1 for i in edges if colors[i]==c]
-            jobs.append(dict(name=f'caps{f}_{c}',members=members,pose=f,samples=12 if f==0 else 8 if f==6 else 5))
+            jobs.append(dict(name=f'caps{f}_{c}',members=members,pose=f,samples=28 if f==0 else 16 if f==6 else 10))
     for (i,j),delta in sorted(votes.items(),key=lambda pair:-abs(pair[1])):
         if not delta:continue
         near,far=(i,j) if delta>0 else (j,i)
@@ -168,7 +168,11 @@ def build(d,dest):
     atlas=pack(tiles)
     assert all(fr[0]>0 and fr[1]>0 for fr,_ in tiles)
     Image.fromarray(atlas).save(dest/'atlas.png',compress_level=5)
-    shutil.copy2(d/'case.png',dest/'case.png')
+    # Blender embeds the .blend path in PNG text fields. Only export pixels.
+    clean=dest/'case.png'
+    Image.fromarray(body).save(clean,compress_level=5)
+    if not np.array_equal(rgba(clean),body):
+        raise ValueError(f'Case pixel mismatch: {view}')
     save(dest/'view.json',spec)
     print(d.parent.name,view,'tiles',len(tiles),'case delta',err,
           'edge extensions',filled,'/',covered,flush=True)

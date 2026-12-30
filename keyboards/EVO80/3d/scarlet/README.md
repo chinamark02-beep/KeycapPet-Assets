@@ -1,6 +1,6 @@
 # EVO80 阳极猩红与安可拉的灯
 
-本目录在 [remaster](../remaster/README.md) 上复建两个可编辑的 Cycles 场景。沿用桌宠 5 个相机。独立键帽模型、印花与配方保存在 [Ancore-Light](../../../../keycaps/Ancore-Light/README.md)。这里没有更换安装版的逐键动画缓存。
+本目录在 [remaster](../remaster/README.md) 上复建两个可编辑的 Cycles 场景。沿用桌宠 5 个相机。独立键帽模型、印花与配方保存在 [Ancore-Light](../../../../keycaps/Ancore-Light/README.md)。两个装配的五个机位均直接从同一套 Cycles 灯光导出底图和逐键动画。[旧成片映射试验](photo/README.md)仅供排查历史问题，生成运行时素材时跳过该步骤。
 
 ## 参照和几何
 
@@ -20,19 +20,19 @@ $dest = "work/scarlet/shots"
 $studio = "library/keyboards/EVO80/3d/scarlet"
 node src/three/duo/author.cjs $source EVO80 remaster typing,left,front,rear,top,glb
 $base = "$source/EVO80"
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore left,detail,escape 2352 19 save
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore typing,front,top,rear,bottom,hero 1680 12
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Owner left,rear,escape 2100 16 save
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Owner typing,front,top,detail,bottom,hero 1680 11
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore typing 1680 12 sweep
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore typing 1680 12 "press=Digit6,KeyW,KeyD,Space,ArrowUp"
+foreach ($edition in 'Ancore','Owner') {
+    blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest $edition left,typing,top,front,rear,detail 1680 40 save
+    if ($LASTEXITCODE) { throw "Cycles failed for $edition" }
+}
+blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore typing 1680 40 sweep
+blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore typing 1680 24 "press=ShiftLeft,KeyA,KeyS,Space,Enter,ArrowRight,Escape,F5,F6,Pause"
 blender -b --factory-startup --python-exit-code 2 -P "$studio/check.py" -- $base "$dest/Owner.blend" "$dest/Ancore.blend" "$dest/validation.json"
 ```
 
-若要复算同灯位对照，将 5a776ba 的原套装 GLB 放到独立目录，通过最后一个参数传入文件路径。该选项只替换所选键帽并保留原始 glTF 着色。整机旧版对照另用旧模型和当时的 `src/three/duo/studio.py`，机位与本轮一致。
+同灯位对照使用当前独立套装 GLB 自带的材质。`control` 跳过键帽的棚拍着色，保留原始 glTF 着色。文件名 `OldPaint-left.png` 沿用脚本约定，与旧版桌宠截图分开保存。
 
 ```powershell
-blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore left,detail 1680 11 "control=work/scarlet/old/ancore-light.glb"
+blender -b --factory-startup --python-exit-code 2 -P "$studio/shoot.py" -- $base $dest Ancore left 1680 40 "control=library/keycaps/Ancore-Light/3d/model/ancore-light.glb"
 Copy-Item -LiteralPath "$base/camera.json" -Destination $dest
 python "$studio/measure.py" $dest
 ```
@@ -41,15 +41,15 @@ python "$studio/measure.py" $dest
 
 毫米制导入 EVO80 后，将独立帽体的米制局部顶点放大 1000 倍，清除套件总表位移。7° 只由各键原来的安装节点提供。切换 Blender 时间轴第 1 至 9 帧依次为打字、左前、前斜、后下、正交俯视、底面、导航特写、Esc 特写和右前高位。底面与后下视会隐藏地面、启用底灯及透明底。渲染输出相对工程目录，贴图全部打包。
 
-固定曝光 −0.16 EV，AgX Medium High Contrast。首轮亮带宽而发白，第二轮减弱主光镜面反射，用场景中的渐变反光板塑造弧面。随后为清漆下的漆膜与喷砂面分别添加尺度固定的微结构，分离套装印墨响应。灰褐色键在左斜视容易受亮板影响，最后在右上方补暗板，检查 Print、Pg Up 的白字。高光随曲面、灯位和镜头改变，图例纹理中没有画入固定光斑。
+固定曝光 −0.16 EV，AgX Medium High Contrast。主光从左后上方照入，减弱正面补光和轮廓反射，统一投影方向。渐变反光板只参与镜面反射，亮带随凹面法线、灯位和镜头变化。金属漆按各键的底色分离印墨、清漆和漆膜，压低浅色键侧壁的颗粒反差。灰褐和蓝色键单独控制底漆亮度以保留浅色字。机主混搭里的 PBT 使用局部毫米坐标的细纹和更宽的高光。检查上框时特别留意打字视角 F6、F7 上方是否出现与键帽轮廓重叠的暗斑。
 
-`check.py` 重新读入两份 .blend，对照机身 137 个网格、每个轴位、按压方向、帽体顶点、图例、浮雕、相机和贴图。对照模型故意把 A 键挪动 0.01 mm 会触发失败。`measure.py` 按导出的相机坐标在数字行各取五个小区域。将一块反光板右移 135 mm 后比较亮度变化，并用重复整行和冻结反光板两个错误样本复查检测。8 位码值只对同一光照试验有意义，不能当成色差或还原率。
+`check.py` 重新读入两份 .blend，对照机身 137 个网格、每个轴位、按压方向、帽体顶点、图例、浮雕、相机和贴图。独立套装带第二套 UV，接缝可能拆分顶点。按面角及其绕序逐点比较，沿用 0.0001 mm 容差。`measure.py` 按导出的相机坐标在数字行各取五个小区域。将一块反光板右移 135 mm 后比较亮度变化，并用重复整行和冻结反光板两个错误样本复查检测。8 位码值只对同一光照试验有意义，不能当成色差或还原率。
 
 ## 导出桌宠的五个机位
 
 用本次封存的两份工程，分别为机主混搭和安可拉的灯导出独立动画。每份的按键顺序均按代码排序，导出时用代码关联布局。生成前准备新的缓存目录和候选目录，切换工程或光照后不要沿用旧缓存。同一次导出中断时可以使用同一缓存继续。
 
-从仓库根目录运行下列 PowerShell 命令。预先将 $blender 指向 Blender 4.5 的可执行文件，$studio 指向含 Owner.blend 和 Ancore.blend 的文件夹，$cache 和 $candidate 指向两个不同的绝对目录。另需 Python、NumPy、Pillow 和 Windows 自带的 .NET Framework 编译器。
+从仓库根目录运行下列 PowerShell 命令。预先将 $blender 指向 Blender 4.5 的可执行文件，$studio 指向含 Owner.blend 和 Ancore.blend 的文件夹，$cache 和 $candidate 指向两个不同的绝对目录。另需 Python、NumPy、Pillow 和 Windows 自带的 .NET Framework 编译器。支持 OptiX 的显卡可在 shoot.py 和 capture.py 的参数末尾追加 `--cycles-device OPTIX`。
 
 ~~~powershell
 $scarlet = (Resolve-Path 'library/keyboards/EVO80/3d/scarlet').Path
@@ -67,7 +67,7 @@ python -B "$scarlet/bake.py" bake $cache $candidate
 ~~~
 
 - 摄影棚原工程随时间轴切换地面和透明胶片。桌宠导出仅在内存中解除场景胶片的动画，保留相机、灯具与材质。四周透明度异常时可用 cases 阶段单独补底图，原始投影不变。
-- 固定 1680 × 720，相邻行程相差 3.5 / 6 mm。沿轴体局部负 Z 方向拍七档。复用 QK60HE 的三角形光栅算法，编译时只在缓存副本中将键数改为 88。按 3 × 3 子像素计算每个键被机身遮挡后的独立轮廓，以及与其他键同时出现时的可见面积。按接触区域的前后关系安排合成顺序。
+- 固定 1680 × 720，底图采样上限 32，静止键帽 28，触底 16，中间行程 10。相邻行程相差 3.5 / 6 mm。沿轴体局部负 Z 方向拍七档。复用 QK60HE 的三角形光栅算法，编译时只在缓存副本中将键数改为 88。按 3 × 3 子像素计算每个键被机身遮挡后的独立轮廓，以及与其他键同时出现时的可见面积。按接触区域的前后关系安排合成顺序。
 - 同一行程下，投影不相交的键可以在一次 Cycles 渲染中一起拍摄。保持其他键和壳体在反射光路中。独立掩码决定最终透明度，颜色来自对应行程的镜头。后斜视中部分键下沉后完全隐藏，保留空帧。
 - 先排图集，再写坐标。回读每帧的坐标与透明通道，对照独立投影。候选结果在 owner-mix/baked 和 ancore-light/baked 中，确认无误后分别接入 EVO80 的 3d/builds 同名目录。两套按压反馈均由原生程序合成，不在图集里提前着色。
 - 安装前用解包后的程序复核静止画面、三种反馈、每个行程、组合键逐个释放和透明边缘。与同机位的棚拍渲染在共同不透明区域比较 RGB 平均绝对差。它反映桌宠合成与定稿渲染的一致性，不能用来推断实物还原百分比。

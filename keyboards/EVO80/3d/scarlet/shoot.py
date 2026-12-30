@@ -70,8 +70,8 @@ def separate_ink(nt,bs,paint):
     amount=nt.nodes.new('ShaderNodeMapRange')
     amount.location=(-830,804)
     nt.links.new(delta.outputs['Value'],amount.inputs[0])
-    amount.inputs['From Min'].default_value=.009
-    amount.inputs['From Max'].default_value=.185
+    amount.inputs['From Min'].default_value=.042
+    amount.inputs['From Max'].default_value=.206
     for i,(name,target) in enumerate([('Metallic',.1),('Roughness',.43),('Coat Weight',.095),('Specular IOR Level',.17)]):
         sock=bs.inputs[name]
         mix=nt.nodes.new('ShaderNodeMix')
@@ -84,6 +84,18 @@ def separate_ink(nt,bs,paint):
         else:mix.inputs[2].default_value=sock.default_value
         mix.inputs[3].default_value=target
         nt.links.new(mix.outputs[0],sock)
+    return amount.outputs[0]
+
+# Pigment of each lacquer tile in the Owner atlas. Its UVs differ from
+# the standalone kit, in particular the green-grey ScrollLock.
+def owner_pigment(code):
+    if code.startswith('Digit') or code in ('F1','F2','F9','F10','F11','F12','Minus','Equal'):
+        return palette['shell']
+    if code in ('F3','ShiftLeft','ShiftRight'):return palette['slate']
+    if code in ('F4','PrintScreen','Pause','Backquote','Backspace','CapsLock','MetaLeft','MetaRight'):
+        return palette['olive']
+    if code=='ScrollLock':return '#9faaa9'
+    return palette['wine']
 
 def finish(mat):
     nt=mat.node_tree
@@ -98,38 +110,75 @@ def finish(mat):
     scarlet=kind.startswith('scarlet |') and 'gasket' not in kind
     sprayed=kind.startswith('copper |')
     if not (matte or painted or plated or scarlet or sprayed or kind.startswith('champagne |')):return
+    if scarlet:
+        # Blasted red anodising. Preserve the lighter lip and deeper pockets.
+        pigment=bs.inputs['Base Color']
+        r,g,b,a=pigment.default_value
+        pigment.default_value=(.74*r,1.84*g,.84*b,a)
+    if kind.startswith('champagne |') and 'recess' not in kind:
+        bs.inputs['Roughness'].default_value*=.79
+        bs.inputs['Anisotropic'].default_value=.34
     if matte:
         bs.inputs['Specular IOR Level'].default_value=.27
-        bs.inputs['Roughness'].default_value=.615
+        bs.inputs['Roughness'].default_value=.55
     if plated:
         bs.inputs['Roughness'].default_value=.216
     if painted:
         bs.inputs['Specular IOR Level'].default_value=.36
         bs.inputs['Coat IOR'].default_value=1.46
-        if 'metallic-lacquer/' in kind:
-            separate_ink(nt,bs,palette[kind.split('/')[1]])
+        bs.inputs['Coat Roughness'].default_value=.145
+        rough=bs.inputs['Roughness']
+        if rough.is_linked:
+            scale=nt.nodes.new('ShaderNodeMath')
+            scale.operation='MULTIPLY_ADD'
+            scale.label='Satin polish'
+            scale.location=(-770,345)
+            # Restrain the scatter in the imported flake map. The
+            # clear coat and the pigmented layer have separate lobes.
+            scale.inputs[1].default_value=.47
+            scale.inputs[2].default_value=.138
+            nt.links.new(rough.links[0].from_socket,scale.inputs[0])
+            nt.links.new(scale.outputs[0],rough)
+        else:
+            rough.default_value*=.86
+        paint=palette[kind.split('/')[1]] if 'metallic-lacquer/' in kind else owner_pigment(mat.name.split(' / ')[1])
+        ink=separate_ink(nt,bs,paint)
+        if ink is not None and paint in (palette['olive'],palette['slate'],'#9faaa9'):
+            # White screen print stays bright on the darker grey/blue base.
+            base=bs.inputs['Base Color']
+            value=nt.nodes.new('ShaderNodeMapRange')
+            value.location=(-830,1240)
+            value.inputs['To Min'].default_value=.64 if paint!=palette['slate'] else .84
+            value.inputs['To Max'].default_value=1.12
+            nt.links.new(ink,value.inputs[0])
+            dye=nt.nodes.new('ShaderNodeVectorMath')
+            dye.location=(-565,1240)
+            dye.operation='SCALE'
+            nt.links.new(base.links[0].from_socket,dye.inputs[0])
+            nt.links.new(value.outputs[0],dye.inputs['Scale'])
+            nt.links.new(dye.outputs[0],base)
     for k in ['Normal','Coat Normal']:
         for link in list(bs.inputs[k].links):nt.links.remove(link)
     # Texture coordinates are local millimetres, not screen space. Use one
     # scale across all widths and all views. Lacquer topcoat stays smooth.
     tex=nt.nodes.new('ShaderNodeTexCoord');tex.location=(-990,-980)
     noise=nt.nodes.new('ShaderNodeTexNoise');noise.location=(-756,-980)
-    noise.inputs['Scale'].default_value=6.6 if matte else 11.6 if painted else 7.5
+    noise.inputs['Scale'].default_value=4.2 if matte else 6.5 if painted else 7.5
     noise.inputs['Detail'].default_value=1.5
     nt.links.new(tex.outputs['Object'],noise.inputs['Vector'])
     bump=nt.nodes.new('ShaderNodeBump');bump.location=(-376,-780)
-    bump.inputs['Strength'].default_value=.22 if matte else .094 if painted else .17
-    bump.inputs['Distance'].default_value=.04 if matte else .006 if plated else .021 if painted else .054
+    bump.inputs['Strength'].default_value=.29 if matte else .108 if painted else .17
+    bump.inputs['Distance'].default_value=.046 if matte else .006 if plated else .025 if painted else .054
     nt.links.new(noise.outputs['Fac'],bump.inputs['Height'])
     nt.links.new(bump.outputs[0],bs.inputs['Normal'])
-    if scarlet or sprayed or painted:
+    if scarlet or sprayed or painted or matte:
         # Small variation in the blasted surface's return, in physical space.
         pigment=bs.inputs['Base Color']
-        if not pigment.is_linked or painted:
+        if not pigment.is_linked or painted or matte:
             grain=nt.nodes.new('ShaderNodeMapRange')
             grain.location=(-480,-1170)
-            grain.inputs['To Min'].default_value=.74 if painted else .54
-            grain.inputs['To Max'].default_value=1.26 if painted else 1.38
+            grain.inputs['To Min'].default_value=.60 if matte else .68 if painted else .60
+            grain.inputs['To Max'].default_value=1.40 if matte else 1.32 if painted else 1.40
             nt.links.new(noise.outputs['Fac'],grain.inputs[0])
             mix=nt.nodes.new('ShaderNodeVectorMath')
             mix.operation='SCALE'
@@ -231,25 +280,23 @@ def strip(name,xyz,size,power,turn=0,flat=False,profile=None):
     o.hide_set(True)
     return o
 
-light('Silk • key',(-99,35,240),(-13,0,0),(258,181),.532,(1,.945,.958),-36).visible_glossy=False
-light('Cool edge',(102,141,66),(35,0,4),(301,43),.162,(.895,.946,1),-16)
-light('Front fill',(122,-213,112),(73,-35,7),(228,148),.133,(1,.97,.975),-9)
-light('Side strip',(-240,-48,69),(-125,10,0),(30,220),.062,(.88,.932,1),3)
+# One soft shadow source. A broad, feathered reflection crosses the dished
+# tops and a much dimmer return outlines the front skirt. No image-space pass.
+light('Silk • key',(-148,76,225),(-13,0,0),(228,181),.73,(1,.946,.906),-24).visible_glossy=False
+light('Cool edge',(130,153,95),(35,0,4),(270,60),.102,(.91,.95,1),-16)
+light('Front fill',(110,-222,115),(42,-28,7),(298,168),.092,(1,.976,.97),-9)
+light('Side strip',(-253,-45,72),(-125,10,0),(43,234),.044,(.89,.942,1),3)
 under=light('Weight silk',(-60,-12,-181),(32,5,-9),(272,153),.461,(1,.966,.936),35)
 upper=[
     floor,
-    # Negative fill across the far end of the silk keeps the white
-    # transfer on Print / PgUp legible from the registered left camera.
-    strip('Negative fill',(220,122,118),(143,145),.46,-2,True),
-    strip('Return • palm',(-6,-214,.012),(545,285),.94,flat=True),
-    strip('Return • left',(-228,8,.018),(207,86),1.68,90,True),
-    strip('Key row gradient',(10,81,188),(501,261),3.8,-17,True,
-          [(0,.045),(.22,.5),(.29,.045),(.44,.16),(.53,1.3),(.62,.14),(.80,.07),(1,.42)]),
-    strip('Shoulder strip',(-41,-224,80),(575,24),18.,0),
-    strip('Grazing rim west',(-286,35,55),(301,22),18.,0),
-    strip('Grazing rim east',(278,12,57),(228,16),13.,0),
-    strip('Window highlight',(-18,64,175),(481,244),4.0,7,True,
-          [(0,.07),(.08,.39),(.22,.06),(.36,.71),(.43,.06),(.56,.08),(.61,1.25),(.70,.15),(.87,.02),(1,.42)]),
+    strip('Return • palm',(-6,-214,.012),(545,285),.72,flat=True),
+    strip('Return • left',(-228,8,.018),(207,86),1.28,90,True),
+    strip('Shoulder strip',(-41,-224,80),(575,44),5.4),
+    strip('Grazing rim west',(-286,35,55),(301,24),7.5),
+    strip('Grazing rim east',(278,12,57),(228,28),6.5),
+    strip('Window highlight',(-10,85,193),(588,445),5.5,-4,True,
+          [(0,.02),(.17,.07),(.255,.1),(.29,.63),(.326,.13),(.438,.1),
+           (.475,1.56),(.507,.19),(.565,.08),(.63,.11),(.69,.52),(.75,.1),(.89,.09),(1,.025)]),
 ]
 lower=[under,
        strip('Return • underside',(0,34,-139),(514,192),1.8,-17,True,

@@ -6,6 +6,8 @@ import numpy as np
 from mathutils import Matrix
 
 dest,job,*poses=sys.argv[sys.argv.index('--')+1:]
+# Blender forwards Cycles device arguments after our optional view list.
+if '--cycles-device' in poses:poses=poses[:poses.index('--cycles-device')]
 root=Path(dest)
 s=bpy.context.scene
 name=Path(bpy.data.filepath).stem
@@ -67,6 +69,9 @@ def dump(view):
         from mathutils import Vector
         v=Vector((math.cos(a),math.sin(a),0))
         info['angles']=list(map(math.degrees,(a,math.asin(n.z),math.atan2(mat.col[0].dot(n.cross(v)),mat.col[0].dot(v)))))
+    # Never relabel previous case/cap shots with a new blend digest on resume.
+    if (d/'camera.json').is_file() and json.loads((d/'camera.json').read_text())!=info:
+        raise ValueError(f'Capture changed. Use a fresh cache instead of {d}')
     (d/'zfar.txt').write_text(str(-tight[2][2] if cam.data.type=='PERSP' else 0))
     def proj(points):
         q=points@M.T
@@ -115,7 +120,7 @@ if job in ('plates','cases'):
     for v in views:
         d=select(v)
         assert json.loads((d/'camera.json').read_text())['sha256']==digest
-        render(d,'case',13)
+        render(d,'case',32)
 elif job=='caps':
     for o in base:o.visible_camera=False
     for v in views:
