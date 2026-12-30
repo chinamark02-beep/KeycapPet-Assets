@@ -1,1 +1,17 @@
-{"model": "tut-flying-bird", "keys": 173, "geometries": 23, "verifiedSourcePrints": 167, "materials": 169, "embeddedImages": 189, "sections": {"base": 87, "pad": 17, "compat": 28, "space": 5, "novel": 36}}
+{
+  "model": "tut-flying-bird",
+  "keys": 173,
+  "geometries": 23,
+  "verifiedSourcePrints": 167,
+  "materials": 169,
+  "embeddedImages": 189,
+  "sections": {
+    "base": 87,
+    "pad": 17,
+    "compat": 28,
+    "space": 5,
+    "novel": 36
+  },
+  "frontPrints": 0,
+  "modelSHA256": "a3c855d56d6fde803d9810d5c8ae17d985784aea0a72e9d55aa8cd8e3c884587"
+}

@@ -2,6 +2,8 @@
   "id": "qk100mk2-blue",
   "name": "QK100 Mk2 海蓝 · 原配",
   "keyCount": 100,
+  "model": "3d/model/qk100mk2-blue.glb",
+  "surface": "../stock_finish.md",
   "profilesAndLegends": "../../keyboards/QK100MK2/3d/edition3/keys.js",
   "positionsAndTones": "../../keyboards/QK100MK2/3d/studio/layout.json",
   "references": "../../keyboards/QK100MK2/originals/official/sources.json",

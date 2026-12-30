@@ -1,0 +1,66 @@
+{
+  "storm.jpg": {
+    "source": "https://www.switchkeys.com.au/cdn/shop/files/Neo108-anodised-storm-blue-case-photo.jpg?v=1796857866",
+    "size": [
+      1464,
+      364
+    ],
+    "sha": "52861bb7a106c83c1ed6181221680bb3d9a7724df56ac0b1b9ff0c6f845a65b4"
+  },
+  "plate-pp.jpg": {
+    "source": "https://monacokeys.de/cdn/shop/files/neo80v2-neo108-pp-plate.jpg?v=1796813711",
+    "size": [
+      3000,
+      3000
+    ],
+    "sha": "2eadb75c1dc603be38495c3e129be08d8f545a2d224a4f9a81ff8a4e920435d7"
+  },
+  "weight.jpg": {
+    "source": "https://monacokeys.de/cdn/shop/files/neo80v2-neo108-bodengewichte.jpg?v=1796813702",
+    "size": [
+      3000,
+      2250
+    ],
+    "sha": "832e4cd9f7be1962de89c1b6af6e9b53e87da9ad5282a91521c0246d72f12f54"
+  },
+  "layout.jpg": {
+    "source": "https://monacokeys.de/cdn/shop/files/neo108-layout-ansi-iso.jpg?v=1796813732",
+    "size": [
+      3000,
+      1277
+    ],
+    "sha": "74a3193319a0ebfce3cbb02cf97c4a193937ab64f72cd1d53b506aaa8a034cbe"
+  },
+  "silver.jpg": {
+    "source": "https://www.switchkeys.com.au/cdn/shop/files/Neo108-anodised-silver-case-photo.jpg?v=1796857866",
+    "size": [
+      1464,
+      390
+    ],
+    "sha": "b8568bba4556c443462ec1ee77f78de12398e4f42b911d58d68bea8dcf632215"
+  },
+  "assembled.jpg": {
+    "source": "https://www.switchkeys.com.au/cdn/shop/files/Neo108-silver-layout.jpg?v=1796857845",
+    "size": [
+      1560,
+      990
+    ],
+    "sha": "7e0dfd2ee67db5386ae76a72f48130b953c2723cbd3a548bba2d34a5672069f5"
+  },
+  "bottom.jpg": {
+    "source": "https://monacokeys.de/cdn/shop/files/neo80v2-neo108-gehaeuse-unterseite.jpg?v=1796813702",
+    "size": [
+      3000,
+      3000
+    ],
+    "sha": "472c6ccf69a17333b32163855e183ef3b82926bf657f802c9143657f673a84ff"
+  },
+  "dims.jpg": {
+    "source": "https://www.switchkeys.com.au/cdn/shop/files/neo80v2-neo108-dimensions.jpg?v=1796855740",
+    "size": [
+      2048,
+      2896
+    ],
+    "sha": "b3ff3629ddfbda718c1175e61e063215621b742905505a0600285ac599e08858"
+  }
+}

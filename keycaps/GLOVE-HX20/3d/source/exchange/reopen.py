@@ -2,7 +2,7 @@
 import bpy, json
 from pathlib import Path
 
-lib=Path('outputs/KeycapPet/library/keycaps/GLOVE-HX20')
+lib=Path(__file__).resolve().parents[3]
 catalog=json.loads((lib/'kit.json').read_text('utf8'))
 for tag,layout in catalog['layouts'].items():
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -17,9 +17,11 @@ for tag,layout in catalog['layouts'].items():
         o=roots[code]
         assert len(o.data.materials)==1 and label==o['HX_part']
         assert .017<o.dimensions.x<.125
-        if code=='Space':continue
-        art=[a.image for a in o.data.materials[0].node_tree.nodes if a.type=='TEX_IMAGE']
-        assert len(art)==1 and art[0].name==label and art[0].packed_file
-        assert len(o.data.uv_layers)==1
-        n+=1
+        maps=[a.image for a in o.data.materials[0].node_tree.nodes if a.type=='TEX_IMAGE']
+        need={'ABS-normal','ABS-roughness'}
+        if code!='Space':
+            need.add(label)
+            n+=1
+        assert {image.name for image in maps}==need and all(image.packed_file for image in maps)
+        assert len(o.data.uv_layers)==(1 if code=='Space' else 2)
     print('REOPENED',tag,len(roots),n,len(objects),flush=True)

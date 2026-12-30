@@ -1,22 +1,43 @@
 """Verify content, dimensions, attachments and ink masks in the portable GLBs."""
 from pathlib import Path
 from io import BytesIO
-import ast,struct,sys,json,hashlib
+from functools import lru_cache
+import argparse,ast,struct,json,hashlib,subprocess
+import xml.etree.ElementTree as ET
 import numpy as np
 from PIL import Image
 
-WORK=Path('work/hx20')
-ROOT=Path('outputs/KeycapPet/library/keycaps/GLOVE-HX20')
+ROOT=Path(__file__).resolve().parents[3]
 KIT=json.loads((ROOT/'kit.json').read_text('utf8'))
 PARTS={p['id']:p for p in KIT['keys']}
-PAL=ast.literal_eval(next(t.value for t in ast.parse((WORK/'materials.py').read_text('utf8')).body
+PAL=ast.literal_eval(next(t.value for t in ast.parse((ROOT/'3d/source/materials.py').read_text('utf8')).body
                          if isinstance(t,ast.Assign) and t.targets[0].id=='colors'))
+RESVG=ROOT.parents[2]/'vendor/resvg/resvg.exe'
+
+@lru_cache(maxsize=None)
+def mask_png(label,resvg):
+    """Rebuild the two print regions from the kit SVGs using catalog.py's projection."""
+    part=PARTS[label]
+    width=int(550*(1+1.55*(part['w']-1)))
+    svg=ET.fromstring(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="800" '
+                      'viewBox="0 0 1000 1000" preserveAspectRatio="none">'
+                      '<rect width="1000" height="1000" fill="#000"/></svg>')
+    for side,transform in [('art','translate(50 20) scale(.9 .68)'),
+                           ('front','translate(50 738) scale(.9 .22)')]:
+        if part.get(side):
+            source=ET.parse(ROOT/KIT['artRoot']/part[side]).getroot()
+            assert source.tag=='{http://www.w3.org/2000/svg}svg'
+            assert source.attrib=={'viewBox':'0 0 1000 1000','preserveAspectRatio':'none'}
+            group=ET.SubElement(svg,'{http://www.w3.org/2000/svg}g',transform=transform)
+            group.extend(source)
+    return subprocess.run([str(resvg),'--skip-system-fonts','--resources-dir',str(ROOT/KIT['artRoot']),'-','-c'],
+                          input=ET.tostring(svg,encoding='utf8'),stdout=subprocess.PIPE,check=True).stdout
 
 def srgb(x):
     a=np.asarray(x)
     return np.rint(255*np.where(a>.0031308,1.055*a**(1./2.4)-.055,12.92*a)).astype(int)
 
-def check(tag):
+def check(tag,resvg=RESVG):
     path=ROOT/f'3d/model/HX20-{tag}.glb'
     glb=path.read_bytes()
     magic,ver,size,js,typ=struct.unpack_from('<4sIII4s',glb)
@@ -68,6 +89,18 @@ def check(tag):
         mat=d['materials'][prim['material']]
         assert mat['name']=='HX20 | '+label
         pbr=mat['pbrMetallicRoughness']
+        channel=int(bool(part.get('art')))
+        grain=data(prim['attributes']['TEXCOORD_'+str(channel)])
+        assert grain.shape==(len(data(prim['attributes']['POSITION'])),2)
+        assert np.ptp(grain,axis=0).min()>1 and pbr['metallicFactor']==0
+        for texture,name in [(mat['normalTexture'],'ABS-normal'),
+                             (pbr['metallicRoughnessTexture'],'ABS-roughness')]:
+            assert texture['texCoord']==channel
+            detail=d['textures'][texture['index']]
+            assert d['images'][detail['source']]['name']==name
+            repeat=d['samplers'][detail['sampler']]
+            assert repeat['wrapS']==repeat['wrapT']==10497
+        assert ('KHR_materials_clearcoat' in mat['extensions'])==(part['color']=='G')
         if not part.get('art'):
             assert part['icon']=='plain' and 'baseColorTexture' not in pbr
             np.testing.assert_allclose(pbr['baseColorFactor'],[.081,.058,.05,1],atol=1e-6)
@@ -80,7 +113,7 @@ def check(tag):
         image=d['images'][tex['source']]
         assert image['name']==label
         texs.add(label)
-        orig=np.asarray(Image.open(WORK/'mask'/(label+'.png')).getchannel('R'))
+        orig=np.asarray(Image.open(BytesIO(mask_png(label,resvg))).getchannel('R'))
         png=np.asarray(Image.open(BytesIO(chunk(image['bufferView']))))
         assert png.shape[:2]==orig.shape
         if part['color']=='G':
@@ -100,12 +133,24 @@ def check(tag):
         if part.get('front'):
             front+=1
             assert len(uv[uv[:,1]>.82])>1
-    assert len(texs)==len(d['images']) and printed==79
+    assert len(texs)+2==len(d['images']) and printed==79
+    ruby=next(m for m in d['materials'] if m['name']=='HX20 | Ruby')
+    assert ruby['alphaMode']=='BLEND' and ruby['pbrMetallicRoughness']['baseColorFactor'][3]==.56
+    assert all('emissiveTexture' not in m and not any(m.get('emissiveFactor',[])) for m in d['materials'])
     return dict(keys=len(keys),children=len(attached),inked=printed,front=front,led=led,clearRed=trans,
                 textures=len(texs),bytes=len(glb),sha256=hashlib.sha256(glb).hexdigest())
 
-results={}
-for tag in sys.argv[1:] or KIT['layouts']:
-    results[tag]=check(tag)
-    print(tag,results[tag],flush=True)
-(WORK/'exchange/report.json').write_text(json.dumps(results,indent=2),'utf8')
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('tags',nargs='*',help='Layout numbers, e.g. 01 02. Defaults to all six.')
+    parser.add_argument('--resvg',type=Path,default=RESVG)
+    parser.add_argument('--out',type=Path,help='Optional JSON report path')
+    args=parser.parse_args()
+    results={}
+    for tag in args.tags or KIT['layouts']:
+        if tag not in KIT['layouts']:
+            parser.error('Unknown layout: '+tag)
+        results[tag]=check(tag,args.resvg)
+        print(tag,results[tag],flush=True)
+    if args.out:
+        args.out.write_text(json.dumps(results,indent=2)+'\n','utf8')

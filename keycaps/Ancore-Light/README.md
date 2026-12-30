@@ -14,14 +14,14 @@
 
 新补的 [MONSTER Lab 商品图](originals/lotus/05.png) 标注 PBT、1.7 mm、Cherry 和 Metallic paint。整套 174 颗均按金属漆底层加透明罩漆处理。沿用原厂高度的 24 种 CAD 几何、印花位置和定位条。图中的 1.7 mm 是厂商标称壁厚，当前外观模型未重建内腔。
 
-[专属配方](3d/model/metallic-lacquer.json) 以浅贝粉为基准，另三色通过 `byColor` 设置。原有清单中的 `olive` 指灰褐色，新近照中的黄调比套件总表弱。下表为视觉拟合的 sRGB 基色和 glTF 系数，微纹理在 4.7 mm 范围内调制底漆粗糙度和金属度。高光随照明和观察角度产生。
+[专属配方](3d/model/metallic-lacquer.json) 以浅贝粉为基准，另三色通过 `byColor` 设置。原有清单中的 `olive` 指灰褐色，新近照中的黄调比套件总表弱。下表列出视觉拟合的 sRGB 基色和 glTF 系数。底漆使用 4.7 mm 周期的独立法线和金属粗糙度贴图，细片密集区的反射稍强。罩漆保持平滑，使灯带沿圆角连续移动。
 
 | 色名 | 颗数 | 漆层基色 | 金属度 | 粗糙度 | 罩漆权重 | 罩漆粗糙度 |
 | --- | ---: | --- | ---: | ---: | ---: | ---: |
-| 浅贝粉 | 71 | `#e8cbd9` | 0.55 | 0.315 | 0.50 | 0.205 |
-| 酒红 | 60 | `#912c42` | 0.64 | 0.302 | 0.54 | 0.206 |
-| 蓝灰 | 17 | `#64799c` | 0.63 | 0.317 | 0.49 | 0.220 |
-| 灰褐 | 26 | `#a89c99` | 0.58 | 0.332 | 0.46 | 0.230 |
+| 浅贝粉 | 71 | `#e8cbd9` | 0.49 | 0.357 | 0.44 | 0.180 |
+| 酒红 | 60 | `#912c42` | 0.63 | 0.335 | 0.56 | 0.170 |
+| 蓝灰 | 17 | `#64799c` | 0.57 | 0.362 | 0.48 | 0.190 |
+| 灰褐 | 26 | `#a89c99` | 0.52 | 0.379 | 0.43 | 0.200 |
 
 ### 近照核对
 
@@ -49,9 +49,10 @@
 
 3D 烘印和校验时，resvg 通过 `crownStylesheet` 读取[专属印花样式](3d/model/legends.css)。69 颗浅贝粉底深红字键帽的字母笔画加粗约 0.19–0.20 mm，双字符键约 0.18–0.19 mm，F 键约 0.17–0.18 mm。字母向右约 0.3 mm、向下约 0.5 mm，给圆角和高光留出余量。二维 SVG、主题键及其他漆色的印花保持原样。如果修改 `text()` 输出的缩放或平移格式，需同步检查 CSS 中对应的分组选择器。
 
-在仓库根目录重建并核验独立模型时，构建器自动读取 `kit.json` 的 `paintRecipe`。显式传递 `--paint` 会覆盖这份配方。
+在仓库根目录重建并核验独立模型时，构建器自动读取 `kit.json` 的 `paintRecipe`。显式传递 `--paint` 会覆盖这份配方。下列第一条命令会重制两套安可拉的底漆贴图，沿用库内贴图时可跳过。当前模型已核对 174 颗键帽、24 种几何和 167 份独立印花。另用 Blender 4.5.9 检查两种灯位下的粉色括号、灰褐退格、蓝灰 Shift 和酒红回车。
 
 ```powershell
+python tools/keycaps/special_finish.py lacquer
 python tools/keycaps/build.py library/keycaps/Ancore-Light/kit.json --out library/keycaps/Ancore-Light/3d/model
 python tools/keycaps/verify.py library/keycaps/Ancore-Light/3d/model/ancore-light.glb --resvg vendor/resvg/resvg.exe
 ```

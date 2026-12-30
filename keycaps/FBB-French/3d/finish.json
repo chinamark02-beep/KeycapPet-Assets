@@ -12,5 +12,6 @@
   "normalMap": "pbt-mould.png",
   "normalScale": 0.59,
   "roughnessMap": "pbt-rough.png",
-  "scope": "Matte PBT dye-sub appearance assumed, sheet does not specify process or thickness. Cherry CAD row profiles and finish are visual approximations."
+  "scope": "Matte PBT dye-sub appearance assumed, sheet does not specify process or thickness. Cherry CAD row profiles and finish are visual approximations.",
+  "grainProfile": "matte"
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Satin polymer · visual fit",
+  "finish": "satin-polymer",
+  "metalness": 0.0,
+  "roughness": 0.475,
+  "clearcoat": 0.105,
+  "clearcoatRoughness": 0.35,
+  "grainTileMm": 4.2,
+  "scope": "Low-gloss dielectric, fine mould grain. Fitted from user kit plates, not a resin identification.",
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.43,
+  "roughnessMap": "pbt-rough.png",
+  "grainProfile": "satin",
+  "normalName": "moulded-polymer-microrelief",
+  "grainProjection": "oblique"
+}

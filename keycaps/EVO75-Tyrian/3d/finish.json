@@ -6,5 +6,11 @@
   "clearcoat": 0.046,
   "clearcoatRoughness": 0.39,
   "grainTileMm": 4.2,
-  "scope": "Visual approximation of the PBT key finish; not a measured optical property."
+  "scope": "Visual approximation of the PBT key finish; not a measured optical property.",
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.5,
+  "roughnessMap": "pbt-rough.png",
+  "grainProfile": "fine",
+  "normalName": "moulded-polymer-microrelief",
+  "grainProjection": "oblique"
 }

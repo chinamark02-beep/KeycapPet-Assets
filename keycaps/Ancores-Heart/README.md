@@ -22,6 +22,18 @@
 
 机主确认四种颜色都使用金属漆。基色取舍参考总表与不同环境下的装机图，奶油白在较暖和较冷的光线中都有明显不同的色相。烘焙或重新布光时，应让漆面的反射随光源和角度变化。这些色值与漆层系数属于外观拟合。
 
+在装机图 (2) 和 (8) 上，可可棕退格无字区的 7 × 7 像素中值分别为 (85, 46, 41) 和 (123, 70, 76)，取样中心为原图左上角起算的 (955, 319) 和 (723, 534)。图 (2) 奶油色括号和猩红回车处分别为 (213, 203, 193) 和 (238, 46, 57)，中心在 (750, 324) 和 (738, 530)。[独立配方](3d/model/metallic-lacquer.json) 为奶油白和雾蓝保留更宽的底漆亮带，可可棕与猩红使用更窄的罩漆反射。底漆按 4.7 mm 周期叠加细片法线及金属度、粗糙度变化。
+
+## 重建与核验
+
+在项目根目录运行下列命令。第一条会重制两套安可拉的底漆贴图。当前模型已核对 168 颗键帽、24 种几何、163 份独立印花，并在 Blender 4.5.9 中对照两个灯位下的括号、退格、Print、Shift 和图案回车。
+
+```powershell
+python tools/keycaps/special_finish.py lacquer
+python tools/keycaps/build.py library/keycaps/Ancores-Heart/kit.json --out library/keycaps/Ancores-Heart/3d/model
+python tools/keycaps/verify.py library/keycaps/Ancores-Heart/3d/model/ancore-heart.glb --resvg vendor/resvg/resvg.exe
+```
+
 ## 图案与依据
 
 - 《安可拉之心 (5).jpg》给出整套键帽的配列、行号、宽度、底色和图例。与《安可拉之心 (7).jpg》《安可拉之心 (8).jpg》核对功能区与导航区的棕色、蓝字和红字分组。几张装机图用了不同的个性键，模型保留总表中所有选项。

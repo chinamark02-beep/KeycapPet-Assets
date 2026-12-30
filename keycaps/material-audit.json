@@ -1,0 +1,346 @@
+{
+  "kits": 35,
+  "models": 40,
+  "assets": {
+    "Ancore-Light": {
+      "ancore-light.glb": {
+        "sha256": "27a81e0d154d70518635a4cb9a1c6a31973aae43bfc3a413e7d0c58a9f504aa2",
+        "bodyMaterials": 169,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "Ancores-Heart": {
+      "ancore-heart.glb": {
+        "sha256": "153e3291f15245a36c18c5f180ed25fc54ba96d0610bfeeb6b038b9f7ba12458",
+        "bodyMaterials": 164,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "DP104-Blue": {
+      "dp104-blue.glb": {
+        "sha256": "72372432d1aa8b10c6e4fd239f1c437fb9610c34e2b18e4a9ae7547c068c7a54",
+        "bodyMaterials": 104,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "DP104-Grey": {
+      "dp104-grey.glb": {
+        "sha256": "7dcfa6c4ee1ab64f0c57200cb685cbdf129e946df8eaead23ce8155f31fa3e26",
+        "bodyMaterials": 104,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "DP104-Silver": {
+      "dp104-silver.glb": {
+        "sha256": "35d689baef586972004d2e0166927a7243377847b4b29081ef962d918b9510a1",
+        "bodyMaterials": 104,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Basalt": {
+      "evo75-basalt.glb": {
+        "sha256": "cdeb3867c9213e9d660c297f48d6e4c866715419ccebf1d961d59f5cac535cc8",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Gold": {
+      "evo75-gold.glb": {
+        "sha256": "66354f1a4e918d12d36ac4db317472e415fffce29d8dcee5ea41fc63d029ec0b",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Ice": {
+      "evo75-ice.glb": {
+        "sha256": "a30764196452c33db614d3fa227ecddb5ff3a8e594508afaf5cb62ad1ce2d3c3",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Light": {
+      "evo75-light.glb": {
+        "sha256": "ae7307a5ba6deb35f96ceaf97746fd37363cb1e2594eda780683057d24fb8c4f",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Sage": {
+      "evo75-sage.glb": {
+        "sha256": "5e5a498a2d3b2fbbd34e6d717bcbc76215bbb7671b991f48921d8156e3437f39",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75-Tyrian": {
+      "evo75-tyrian.glb": {
+        "sha256": "7a6b3e2f76ce8d8ae3905d78c56db20004acdc6e001da06ce472925cc71f0118",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO75S-StarGrey": {
+      "evo75s-stargrey.glb": {
+        "sha256": "0f463ce405736cd28b025427c8b9c36cdaeeeb8b1a0517faf28688eaa1284184",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "EVO80-Owner-Mix": {
+      "evo80-owner-mix.glb": {
+        "sha256": "bf62ba1ea89822c6b64a5dca7a468a25873a8e65d1ee132107c371090dc03b26",
+        "bodyMaterials": 89,
+        "sampledMaps": 6,
+        "separateOptics": []
+      }
+    },
+    "FBB-French": {
+      "fbb-french.glb": {
+        "sha256": "f864f36412c669da11d9cb3e7a943c15ccc9364c3f1d812059c714b3bd4ebfe4",
+        "bodyMaterials": 147,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "FBB-Geometry": {
+      "fbb-geometry.glb": {
+        "sha256": "6474326afcd962c8a7ff8ab25363177640044c590a94fc33d8cc54efaf340b52",
+        "bodyMaterials": 142,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "FBB-Red-Alert": {
+      "fbb-red-alert.glb": {
+        "sha256": "9e7f9626132a7a366166d4548f0dfae1281b730f701157ce88aeba4deb2e3184",
+        "bodyMaterials": 142,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GLOVE-HX20": {
+      "HX20-01.glb": {
+        "sha256": "db9ebb1855e5da0ea4896e4521b3f83b359935845015fc451a7c7ad409af2d25",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Inner",
+          "HX20 | Mouth",
+          "HX20 | Ribs",
+          "HX20 | Ruby"
+        ]
+      },
+      "HX20-02.glb": {
+        "sha256": "6a28f6c3ec428d72cd9793f79c3d297da95f0b94e03f49a8cce950e53b9152d9",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Mouth",
+          "HX20 | Ruby"
+        ]
+      },
+      "HX20-03.glb": {
+        "sha256": "213057a53a92e24757d03674ad0bc4b8fffd904274a678260974c782c81b0677",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Mouth",
+          "HX20 | Ruby"
+        ]
+      },
+      "HX20-04.glb": {
+        "sha256": "c6d18ab740a3788ddd34c001a9392f653d29657bd43590c7f191a07d06bfbcbe",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Inner",
+          "HX20 | Mouth",
+          "HX20 | Ribs",
+          "HX20 | Ruby"
+        ]
+      },
+      "HX20-05.glb": {
+        "sha256": "20a8204c531c9d8356485a3f7b0280a23393c890e7babfe2425b1c19f13eccd5",
+        "bodyMaterials": 78,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Inner",
+          "HX20 | Mouth",
+          "HX20 | Ribs",
+          "HX20 | Ruby"
+        ]
+      },
+      "HX20-06.glb": {
+        "sha256": "6434168df237031f4d8b0839311218daca53d5834c1ee8e776cfd9a516bdfda4",
+        "bodyMaterials": 80,
+        "sampledMaps": 2,
+        "separateOptics": [
+          "HX20 | Core",
+          "HX20 | Mouth",
+          "HX20 | Ruby"
+        ]
+      }
+    },
+    "Kick75-nSA": {
+      "kick75-nsa.glb": {
+        "sha256": "57c1fa2bdd57b36c0972cbc23409bd7a42514ac5953770401acd48e343a80163",
+        "bodyMaterials": 83,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "Monster-Rubber-Hose": {
+      "monster-rubber-hose.glb": {
+        "sha256": "74abc852838f3333ec3954bc3c68f777d9d60d33b11630538f89ec98c4ac2284",
+        "bodyMaterials": 142,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "Monster-Supernova": {
+      "monster-supernova.glb": {
+        "sha256": "f64ecefe8a15e182471e3a1708298f72e3fe5bd5a35b043858d36acf43fe1813",
+        "bodyMaterials": 177,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "NUT65-CU-Owner-Set": {
+      "nut65-cu-owner-set.glb": {
+        "sha256": "d723eeccefd76296070c66e841ea9719c7b779c73a487914008c0b80690b23d2",
+        "bodyMaterials": 67,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "PBTFans-Calkis": {
+      "pbtfans-calkis.glb": {
+        "sha256": "9d5d81c8d30fe1d824f87dca09fed857e23fadedac066b23734d4c9febe4650b",
+        "bodyMaterials": 174,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "QK100MK2-Blue": {
+      "qk100mk2-blue.glb": {
+        "sha256": "9c305b3fc13fb1db5c5a3c9b12abc3dc242ad0639e35176868989419122e6704",
+        "bodyMaterials": 100,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "QK100MK2-Pink": {
+      "qk100mk2-pink.glb": {
+        "sha256": "c5ecabc7532712af9eea0afaf55fbf721483baa6ecb53e767f2e43553b456dd9",
+        "bodyMaterials": 100,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "QK100MK2-Silver": {
+      "qk100mk2-silver.glb": {
+        "sha256": "cd8db2e035409a392c925bc6e12ee7f42a154976f8fa4d4dff6c5ad1bc9b3b07",
+        "bodyMaterials": 100,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "QK60HE-Frost": {
+      "qk60he-frost.glb": {
+        "sha256": "f552c6629a2d245d2723c283270a585a850c719a01605f555a269e7a955db946",
+        "bodyMaterials": 61,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Admin": {
+      "tut-admin.glb": {
+        "sha256": "c442a5788a95243c99b0761b1f30d121f4b2f6be5b81b296acca43f8631a2eb1",
+        "bodyMaterials": 170,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Designer": {
+      "tut-designer.glb": {
+        "sha256": "4f718bb81267aeee5e2d6d2117467b66ded6d9934c5b2bf262714cc20e3a7e8d",
+        "bodyMaterials": 155,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Flying-Bird": {
+      "tut-flying-bird.glb": {
+        "sha256": "a3c855d56d6fde803d9810d5c8ae17d985784aea0a72e9d55aa8cd8e3c884587",
+        "bodyMaterials": 169,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Hardcourt": {
+      "tut-hardcourt.glb": {
+        "sha256": "171d2c72c3bcec7cd68525f84238c5e36136fae9673ab2942e70a7b5337576de",
+        "bodyMaterials": 173,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Polatute": {
+      "tut-polatute.glb": {
+        "sha256": "156d9a9544d2a40c36c5653d1c549d488ddc26c1308d635ea6b52d961f8ee325",
+        "bodyMaterials": 150,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Section6": {
+      "tut-section6.glb": {
+        "sha256": "df9711edb742af71ddb9fd9aef7dee119bb6e2bf67cba67c8d547c8180b63152",
+        "bodyMaterials": 169,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Skyline": {
+      "tut-skyline.glb": {
+        "sha256": "523aabf71407da07f502c442d2f61e9288a303c86d503f3a079f4cbaab577f5d",
+        "bodyMaterials": 149,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Taro": {
+      "tut-taro.glb": {
+        "sha256": "8c963836b84ecb44942d5b6e294fcc7d2c01659be9cc34e72bc5c5386b65f570",
+        "bodyMaterials": 207,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "TUT-Yakeylt": {
+      "tut-yakeylt.glb": {
+        "sha256": "4bafa3d4d0c0926df823c1e4af7d676077a87b62ca13982c4bcae6703b79eec7",
+        "bodyMaterials": 198,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    }
+  }
+}

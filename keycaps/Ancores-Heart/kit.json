@@ -1,5 +1,6 @@
 {
   "id": "ancore-heart",
+  "paintRecipe": "3d/model/metallic-lacquer.json",
   "artworkCredit": "MONSTER Lab Design; reconstructed from supplied references.",
   "name": "安可拉之心",
   "palette": {

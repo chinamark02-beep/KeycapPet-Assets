@@ -154,12 +154,13 @@ export async function buildCaps(T, assembly, layout) {
     obj.name = code;
     obj.position.set(x, 1.2, z);
     obj.userData = {code, finish: 'frosted-pc/' + key.color, widthU: key.w};
+    const {roughness, normalScale} = {...finish, ...finish.byColor[key.color]};
     const material = new T.MeshPhysicalMaterial({
       name: 'Frosted PC · ' + key.color, ...printTextures(T, key),
       transmission: 1 - finish.opacityByColor[key.color], ior: finish.ior,
       thickness: finish.skirtOpticalPathMm, thicknessMap, attenuationDistance: finish.attenuationDistanceMm,
-      attenuationColor: kit.palette[key.color], roughness: finish.roughness,
-      roughnessMap, normalMap, normalScale: new T.Vector2(finish.normalScale,finish.normalScale),
+      attenuationColor: kit.palette[key.color], roughness,
+      roughnessMap, normalMap, normalScale: new T.Vector2(normalScale, normalScale),
       sheen: key.color === 'clear' ? 1 : 0,
       sheenColor: finish.clearSheenColor, sheenRoughness: finish.sheenRoughness,
       metalness: finish.metalness, clearcoat: finish.clearcoat, clearcoatRoughness: finish.clearcoatRoughness,

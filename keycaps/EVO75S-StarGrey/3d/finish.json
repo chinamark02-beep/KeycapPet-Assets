@@ -6,5 +6,11 @@
   "clearcoat": 0.046,
   "clearcoatRoughness": 0.39,
   "grainTileMm": 4.2,
-  "scope": "Visual approximation under studio lighting. Material and albedo are estimated, not instrument readings."
+  "scope": "Visual approximation under studio lighting. Material and albedo are estimated, not instrument readings.",
+  "normalMap": "pbt-mould.png",
+  "normalScale": 0.5,
+  "roughnessMap": "pbt-rough.png",
+  "grainProfile": "fine",
+  "normalName": "moulded-polymer-microrelief",
+  "grainProjection": "oblique"
 }

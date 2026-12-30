@@ -1,13 +1,17 @@
 {
   "name": "Ancore Light — metallic pigment and clear lacquer on PBT",
-  "metalness": 0.55,
-  "roughness": 0.315,
-  "clearcoat": 0.50,
-  "clearcoatRoughness": 0.205,
+  "metalness": 0.49,
+  "roughness": 0.357,
+  "clearcoat": 0.44,
+  "clearcoatRoughness": 0.18,
+  "normalMap": "pigment-normal.png",
+  "normalName": "Ancore Light metallic pigment",
+  "normalScale": 0.101,
+  "roughnessMap": "pigment-mr.png",
   "byColor": {
-    "wine":  {"metalness": 0.64, "roughness": 0.302, "clearcoat": 0.54, "clearcoatRoughness": 0.206},
-    "slate": {"metalness": 0.63, "roughness": 0.317, "clearcoat": 0.49, "clearcoatRoughness": 0.220},
-    "olive": {"metalness": 0.58, "roughness": 0.332, "clearcoat": 0.46, "clearcoatRoughness": 0.230}
+    "wine":  {"metalness": 0.63, "roughness": 0.335, "clearcoat": 0.56, "clearcoatRoughness": 0.17, "normalScale": 0.125},
+    "slate": {"metalness": 0.57, "roughness": 0.362, "clearcoat": 0.48, "clearcoatRoughness": 0.19, "normalScale": 0.112},
+    "olive": {"metalness": 0.52, "roughness": 0.379, "clearcoat": 0.43, "clearcoatRoughness": 0.20, "normalScale": 0.108}
   },
   "grainTileMm": 4.7,
   "grainMap": "G roughness, B metalness. Fine pigment variation in the base coat. No baked reflections.",

@@ -1,5 +1,11 @@
 # KeycapPet 素材库
 
+### 键帽材质 · 第二版
+
+[材质核验索引](keycaps/material-audit.json)记录 35 个键帽目录下 40 份独立 GLB 的文件指纹和实际引用的表面贴图。13 套原配的取键和重建方式见[原配材质](keycaps/stock_finish.md)。从键帽目录的 `3d/model/` 选择新版源资产。旧装配、以前的验收记录、桌宠按压帧和安装包保留原状。
+
+常规 18 套按各自 `3d/finish.json` 分配微法线和粗糙度。热升华参考[橡皮管装机](keycaps/Monster-Rubber-Hose/originals/)与[乳酸菌局部](keycaps/TUT-Yakeylt/originals/)。只有配列图的套装采用同类外观拟合。金属漆、磨砂 PC 和 [HX20 灯窗](keycaps/GLOVE-HX20/)沿用独立光学分区。红警备用主题键 NovelAlien、NovelBinGrey、NovelBinRed、NovelCherryEnter 的旧版内嵌字图与当前 SVG 光栅化结果有差异，材质更新保留原 GLB 图案。
+
 [键盘](keyboards/)按套件型号归档，[键帽](keycaps/)按套装名称归档。原始文件、可复用模型与桌宠实际读取的文件各有确定的位置。打开键盘目录中的 `assemblies.json` 可以看到已完成的键盘与键帽搭配及其显示能力。
 
 | 素材 | 原始素材 · `originals/` | 二维素材 · `2d/` | 三维素材 · `3d/` |
@@ -8,6 +14,10 @@
 | 键帽 | 套件总表、装机图、特殊键近照及原始剖面依据；共享照片在来源索引里链接 | 可编辑的逐键印花、图形或字形轮廓，已制作的安可拉印花在 `2d/art/` | `model/` 为可复用的模型；两套安可拉的 GLB 均能在 Blender 单独取出任一颗键帽 |
 
 ### 独立试装
+
+[Neo80 V2 · 键帽材质对照工程](keyboards/Neo80V2/) 保存 RAW 银与雾霾蓝两份内嵌贴图的试装工程。
+
+[Neo108 · 雾霾蓝 × FBB 几何 GEOMET 200](keyboards/Neo108/) 按 ANSI 108 键装配，含 [九视角图库](keyboards/Neo108/3d/preview/index.html)、Blender 工程、逐键表和复现脚本。仅供外观预览。
 
 [Matrix SOLO 60 · 阳极红 × 安可拉的灯](keyboards/Matrix-SOLO-60/) 按标有 SOLO63 的定位板装配，含九视角成片、Blender 工程和 GLB。仅供外观预览，未加入桌宠安装包。
 

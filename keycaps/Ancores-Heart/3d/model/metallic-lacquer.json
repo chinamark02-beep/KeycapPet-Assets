@@ -1,0 +1,19 @@
+{
+  "name": "Ancore's Heart — metallic pigment under smooth lacquer",
+  "metalness": 0.45,
+  "roughness": 0.385,
+  "clearcoat": 0.44,
+  "clearcoatRoughness": 0.185,
+  "normalMap": "pigment-normal.png",
+  "normalName": "Ancore Heart metallic pigment",
+  "normalScale": 0.095,
+  "roughnessMap": "pigment-mr.png",
+  "byColor": {
+    "cocoa": {"metalness": 0.60, "roughness": 0.355, "clearcoat": 0.54, "clearcoatRoughness": 0.175, "normalScale": 0.12},
+    "blue":  {"metalness": 0.51, "roughness": 0.374, "clearcoat": 0.43, "clearcoatRoughness": 0.195, "normalScale": 0.107},
+    "red":   {"metalness": 0.56, "roughness": 0.343, "clearcoat": 0.54, "clearcoatRoughness": 0.165, "normalScale": 0.114}
+  },
+  "grainTileMm": 4.7,
+  "grainMap": "G roughness, B metalness. The normal map affects the basecoat only.",
+  "scope": "Visual fit to warm and cool photographs (2) and (8)."
+}

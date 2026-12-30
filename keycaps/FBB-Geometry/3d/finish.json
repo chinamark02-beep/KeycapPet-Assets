@@ -12,5 +12,6 @@
   "normalMap": "pbt-mould.png",
   "normalScale": 0.59,
   "roughnessMap": "pbt-rough.png",
-  "scope": "PBT dye-sub, 1.7 mm nominal as labelled. Cherry CAD row profiles and finish are visual approximations."
+  "scope": "PBT dye-sub, 1.7 mm nominal as labelled. Cherry CAD row profiles and finish are visual approximations.",
+  "grainProfile": "matte"
 }

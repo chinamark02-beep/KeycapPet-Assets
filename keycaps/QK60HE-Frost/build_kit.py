@@ -157,6 +157,7 @@ def main():
         assert x == 15
     write_json(HERE / "kit.json", {
         "id": "qk60he-frost", "name": "QK60 HE · 超淡粉原配", "artRoot": "2d",
+        "paintRecipe": "3d/model/frosted-pc.json",
         "artworkCredit": "QWERTYKEYS stock legends redrawn from the owner's photographs; Bitstream Vera Sans outlines.",
         "palette": {"clear": "#c5bdae", "blush": "#c5aba6", "mint": "#80bbb6", "peach": "#edb09e"},
         "keys": keys})

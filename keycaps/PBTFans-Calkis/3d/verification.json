@@ -12,7 +12,7 @@
     "novel": 8,
     "space": 1
   },
-  "modelSHA256": "15655dc29323563e7b3b0fed7e43fa674d4e8f704c54fc25a670659d7026faa9",
+  "modelSHA256": "9d5d81c8d30fe1d824f87dca09fed857e23fadedac066b23734d4c9febe4650b",
   "artSHA256": {
     "Escape": "68775ec68d784b367ef6cde4c70289062219019747e1e49d512a5e8064d24e45",
     "F1": "c0eb904f15573e19f4807ba14bb5742fed2d6a4fc74ab26687d32bfe6c5bf8dc",
@@ -207,5 +207,6 @@
       "PageDown": "PgDn2",
       "Fn": "Fn1"
     }
-  }
+  },
+  "frontPrints": 0
 }

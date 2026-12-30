@@ -196,5 +196,7 @@ dump('kit.json',dict(id='tut-hardcourt',name='土酱硬地',artRoot='2d',palette
 dump('presentation.json',dict(initial='all',finish='原厂高度拟合 · 哑光与透色增补',closeup=['BracketLeft','BracketRight','Enter','Quote','Semicolon','ShiftRight'],mounted={'Escape':'Tricolour','Enter':'AquaEnter','Space':'GlassSpace625',**{'Arrow'+k:'Volt'+k for k in ['Left','Up','Down','Right']}}))
 dump('3d/finish.json',dict(name='Hard court • satin and transparent novelties',finish='satin-polymer',metalness=0,roughness=.475,clearcoat=.105,clearcoatRoughness=.35,grainTileMm=4.2,
     opacityByColor={k:dict(ice=.22,aqua=.48,glasslime=.42).get(k,1) for k in palette},
-    transparentFinish=dict(finish='tinted-polymer',roughness=.205,clearcoat=.53,clearcoatRoughness=.125)))
+    transparentFinish=dict(finish='tinted-polymer',roughness=.205,clearcoat=.53,clearcoatRoughness=.125,normalScale=.11),
+    normalMap='pbt-mould.png',normalScale=.43,roughnessMap='pbt-rough.png',grainProfile='satin',
+    normalName='moulded-polymer-microrelief',grainProjection='oblique'))
 print(Counter(k['section'] for k in keys))

@@ -12,5 +12,6 @@
   "normalMap": "pbt-mould.png",
   "normalScale": 0.59,
   "roughnessMap": "pbt-rough.png",
-  "scope": "Visual approximation with the project matte PBT print shader. Chemistry and process not verified on physical keycaps."
+  "scope": "Visual approximation with the project matte PBT print shader. Chemistry and process not verified on physical keycaps.",
+  "grainProfile": "matte"
 }

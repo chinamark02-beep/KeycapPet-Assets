@@ -67,7 +67,9 @@ def catalogue():
          keys=layout(),artworkCredit='Ticktype / Evoworks Evo75, Anodized Tyrian. Vector interpretation of the official top view.',
          pitchMm=19.05,materialRecipe='3d/finish.json'))
     write('3d/finish.json',dict(name='Evo75 dye sublimated PBT',finish='satin-polymer',metalness=0,roughness=.506,clearcoat=.046,
-          clearcoatRoughness=.39,grainTileMm=4.2,scope='Visual approximation of the PBT key finish; not a measured optical property.'))
+          clearcoatRoughness=.39,grainTileMm=4.2,scope='Visual approximation of the PBT key finish; not a measured optical property.',
+          normalMap='pbt-mould.png',normalScale=.5,roughnessMap='pbt-rough.png',grainProfile='fine',
+          normalName='moulded-polymer-microrelief',grainProjection='oblique'))
     write('presentation.json',dict(initial='all',finish='五面热升华 PBT · 原厂高度拟合',closeup=['Semicolon','Quote','BracketLeft','BracketRight','Enter','Backslash','ShiftRight']))
 
 
