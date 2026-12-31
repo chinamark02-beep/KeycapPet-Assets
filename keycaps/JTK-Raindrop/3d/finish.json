@@ -1,0 +1,19 @@
+{
+  "name": "双色 ABS 外观拟合",
+  "finish": "moulded ABS",
+  "metalness": 0,
+  "roughness": 0.466,
+  "clearcoat": 0.0,
+  "grainTileMm": 4.8,
+  "normalMap": "tool.png",
+  "roughnessMap": "tool-roughness.png",
+  "grainProfile": "fine",
+  "normalScale": 0.44,
+  "ior": 1.545,
+  "specularFactor": 0.47,
+  "scope": "Visual fit from the Neo example. Surface and legend share the same finish. Peak and scatter describe the Blender reference shader.",
+  "material": "ABS",
+  "clearcoatRoughness": 0.35,
+  "peak": 0.26,
+  "scatter": 0.295
+}

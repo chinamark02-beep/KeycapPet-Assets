@@ -1,6 +1,6 @@
 {
-  "kits": 35,
-  "models": 40,
+  "kits": 53,
+  "models": 58,
   "assets": {
     "Ancore-Light": {
       "ancore-light.glb": {
@@ -198,6 +198,126 @@
         ]
       }
     },
+    "GMK-Analog-Dreams": {
+      "gmk-analog-dreams.glb": {
+        "sha256": "f77c4387124c128de2841257e449fd09120c24bf1be9d59ed194a936cdc18399",
+        "bodyMaterials": 112,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Cube": {
+      "gmk-cube.glb": {
+        "sha256": "5862cfb85bde07bddbcb661470474c4c5c522b88f0008d74deeb5a44771e8138",
+        "bodyMaterials": 87,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Earth-Tones": {
+      "gmk-earth-tones.glb": {
+        "sha256": "49abe27dd2382ed27595d1bccb8b15d474b85c9588f4e95fe7fa06ccaf96514c",
+        "bodyMaterials": 105,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Hi-Viz": {
+      "gmk-hi-viz.glb": {
+        "sha256": "39a82218bcf32c2e6b6f8e480e5bd7ef9b95b3ecc41374ef8e2d0d26bd43bec6",
+        "bodyMaterials": 105,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Hooty": {
+      "gmk-hooty.glb": {
+        "sha256": "3012771c17cf75ebc756271a3f5509f3f964462a9430dddff9ea11a38b541d83",
+        "bodyMaterials": 105,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Muted": {
+      "gmk-muted.glb": {
+        "sha256": "2a3d4062586c4d0937ca998116163714a71f6cf836a30cf9b2d7d66171bd576a",
+        "bodyMaterials": 112,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Muted-Retro": {
+      "gmk-muted-retro.glb": {
+        "sha256": "ea39e0235399b90311cb6a43d9162ec8ff7fc821a72e4bde1794daca374a5f32",
+        "bodyMaterials": 105,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Stargaze": {
+      "gmk-stargaze.glb": {
+        "sha256": "ef8395926d3ae462917ee3940b36ffe9b135379a53f4f95dd884c21a7dc515d2",
+        "bodyMaterials": 108,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Tokyo-Night": {
+      "gmk-tokyo-night.glb": {
+        "sha256": "677ad8930270694cb4c36ea2e8de2c3260c6ed833209e1a30866f3ed3a444d5b",
+        "bodyMaterials": 112,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Vaporwave-W2-Hiragana": {
+      "gmk-vaporwave-w2-hiragana.glb": {
+        "sha256": "26d9be4e99e77594b258f61e313a0691616be59ebbe0030d5dbce4da6e022daf",
+        "bodyMaterials": 112,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "GMK-Vaporwave-W2-Latin": {
+      "gmk-vaporwave-w2-latin.glb": {
+        "sha256": "2d945d9d8b337f85a8759e56632656d8d4fbe6dd9ace80089d089373cd837b48",
+        "bodyMaterials": 112,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "JTK-First-Boulevard": {
+      "jtk-first-boulevard.glb": {
+        "sha256": "642d45b7a1d2f53b74996da795d5929d3989ae0dce299b9f3c45cb77bde79f03",
+        "bodyMaterials": 87,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "JTK-Illusion": {
+      "jtk-illusion.glb": {
+        "sha256": "d9952284e016e91462a80e9440174d19d3bb7bb09a1e592918d8cb73cd187dc0",
+        "bodyMaterials": 108,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "JTK-Night-Life": {
+      "jtk-night-life.glb": {
+        "sha256": "966d85d77b574bc7a8178429327bb28264bcdcaf8fce324695362078c7367920",
+        "bodyMaterials": 108,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "JTK-Raindrop": {
+      "jtk-raindrop.glb": {
+        "sha256": "b5840fdeeaca1199c0d5d8a688ae7209415e970b454594bc6da8847d02aca7c9",
+        "bodyMaterials": 108,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
     "Kick75-nSA": {
       "kick75-nsa.glb": {
         "sha256": "57c1fa2bdd57b36c0972cbc23409bd7a42514ac5953770401acd48e343a80163",
@@ -266,6 +386,30 @@
       "qk60he-frost.glb": {
         "sha256": "f552c6629a2d245d2723c283270a585a850c719a01605f555a269e7a955db946",
         "bodyMaterials": 61,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "SWG-Bolch": {
+      "swg-bolch.glb": {
+        "sha256": "cd66f528463b4816ca12af4d636023f3aa3e2f777db660de06a49a8109b81302",
+        "bodyMaterials": 87,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "SWG-Classic-Red": {
+      "swg-classic-red.glb": {
+        "sha256": "5285bf93e1b2ab77ef22da912c69923e2efaab113ca848fc05f813e89ad2bb6d",
+        "bodyMaterials": 87,
+        "sampledMaps": 2,
+        "separateOptics": []
+      }
+    },
+    "SWG-Salmon-Reborn": {
+      "swg-salmon-reborn.glb": {
+        "sha256": "14abe63b237f6c082a3223792b24c086fa627389efbcd8a82c5a756cb335562f",
+        "bodyMaterials": 87,
         "sampledMaps": 2,
         "separateOptics": []
       }

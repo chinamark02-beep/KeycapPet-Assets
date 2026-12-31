@@ -1,0 +1,19 @@
+{
+  "name": "GMK CYL • two-shot ABS",
+  "finish": "moulded ABS",
+  "metalness": 0,
+  "roughness": 0.466,
+  "clearcoat": 0.0,
+  "grainTileMm": 4.8,
+  "normalMap": "tool.png",
+  "roughnessMap": "tool-roughness.png",
+  "grainProfile": "fine",
+  "normalScale": 0.44,
+  "ior": 1.545,
+  "specularFactor": 0.47,
+  "scope": "Visual fit. Body and legend have a continuous finish.",
+  "clearcoatRoughness": 0.35,
+  "material": "ABS",
+  "peak": 0.26,
+  "scatter": 0.31
+}

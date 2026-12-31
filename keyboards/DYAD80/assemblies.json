@@ -1,0 +1,37 @@
+{
+  "assemblies": [
+    {
+      "id": "dyad80-cyan-vaporwave",
+      "name": "DYAD 80 · Cyan · GMK Vaporwave 蒸汽波",
+      "menu": {
+        "model": "DYAD 80",
+        "color": "Cyan",
+        "keycaps": "GMK Vaporwave 蒸汽波"
+      },
+      "combination": "cyan-vaporwave",
+      "keycaps": "GMK-Vaporwave-W2-Hiragana",
+      "keyCount": 84,
+      "layout": "3d/builds/cyan-vaporwave/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

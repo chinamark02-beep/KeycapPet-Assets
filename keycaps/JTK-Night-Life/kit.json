@@ -1,0 +1,2176 @@
+{
+  "id": "jtk-night-life",
+  "name": "JTK 夜妆",
+  "artworkCredit": "JTK 夜妆 · Neo 07. Vector reconstruction of mounted keys from the supplied reference.",
+  "artRoot": "2d",
+  "paintRecipe": "3d/finish.json",
+  "palette": {
+    "graphite": "#242225",
+    "black": "#1E1D21",
+    "pink": "#F982AB"
+  },
+  "board": "Neo108",
+  "scope": "mounted keys only",
+  "keys": [
+    {
+      "id": "Escape",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 0.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "pink",
+      "art": "art/Escape.svg",
+      "shape": "standard",
+      "label": "Esc",
+      "ink": [
+        "#FFF3EB"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F1",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 2.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F1.svg",
+      "shape": "standard",
+      "label": "F1",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F2",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 3.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F2.svg",
+      "shape": "standard",
+      "label": "F2",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F3",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 4.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F3.svg",
+      "shape": "standard",
+      "label": "F3",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F4",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 5.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F4.svg",
+      "shape": "standard",
+      "label": "F4",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F5",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 6.5,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/F5.svg",
+      "shape": "standard",
+      "label": "F5",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F6",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 7.5,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/F6.svg",
+      "shape": "standard",
+      "label": "F6",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F7",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 8.5,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/F7.svg",
+      "shape": "standard",
+      "label": "F7",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F8",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 9.5,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/F8.svg",
+      "shape": "standard",
+      "label": "F8",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F9",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 11.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F9.svg",
+      "shape": "standard",
+      "label": "F9",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F10",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 12.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F10.svg",
+      "shape": "standard",
+      "label": "F10",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F11",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 13.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F11.svg",
+      "shape": "standard",
+      "label": "F11",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "F12",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 14.0,
+      "y": 0.0,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/F12.svg",
+      "shape": "standard",
+      "label": "F12",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "PrintScreen",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 15.25,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/PrintScreen.svg",
+      "shape": "standard",
+      "label": "Print Screen",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "ScrollLock",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 16.25,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/ScrollLock.svg",
+      "shape": "standard",
+      "label": "Scroll Lock",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Pause",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 17.25,
+      "y": 0.0,
+      "section": "base",
+      "color": "black",
+      "art": "art/Pause.svg",
+      "shape": "standard",
+      "label": "Pause Break",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Extra1",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 18.5,
+      "y": 0.0,
+      "section": "pad",
+      "color": "black",
+      "art": "art/Extra1.svg",
+      "shape": "standard",
+      "label": "眼睛",
+      "ink": [
+        "#F898B6"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Extra2",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 19.5,
+      "y": 0.0,
+      "section": "pad",
+      "color": "black",
+      "art": "art/Extra2.svg",
+      "shape": "standard",
+      "label": "高跟鞋",
+      "ink": [
+        "#F898B6"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Extra3",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 0.0,
+      "section": "pad",
+      "color": "black",
+      "art": "art/Extra3.svg",
+      "shape": "standard",
+      "label": "心形",
+      "ink": [
+        "#F898B6"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Extra4",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 21.5,
+      "y": 0.0,
+      "section": "pad",
+      "color": "black",
+      "art": "art/Extra4.svg",
+      "shape": "standard",
+      "label": "月亮",
+      "ink": [
+        "#F898B6"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Backquote",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 0.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Backquote.svg",
+      "shape": "standard",
+      "label": "~`",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit1",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 1.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit1.svg",
+      "shape": "standard",
+      "label": "!1",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit2",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 2.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit2.svg",
+      "shape": "standard",
+      "label": "@2",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit3",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 3.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit3.svg",
+      "shape": "standard",
+      "label": "#3",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit4",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 4.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit4.svg",
+      "shape": "standard",
+      "label": "$4",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit5",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 5.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit5.svg",
+      "shape": "standard",
+      "label": "%5",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit6",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 6.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit6.svg",
+      "shape": "standard",
+      "label": "^6",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit7",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 7.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit7.svg",
+      "shape": "standard",
+      "label": "&7",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit8",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 8.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit8.svg",
+      "shape": "standard",
+      "label": "*8",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit9",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 9.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit9.svg",
+      "shape": "standard",
+      "label": "(9",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Digit0",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 10.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Digit0.svg",
+      "shape": "standard",
+      "label": ")0",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Minus",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 11.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Minus.svg",
+      "shape": "standard",
+      "label": "_-",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Equal",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 12.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Equal.svg",
+      "shape": "standard",
+      "label": "+=",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Backspace",
+      "row": 4,
+      "w": 2,
+      "h": 1,
+      "x": 13.0,
+      "y": 1.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Backspace.svg",
+      "shape": "standard",
+      "label": "Backspace",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_2u"
+    },
+    {
+      "id": "Insert",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 15.25,
+      "y": 1.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Insert.svg",
+      "shape": "standard",
+      "label": "Insert",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Home",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 16.25,
+      "y": 1.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Home.svg",
+      "shape": "standard",
+      "label": "Home",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "PageUp",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 17.25,
+      "y": 1.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/PageUp.svg",
+      "shape": "standard",
+      "label": "Page Up",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "NumLock",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 18.5,
+      "y": 1.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumLock.svg",
+      "shape": "standard",
+      "label": "Num Lock",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "NumpadDivide",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 19.5,
+      "y": 1.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumpadDivide.svg",
+      "shape": "standard",
+      "label": "/",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "NumpadMultiply",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 1.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumpadMultiply.svg",
+      "shape": "standard",
+      "label": "*",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "NumpadSubtract",
+      "row": 4,
+      "w": 1,
+      "h": 1,
+      "x": 21.5,
+      "y": 1.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumpadSubtract.svg",
+      "shape": "standard",
+      "label": "-",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R1",
+      "sourceModel": "R1_1u"
+    },
+    {
+      "id": "Tab",
+      "row": 3,
+      "w": 1.5,
+      "h": 1,
+      "x": 0.0,
+      "y": 2.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Tab.svg",
+      "shape": "standard",
+      "label": "Tab",
+      "ink": [
+        "#93E8DB"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1.5u"
+    },
+    {
+      "id": "KeyQ",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 1.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyQ.svg",
+      "shape": "standard",
+      "label": "Q",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyW",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 2.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyW.svg",
+      "shape": "standard",
+      "label": "W",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyE",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 3.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyE.svg",
+      "shape": "standard",
+      "label": "E",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyR",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 4.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyR.svg",
+      "shape": "standard",
+      "label": "R",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyT",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 5.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyT.svg",
+      "shape": "standard",
+      "label": "T",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyY",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 6.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyY.svg",
+      "shape": "standard",
+      "label": "Y",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyU",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 7.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyU.svg",
+      "shape": "standard",
+      "label": "U",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyI",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 8.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyI.svg",
+      "shape": "standard",
+      "label": "I",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyO",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 9.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyO.svg",
+      "shape": "standard",
+      "label": "O",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "KeyP",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 10.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyP.svg",
+      "shape": "standard",
+      "label": "P",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "BracketLeft",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 11.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/BracketLeft.svg",
+      "shape": "standard",
+      "label": "{[",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "BracketRight",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 12.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/BracketRight.svg",
+      "shape": "standard",
+      "label": "}]",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "Backslash",
+      "row": 3,
+      "w": 1.5,
+      "h": 1,
+      "x": 13.5,
+      "y": 2.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Backslash.svg",
+      "shape": "standard",
+      "label": "|\\",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1.5u"
+    },
+    {
+      "id": "Delete",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 15.25,
+      "y": 2.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Delete.svg",
+      "shape": "standard",
+      "label": "Delete",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "End",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 16.25,
+      "y": 2.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/End.svg",
+      "shape": "standard",
+      "label": "End",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "PageDown",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 17.25,
+      "y": 2.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/PageDown.svg",
+      "shape": "standard",
+      "label": "Page Down",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "Numpad7",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 18.5,
+      "y": 2.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad7.svg",
+      "shape": "standard",
+      "label": "7 Home",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "Numpad8",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 19.5,
+      "y": 2.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad8.svg",
+      "shape": "standard",
+      "label": "8 ↑",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "Numpad9",
+      "row": 3,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 2.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad9.svg",
+      "shape": "standard",
+      "label": "9 PgUp",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2_1u"
+    },
+    {
+      "id": "NumpadAdd",
+      "row": 3,
+      "w": 1,
+      "h": 2,
+      "x": 21.5,
+      "y": 2.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumpadAdd.svg",
+      "shape": "standard",
+      "label": "+",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R2",
+      "sourceModel": "R2-R3_1u"
+    },
+    {
+      "id": "CapsLock",
+      "row": 2,
+      "w": 1.75,
+      "h": 1,
+      "x": 0.0,
+      "y": 3.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/CapsLock.svg",
+      "shape": "standard",
+      "label": "Caps Lock",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1.75u"
+    },
+    {
+      "id": "KeyA",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 1.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyA.svg",
+      "shape": "standard",
+      "label": "A",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyS",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 2.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyS.svg",
+      "shape": "standard",
+      "label": "S",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyD",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 3.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyD.svg",
+      "shape": "standard",
+      "label": "D",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyF",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 4.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyF.svg",
+      "shape": "homing",
+      "label": "F",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u_Barred"
+    },
+    {
+      "id": "KeyG",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 5.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyG.svg",
+      "shape": "standard",
+      "label": "G",
+      "ink": [
+        "#F9E081"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyH",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 6.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyH.svg",
+      "shape": "standard",
+      "label": "H",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyJ",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 7.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyJ.svg",
+      "shape": "homing",
+      "label": "J",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u_Barred"
+    },
+    {
+      "id": "KeyK",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 8.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyK.svg",
+      "shape": "standard",
+      "label": "K",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "KeyL",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 9.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyL.svg",
+      "shape": "standard",
+      "label": "L",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "Semicolon",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 10.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Semicolon.svg",
+      "shape": "standard",
+      "label": ":;",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "Quote",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 11.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Quote.svg",
+      "shape": "standard",
+      "label": "\"'",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "Enter",
+      "row": 2,
+      "w": 2.25,
+      "h": 1,
+      "x": 12.75,
+      "y": 3.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Enter.svg",
+      "shape": "standard",
+      "label": "Night Life",
+      "ink": [
+        "#93E8DB",
+        "#FFA4C1"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_2.25u"
+    },
+    {
+      "id": "Numpad4",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 18.5,
+      "y": 3.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad4.svg",
+      "shape": "standard",
+      "label": "4 ←",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "Numpad5",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 19.5,
+      "y": 3.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad5.svg",
+      "shape": "homing",
+      "label": "5",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u_Barred"
+    },
+    {
+      "id": "Numpad6",
+      "row": 2,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 3.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad6.svg",
+      "shape": "standard",
+      "label": "6 →",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R3",
+      "sourceModel": "R3_1u"
+    },
+    {
+      "id": "ShiftLeft",
+      "row": 1,
+      "w": 2.25,
+      "h": 1,
+      "x": 0.0,
+      "y": 4.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ShiftLeft.svg",
+      "shape": "standard",
+      "label": "Shift",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_2.25u"
+    },
+    {
+      "id": "KeyZ",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 2.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyZ.svg",
+      "shape": "standard",
+      "label": "Z",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyX",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 3.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyX.svg",
+      "shape": "standard",
+      "label": "X",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyC",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 4.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyC.svg",
+      "shape": "standard",
+      "label": "C",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyV",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 5.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyV.svg",
+      "shape": "standard",
+      "label": "V",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyB",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 6.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyB.svg",
+      "shape": "standard",
+      "label": "B",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyN",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 7.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyN.svg",
+      "shape": "standard",
+      "label": "N",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "KeyM",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 8.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/KeyM.svg",
+      "shape": "standard",
+      "label": "M",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Comma",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 9.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Comma.svg",
+      "shape": "standard",
+      "label": "<,",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Period",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 10.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Period.svg",
+      "shape": "standard",
+      "label": ">.",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Slash",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 11.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "graphite",
+      "art": "art/Slash.svg",
+      "shape": "standard",
+      "label": "?/",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "ShiftRight",
+      "row": 1,
+      "w": 2.75,
+      "h": 1,
+      "x": 12.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ShiftRight.svg",
+      "shape": "standard",
+      "label": "Shift",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_2.75u"
+    },
+    {
+      "id": "ArrowUp",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 16.25,
+      "y": 4.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ArrowUp.svg",
+      "shape": "standard",
+      "label": "双星",
+      "ink": [
+        "#F9E081",
+        "#5CE0C4"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Numpad1",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 18.5,
+      "y": 4.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad1.svg",
+      "shape": "standard",
+      "label": "1 End",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Numpad2",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 19.5,
+      "y": 4.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad2.svg",
+      "shape": "standard",
+      "label": "2 ↓",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Numpad3",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 4.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad3.svg",
+      "shape": "standard",
+      "label": "3 PgDn",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "NumpadEnter",
+      "row": 1,
+      "w": 1,
+      "h": 2,
+      "x": 21.5,
+      "y": 4.25,
+      "section": "pad",
+      "color": "black",
+      "art": "art/NumpadEnter.svg",
+      "shape": "standard",
+      "label": "Enter",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4-R4_1u"
+    },
+    {
+      "id": "ControlLeft",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 0.0,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ControlLeft.svg",
+      "shape": "standard",
+      "label": "Control",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "MetaLeft",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 1.25,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/MetaLeft.svg",
+      "shape": "standard",
+      "label": "Win",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "AltLeft",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 2.5,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/AltLeft.svg",
+      "shape": "standard",
+      "label": "Alt",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "Space",
+      "row": 1,
+      "w": 6.25,
+      "h": 1,
+      "x": 3.75,
+      "y": 5.25,
+      "section": "base",
+      "color": "pink",
+      "art": null,
+      "shape": "space",
+      "label": "",
+      "ink": [],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "Convex_6.25u"
+    },
+    {
+      "id": "AltRight",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 10.0,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/AltRight.svg",
+      "shape": "standard",
+      "label": "Alt",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "MetaRight",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 11.25,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/MetaRight.svg",
+      "shape": "standard",
+      "label": "Win",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "Fn",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 12.5,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/Fn.svg",
+      "shape": "standard",
+      "label": "Fn",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "ControlRight",
+      "row": 1,
+      "w": 1.25,
+      "h": 1,
+      "x": 13.75,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ControlRight.svg",
+      "shape": "standard",
+      "label": "Control",
+      "ink": [
+        "#93E8DB"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1.25u"
+    },
+    {
+      "id": "ArrowLeft",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 15.25,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ArrowLeft.svg",
+      "shape": "standard",
+      "label": "←",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "ArrowDown",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 16.25,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ArrowDown.svg",
+      "shape": "standard",
+      "label": "↓",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "ArrowRight",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 17.25,
+      "y": 5.25,
+      "section": "base",
+      "color": "black",
+      "art": "art/ArrowRight.svg",
+      "shape": "standard",
+      "label": "→",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    },
+    {
+      "id": "Numpad0",
+      "row": 1,
+      "w": 2,
+      "h": 1,
+      "x": 18.5,
+      "y": 5.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/Numpad0.svg",
+      "shape": "standard",
+      "label": "0 Ins",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_2u"
+    },
+    {
+      "id": "NumpadDecimal",
+      "row": 1,
+      "w": 1,
+      "h": 1,
+      "x": 20.5,
+      "y": 5.25,
+      "section": "pad",
+      "color": "graphite",
+      "art": "art/NumpadDecimal.svg",
+      "shape": "standard",
+      "label": ". Del",
+      "ink": [
+        "#E3DCE3"
+      ],
+      "finish": "moulded ABS",
+      "source": "Neo 07",
+      "profile": "Cherry R4",
+      "sourceModel": "R4_1u"
+    }
+  ]
+}

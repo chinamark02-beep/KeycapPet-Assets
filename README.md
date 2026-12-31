@@ -8,9 +8,13 @@
 
 参考图、品牌、键帽图样和第三方模型的权利归各自权利人。请查阅对应目录的来源和许可说明。程序的 GPL 许可只适用于程序代码，使用第三方素材前请核实相应授权。
 
+### DYAD 与 Neo 试装
+
+[DYAD 80 Cyan × GMK Vaporwave](keyboards/DYAD80/) 提供透明背景、五机位和七档按键行程。[浏览 18 套独立键帽](keycaps/DYAD-Neo.md)，包括装机选键、兼容键、印花和材质。
+
 ### 键帽材质 · 第二版
 
-[材质核验索引](keycaps/material-audit.json)记录 35 个键帽目录下 40 份独立 GLB 的文件指纹和实际引用的表面贴图。13 套原配的取键和重建方式见[原配材质](keycaps/stock_finish.md)。从键帽目录的 `3d/model/` 选择新版源资产。旧装配、以前的验收记录、桌宠按压帧和安装包保留原状。
+[材质核验索引](keycaps/material-audit.json)记录 53 个键帽目录下 58 份独立 GLB 的文件指纹和实际引用的表面贴图。13 套原配的取键和重建方式见[原配材质](keycaps/stock_finish.md)。从键帽目录的 `3d/model/` 选择新版源资产。旧装配、以前的验收记录、桌宠按压帧和安装包保留原状。
 
 常规 18 套按各自 `3d/finish.json` 分配微法线和粗糙度。热升华参考[橡皮管装机](keycaps/Monster-Rubber-Hose/originals/)与[乳酸菌局部](keycaps/TUT-Yakeylt/originals/)。只有配列图的套装采用同类外观拟合。金属漆、磨砂 PC 和 [HX20 灯窗](keycaps/GLOVE-HX20/)沿用独立光学分区。红警备用主题键 NovelAlien、NovelBinGrey、NovelBinRed、NovelCherryEnter 的旧版内嵌字图与当前 SVG 光栅化结果有差异，材质更新保留原 GLB 图案。
 
@@ -39,6 +43,7 @@
 | [EVO80](keyboards/EVO80/) | [owner-mix](keyboards/EVO80/3d/builds/owner-mix/) · 机主原有混搭，含镀金 Esc | [EVO80 机主混搭](keycaps/EVO80-Owner-Mix/) |
 | [NuPhy Kick75](keyboards/Kick75/) | [nsa-stock](keyboards/Kick75/3d/builds/nsa-stock/) · 低轴版 | [Kick75 nSA](keycaps/Kick75-nSA/) |
 | [NUT65 CU · 阳极红](keyboards/NUT65-CU/3d/g2/) | [owner-cherry](keyboards/NUT65-CU/3d/builds/owner-cherry/) · [ancore-light](keyboards/NUT65-CU/3d/builds/ancore-light/) | [U’re 夏日](keycaps/NUT65-CU-Owner-Set/) · [安可拉的灯](keycaps/Ancore-Light/) |
+| [DYAD 80 · Cyan](keyboards/DYAD80/) | [cyan-vaporwave](keyboards/DYAD80/3d/builds/cyan-vaporwave/) | [GMK Vaporwave W2 平假名](keycaps/GMK-Vaporwave-W2-Hiragana/) |
 | [QK100 Mk2](keyboards/QK100MK2/3d/perspective/README.md) | [三种原配、草莓粉及亮银试搭](keyboards/QK100MK2/assemblies.json) · 100 键、五个三维机位、整键琥珀、幻彩、涟漪和按键点阵 | [草莓粉](keycaps/QK100MK2-Pink/) · [海蓝](keycaps/QK100MK2-Blue/) · [亮银](keycaps/QK100MK2-Silver/) · [安可拉的灯](keycaps/Ancore-Light/) · [怪物超新星](keycaps/Monster-Supernova/) · [土酱天际线](keycaps/TUT-Skyline/) · [怪物橡皮管](keycaps/Monster-Rubber-Hose/) |
 | [QK60 HE 超淡粉](keyboards/QK60HE/MEASUREMENTS.md) | [stock-frost](keyboards/QK60HE/3d/builds/stock-frost/) · 61 键、五个三维机位、整键琥珀、常驻幻彩和按键涟漪 | [QK60 HE 原配磨砂 PC](keycaps/QK60HE-Frost/) |
 
