@@ -1,16 +1,28 @@
-# Neo108 雾霾蓝 × FBB 几何 GEOMET 200
+# Neo108 · RAW 阳极银 × FBB 几何 GEOMET 200
 
-[![左前斜视](3d/preview/chat/left.jpg)](3d/preview/left.png)
+![左前斜视](3d/preview/left.png)
 
-[九视角离线图库](3d/preview/index.html) · [Blender 工程](3d/model/Neo108-Storm-Blue-Geomet200.blend) · [逐键装配表](3d/model/keys.json) · [参考与复现](MEASUREMENTS.md)
+[桌宠 ZIP](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/download/keycappet/neo108-raw-silver-geometry.zip) · [Blender 工程](3d/model/Silver.blend) · [套件预览](3d/preview/kit.jpg) · [逐键装配表](3d/model/keys.json) · [独立键帽](../../keycaps/FBB-Geometry/)
 
-这套独立试装采用雾霾蓝阳极铝外壳和 [FBB 几何](../../keycaps/FBB-Geometry/) 热升华 PBT 键帽。蓝色山形 Esc 与 GEOMET 200 回车相呼应。数字区上方从左到右装配 K0、花瓣、红色徽记、FBB 标志。45 颗键帽带前侧印字。
+在 KeycapPet 搭配库点刷新，搜索 Neo，选择下载并使用。透明背景，输出 1680 × 720。另有[俯视](3d/preview/top.png)、[打字](3d/preview/typing.png)、[前斜](3d/preview/front.png)和[后斜](3d/preview/rear.png)。后斜从底部观察，壳体完全挡住的按键无需绘制。
 
-| 整机 | 局部 |
-| --- | --- |
-| [俯视](3d/preview/top.png) | [数字区](3d/preview/pad.png) |
-| [右前斜视](3d/preview/right.png) | [前侧印字与纹理](3d/preview/legend.png) |
-| [低机位](3d/preview/low.png) | [银色装饰件](3d/preview/badge.png) |
-| [后侧](3d/preview/rear.png) | [配重底面](3d/preview/bottom.png) |
+## 装配
 
-在本机打开图库可切换机位、按原尺寸放大，移动时请保留整个 `3d/preview/`。当前仅供外观展示，未制作桌宠运行时图集或安装包。
+标准 ANSI 104 键加数字区上方的四颗个性键。保留几何的蓝色 Esc 和回车、象形键与前印，详见[结构与尺寸](MEASUREMENTS.md)。上方四键从左到右对应 F13 到 F16，均有行程图。客户端 1.17.0 的物理键盘输入只识别其中的 F13。
+
+[装配清单](assemblies.json)中的 [layout](3d/builds/raw-silver-geometry/layout.json) 使用逐键表的 runtime 标识。底排 Fn 位响应系统菜单键 ContextMenu，硬件层 Fn 本身可能没有系统输入。每键七档行程，支持明暗、颜色和透明度效果，背光关闭。保留 [Cherry CAD 许可](licenses/Cherry-CAD-MIT.txt)。
+
+## 重建桌宠图集
+
+使用 Blender 4.5.9、Python 3.12、NumPy、Pillow 和 Windows .NET Framework 4 的 64 位 C# 编译器。从当前键盘目录运行，保留素材仓库内共用的 [KeyDepth.cs](../QK60HE/3d/studio/KeyDepth.cs)。输出到新的临时目录。修改模型或机位后重新生成所有中间图。
+
+```powershell
+$cache = Join-Path $env:TEMP ([guid]::NewGuid().ToString())
+$passes = Join-Path $cache 'Silver'
+blender --factory-startup -b 3d/model/Silver.blend --python-exit-code 5 -P 3d/model/capture.py -- $passes plates
+python -B 3d/model/bake.py depth $cache
+blender --factory-startup -b 3d/model/Silver.blend --python-exit-code 5 -P 3d/model/capture.py -- $passes caps
+python -B 3d/model/bake.py bake $cache "$cache/builds"
+```
+
+默认使用 CPU。兼容的 NVIDIA 设备可以在两条 Blender 命令末尾加上 `--cycles-device OPTIX`。取景采用[左前斜机位参数](3d/model/left-view.json)。与 [baked](3d/builds/raw-silver-geometry/baked/) 对照时，关注遮挡、透明边缘和每档行程，降噪结果会随设备略有差异。

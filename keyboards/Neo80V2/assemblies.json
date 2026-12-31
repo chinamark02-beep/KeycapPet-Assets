@@ -1,0 +1,37 @@
+{
+  "assemblies": [
+    {
+      "id": "neo80v2-raw-purple-illusion",
+      "name": "Neo80 V2 · RAW 阳极紫 × JTK 幻境",
+      "menu": {
+        "model": "Neo80 V2",
+        "color": "RAW 阳极紫",
+        "keycaps": "JTK 幻境"
+      },
+      "combination": "raw-purple-illusion",
+      "keycaps": "JTK-Illusion",
+      "keyCount": 87,
+      "layout": "3d/builds/raw-purple-illusion/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

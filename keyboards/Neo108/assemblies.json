@@ -1,0 +1,37 @@
+{
+  "assemblies": [
+    {
+      "id": "neo108-raw-silver-geometry",
+      "name": "Neo108 · RAW 阳极银 × FBB 几何 GEOMET 200",
+      "menu": {
+        "model": "Neo108",
+        "color": "RAW 阳极银",
+        "keycaps": "FBB 几何 GEOMET 200"
+      },
+      "combination": "raw-silver-geometry",
+      "keycaps": "FBB-Geometry",
+      "keyCount": 108,
+      "layout": "3d/builds/raw-silver-geometry/layout.json",
+      "capabilities": {
+        "modes": [
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    }
+  ]
+}

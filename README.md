@@ -8,7 +8,12 @@
 
 参考图、品牌、键帽图样和第三方模型的权利归各自权利人。请查阅对应目录的来源和许可说明。程序的 GPL 许可只适用于程序代码，使用第三方素材前请核实相应授权。
 
-### DYAD 与 Neo 试装
+### Neo 与 DYAD 桌宠
+
+在搭配库刷新后搜索 Neo，可查看以下两套透明背景桌宠。每套均有俯视、打字、前斜、左前斜和后斜视图。
+
+- [Neo108 · RAW 阳极银 × FBB 几何 GEOMET 200](keyboards/Neo108/) · [下载 108 键桌宠](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/download/keycappet/neo108-raw-silver-geometry.zip)
+- [Neo80 V2 · RAW 阳极紫 × JTK 幻境](keyboards/Neo80V2/) · [下载 87 键桌宠](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/download/keycappet/neo80v2-raw-purple-illusion.zip)
 
 [DYAD 80 Cyan × GMK Vaporwave](keyboards/DYAD80/) 提供透明背景、五机位和七档按键行程。[浏览 18 套独立键帽](keycaps/DYAD-Neo.md)，包括装机选键、兼容键、印花和材质。
 
@@ -27,10 +32,6 @@
 
 ### 独立试装
 
-[Neo80 V2 · 键帽材质对照工程](keyboards/Neo80V2/) 保存 RAW 银与雾霾蓝两份内嵌贴图的试装工程。
-
-[Neo108 · 雾霾蓝 × FBB 几何 GEOMET 200](keyboards/Neo108/) 按 ANSI 108 键装配，含 [九视角图库](keyboards/Neo108/3d/preview/index.html)、Blender 工程、逐键表和复现脚本。仅供外观预览。
-
 [Matrix SOLO 60 · 阳极红 × 安可拉的灯](keyboards/Matrix-SOLO-60/) 按标有 SOLO63 的定位板装配，含九视角成片、Blender 工程和 GLB。仅供外观预览，未加入桌宠安装包。
 
 ### 当前资产
@@ -43,6 +44,8 @@
 | [EVO80](keyboards/EVO80/) | [owner-mix](keyboards/EVO80/3d/builds/owner-mix/) · 机主原有混搭，含镀金 Esc | [EVO80 机主混搭](keycaps/EVO80-Owner-Mix/) |
 | [NuPhy Kick75](keyboards/Kick75/) | [nsa-stock](keyboards/Kick75/3d/builds/nsa-stock/) · 低轴版 | [Kick75 nSA](keycaps/Kick75-nSA/) |
 | [NUT65 CU · 阳极红](keyboards/NUT65-CU/3d/g2/) | [owner-cherry](keyboards/NUT65-CU/3d/builds/owner-cherry/) · [ancore-light](keyboards/NUT65-CU/3d/builds/ancore-light/) | [U’re 夏日](keycaps/NUT65-CU-Owner-Set/) · [安可拉的灯](keycaps/Ancore-Light/) |
+| [Neo108 · RAW 阳极银](keyboards/Neo108/) | [raw-silver-geometry](keyboards/Neo108/3d/builds/raw-silver-geometry/) | [FBB 几何 GEOMET 200](keycaps/FBB-Geometry/) |
+| [Neo80 V2 · RAW 阳极紫](keyboards/Neo80V2/) | [raw-purple-illusion](keyboards/Neo80V2/3d/builds/raw-purple-illusion/) | [JTK 幻境](keycaps/JTK-Illusion/) |
 | [DYAD 80 · Cyan](keyboards/DYAD80/) | [cyan-vaporwave](keyboards/DYAD80/3d/builds/cyan-vaporwave/) | [GMK Vaporwave W2 平假名](keycaps/GMK-Vaporwave-W2-Hiragana/) |
 | [QK100 Mk2](keyboards/QK100MK2/3d/perspective/README.md) | [三种原配、草莓粉及亮银试搭](keyboards/QK100MK2/assemblies.json) · 100 键、五个三维机位、整键琥珀、幻彩、涟漪和按键点阵 | [草莓粉](keycaps/QK100MK2-Pink/) · [海蓝](keycaps/QK100MK2-Blue/) · [亮银](keycaps/QK100MK2-Silver/) · [安可拉的灯](keycaps/Ancore-Light/) · [怪物超新星](keycaps/Monster-Supernova/) · [土酱天际线](keycaps/TUT-Skyline/) · [怪物橡皮管](keycaps/Monster-Rubber-Hose/) |
 | [QK60 HE 超淡粉](keyboards/QK60HE/MEASUREMENTS.md) | [stock-frost](keyboards/QK60HE/3d/builds/stock-frost/) · 61 键、五个三维机位、整键琥珀、常驻幻彩和按键涟漪 | [QK60 HE 原配磨砂 PC](keycaps/QK60HE-Frost/) |

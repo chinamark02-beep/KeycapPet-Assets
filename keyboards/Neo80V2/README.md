@@ -1,12 +1,28 @@
-# Neo80 V2 · 材质对照工程
+# Neo80 V2 · RAW 阳极紫 × JTK 幻境
 
-这两份 Blender 4.5.9 工程保留上次整机试装的外壳、键帽、印花、布光和机位。仅供外观对照，未加入桌宠菜单。RAW 银沿用上一次的材质作为对照基线，刀路、沟槽及小锭的截面为实拍拟合。
+![左前斜视](3d/preview/left.png)
 
-| 工程 | 试装场景 |
-| --- | --- |
-| [RAW 银 M2](3d/model/Neo80V2-Silver-M2.blend) | S01 至 S14，包含 14 种 87 键组合 |
-| [雾霾蓝](3d/model/Neo80V2-Storm-Blue.blend) | 共 17 种 87 键组合，另含硬地、法语和飞鸟深蓝点缀 |
+[桌宠 ZIP](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/download/keycappet/neo80v2-raw-purple-illusion.zip) · [Blender 工程](3d/model/Violet.blend) · [套件预览](3d/preview/kit.jpg) · [逐键装配表](3d/model/keys.json) · [独立键帽](../../keycaps/JTK-Illusion/)
 
-在场景选择器中选 S09 查看 FBB 几何。每个试装场景的 `style` 属性记录键帽组合，`geometry` 对应 FBB 几何。切换到名称以 01 开头的相机可查看 Kick75 统一左前机位。图案与表面纹理均内嵌，可直接在本地打开。其余历史场景仅用作比较。
+在 KeycapPet 搭配库点刷新，搜索 Neo，选择下载并使用。透明背景，输出 1680 × 720。另有[俯视](3d/preview/top.png)、[打字](3d/preview/typing.png)、[前斜](3d/preview/front.png)和[后斜](3d/preview/rear.png)。后斜从底部观察，壳体完全挡住的按键无需绘制。
 
-[键帽几何许可](3d/model/Cherry-CAD-MIT.txt) · [FBB 几何套件](../../keycaps/FBB-Geometry/)
+## 装配
+
+按官方 RAW 阳极紫与 JTK 幻境的配色示例，将 108 键示例中的主区重排到 Neo80 V2 的 87 键位置。保留浅紫 Esc、主回车、空格和方向键。阶梯 Caps Lock 的轴座向左偏移 0.25 U。外壳保留弧形刀纹、折面槽和金属小锭，材质与细节依照片拟合。
+
+[装配清单](assemblies.json)中的 [layout](3d/builds/raw-purple-illusion/layout.json) 使用逐键表的 runtime 标识。底排 Fn 位响应系统菜单键 ContextMenu，硬件层 Fn 本身可能没有系统输入。每键七档行程，支持明暗、颜色和透明度效果，背光关闭。保留 [Cherry CAD 许可](licenses/Cherry-CAD-MIT.txt)。
+
+## 重建桌宠图集
+
+使用 Blender 4.5.9、Python 3.12、NumPy、Pillow 和 Windows .NET Framework 4 的 64 位 C# 编译器。从当前键盘目录运行，保留素材仓库内共用的 [KeyDepth.cs](../QK60HE/3d/studio/KeyDepth.cs)。输出到新的临时目录。修改模型或机位后重新生成所有中间图。
+
+```powershell
+$cache = Join-Path $env:TEMP ([guid]::NewGuid().ToString())
+$passes = Join-Path $cache 'Violet'
+blender --factory-startup -b 3d/model/Violet.blend --python-exit-code 5 -P 3d/model/capture.py -- $passes plates
+python -B 3d/model/bake.py depth $cache
+blender --factory-startup -b 3d/model/Violet.blend --python-exit-code 5 -P 3d/model/capture.py -- $passes caps
+python -B 3d/model/bake.py bake $cache "$cache/builds"
+```
+
+默认使用 CPU。兼容的 NVIDIA 设备可以在两条 Blender 命令末尾加上 `--cycles-device OPTIX`。取景采用[左前斜机位参数](3d/model/left-view.json)。与 [baked](3d/builds/raw-purple-illusion/baked/) 对照时，关注遮挡、透明边缘和每档行程，降噪结果会随设备略有差异。
