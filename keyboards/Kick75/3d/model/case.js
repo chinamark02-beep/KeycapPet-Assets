@@ -36,7 +36,7 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   // loses parallax and turns a clear rim into a pale opaque-looking stripe.
   const clearPC = (name,rough,thickness) => new THREE.MeshPhysicalMaterial({name,
     color:0xffffff,metalness:0,roughness:rough,ior:1.585,specularIntensity:1,
-    transmission:.986,thickness,attenuationDistance:85,attenuationColor:0xe4ece8,
+    transmission:.986,thickness,attenuationDistance:85,attenuationColor:0xe6eef0,
     transparent:true,opacity:1,depthWrite:false});
   const upper=clearPC('Clear PC · upper skin',.143,1.58);
   const walls=clearPC('Clear PC · rolled outer rail',.112,2.18);
@@ -58,27 +58,27 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
     };
     material.customProgramCacheKey=()=>'kick-shell-inner-scattering-'+scatter;
   }
-  const seam = mat('PC case joint',0x929793,.59);
-  const stiffener = mat('Internal moulded struts',0xc4c9c7,.56);
-  const carrier = mat('Pale PC perimeter carrier',0xe2e5df,.63);
-  const metal = mat('Recessed fasteners',0x535a55,.56,{metalness:.46});
-  const screwSteel=mat('Nickel fastener heads',0xcac8bf,.34,{metalness:.76});
-  const driveShadow=mat('Recess in fastener heads',0x74766d,.56,{metalness:.34});
-  const pcPlate = mat('Grey switch well',0x848b88,.70);
-  const base = mat('Light grey moulded PC',0xe2e2de,.61);
+  const seam = mat('PC case joint',0x879092,.59);
+  const stiffener = mat('Internal moulded struts',0xc5cbcd,.56);
+  const carrier = mat('Pale PC perimeter carrier',0xe6eaeb,.63);
+  const metal = mat('Recessed fasteners',0x50565b,.56,{metalness:.46});
+  const screwSteel=mat('Nickel fastener heads',0xcacecf,.34,{metalness:.76});
+  const driveShadow=mat('Recess in fastener heads',0x676d70,.56,{metalness:.34});
+  const pcPlate = mat('Grey switch well',0x71777a,.70);
+  const base = mat('Light grey moulded PC',0xdcdde0,.61);
   const cover = mat('Satin grey magnetic cover',0xd3d5d1,.59);
   const pocket = mat('Recesses in lower housing',0xa4aaa9,.66);
-  const tread = mat('Blue silicone feet',0x2053b6,.82);
-  const redStrip = mat('Rear silicone strip',0xd93a37,.76);
+  const tread = mat('Blue silicone feet',0x2364d0,.82);
+  const redStrip = mat('Rear silicone strip',0xea4033,.76);
   const cornerInsert = new THREE.MeshPhysicalMaterial({name:'Green moulded corner insert',
-    color:0x2cbb31,metalness:0,roughness:.29,ior:1.52,clearcoat:.15,clearcoatRoughness:.23});
+    color:0x29b839,metalness:0,roughness:.29,ior:1.52,clearcoat:.15,clearcoatRoughness:.23});
   const dialRed = new THREE.MeshPhysicalMaterial({name:'Translucent red moulded dial',
-    color:0xff6356,roughness:.215,metalness:0,ior:1.56,transmission:.32,thickness:5.8,
-    attenuationColor:0xe83823,attenuationDistance:6.6});
+    color:0xf12c26,roughness:.245,metalness:0,ior:1.56,transmission:.185,thickness:5.8,
+    attenuationColor:0xd31009,attenuationDistance:3.4});
   const dialSeat = mat('Garnet dial cup',0x8a202c,.50);
   const brightAlloy = mat('Control surround',0x969f9b,.38,{metalness:.5});
-  const indicator = mat('Rose diffuser',0xff627a,.38,{emissive:0xc71b3d,emissiveIntensity:.39});
-  const satin = mat('Indicator plaque',0xc2c6bc,.51,{metalness:.28});
+  const indicator = mat('Unlit opal diffuser',0xe8edf0,.39);
+  const satin = mat('Indicator plaque',0xd5d9db,.51,{metalness:.28});
   const yellow=mat('Golden yellow rear slide controls',0xf4b813,.42);
 
   // A Shape lives in x,-z. Extrusion in +Z becomes height after rotation.
@@ -255,13 +255,42 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   const wrapMesh=new THREE.Mesh(wrapGeo,redStrip);
   wrapMesh.name='Rear silicone insert wrapped onto the housing';wrapMesh.castShadow=wrapMesh.receiveShadow=true;
   group.add(wrapMesh);
-  const grooveRed=mat('Fine grooves in silicone',0xba3935,.78);
+  const grooveRed=mat('Fine grooves in silicone',0x9f241f,.78);
+  const sill=bottom(rearZ);
+  // The oblique close-up shows a central recessed grip and five flutes
+  // on each side. Match the 3MF lands at ±36 and ±39 mm.
+  rearFace('Return in silicone grip',0,sill+8.16,72.3,3.54,.72,.08,rearZ-.59,grooveRed);
+  rearFace('Silicone grip floor',0,sill+8.35,71.7,3.10,.54,.06,rearZ-.7,redStrip);
   for(const side of [-1,1]) for(let i=0;i<5;i++)
-    rearFace('Silicone grip flute',side*(39+i*3.25),bottom(rearZ)+7.78,.44,2.65,.21,.10,rearZ-.58,grooveRed);
+    rearFace('Silicone grip flute',side*(39.15+i*3.25),sill+8.27,.47,3.17,.21,.10,rearZ-.58,grooveRed);
+  // Linear strokes below the two yellow controls. The labels face the rear.
+  const legends=mat('Rear switch legends',0x777d84,.62);
+  const selectorLetters={
+    W:'0012253240',I:'2025',N:'05004540',M:'0500224045',A:'05103045 1434',
+    C:'40000545',O:'4000054540',F:'050040 0232',R:'0500404202 2245',
+    E:'40000545 0232',D:'05003041443505',L:'000545',S:'400002424505','/':'0540'
+  };
+  function printLine(x,value) {
+    const ink=[],step=.145;
+    for(const [i,ch] of [...value].entries())for(const path of (selectorLetters[ch]||'').split(' ')){
+      for(let j=2;j<path.length;j+=2){
+        const X=(value.length*3-i*6)*step;
+        const start=X-path[j-2]*step,t=-path[j-1]*step;
+        const dx=path[j-2]*step-path[j]*step,dy=path[j-1]*step-path[j+1]*step;
+        const scale=.048/Math.max(.01,Math.hypot(dx,dy)),a=-dy*scale,b=dx*scale;
+        const p=new THREE.Shape();p.moveTo(start+a,t+b);p.lineTo(start-a,t-b);
+        p.lineTo(start+dx-a,t+dy-b);p.lineTo(start+dx+a,t+dy+b);p.closePath();ink.push(p);
+      }
+    }
+    const chars=solid('Rear selector print '+value,ink,0,.025,legends,0);
+    chars.rotation.x=-Math.PI/2;
+    chars.position.set(x,rearControlY-3.12,rearZ-.03);
+  }
+  printLine(124.5,'WIN/MAC');printLine(107.8,'OFF/WIRED/WIRELESS');
 
   // The folded magnetic cover has a small satin-grey inset panel on the
   // left short edge. Its surface and fine relief are visible in the oblique photo.
-  const plaque=mat('Short-side grey nameplate',0xb4b5b2,.56);
+  const plaque=mat('Short-side grey nameplate',0xb3b6b9,.56);
   const plateHeight=7.55,plateY=seamAt(-2)-1.67;
   const tag=solid('Short-side nameplate',rectangle(0,0,37.0,plateHeight,1.06),0,.37,plaque,.18);
   // Local x follows the depth of the keyboard; local z becomes height.
@@ -291,7 +320,7 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   }
   // The polished rail reveals a recessed joint with a narrow light return
   // on either side. Account for the lost indirect light behind both lips.
-  const innerShadow=mat('Indirectly shaded cavity behind clear rail',0xa2aaa6,.58);
+  const innerShadow=mat('Indirectly shaded cavity behind clear rail',0x859197,.58);
   innerShadow.onBeforeCompile=shader=>{
     shader.vertexShader='varying float kickShortReturn;\n'+shader.vertexShader.replace(
       '#include <begin_vertex>','#include <begin_vertex>\nkickShortReturn=smoothstep(146.,161.,abs(position.x));');
@@ -304,8 +333,8 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   innerReturn('Upper return above the hollow perimeter',3.12,4.06,5.44,1.06,carrier,.22);
   // The long edge sees air rather than the close-fitting milky supports used at
   // the short ends. Four screw towers interrupt this recessed contact line.
-  const cavity=mat('Shadowed PC return inside long optical slot',0xa0a7a2,.63);
-  const slotLip=mat('Polished return at inner channel mouth',0xe8eae5,.32);
+  const cavity=mat('Shadowed PC return inside long optical slot',0x7f8c90,.63);
+  const slotLip=mat('Polished return at inner channel mouth',0xf4f6f7,.32);
   function channelRail(sign,xStart,length,section,material,name){
     const outline=new THREE.Shape();
     section.forEach(([inset,drop],i)=>{
@@ -333,7 +362,7 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   }
   // The short edges have a close pale backing visible through the rolled PC.
   // Leave air at the ends and around the centre panel's fastening points.
-  const paleEnd=new THREE.MeshPhysicalMaterial({name:'Lightly scattering PC at end support',color:0xf0f1eb,
+  const paleEnd=new THREE.MeshPhysicalMaterial({name:'Lightly scattering PC at end support',color:0xf1f4f5,
     roughness:.47,metalness:0,ior:1.585,transmission:.08,thickness:.9});
   for(const sign of [-1,1]) for(const [z,len] of [[-38.6,24.8],[-.9,40.8],[38.9,23.3]]) {
     const backing=solid('Tapered internal backing at short edge',rectangle(sign*(w/2-3.44),z,1.4,len,.65),
@@ -351,8 +380,13 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
     const from=THREE.MathUtils.degToRad(start+4), to=THREE.MathUtils.degToRad(start+86);
     const insert=new THREE.Shape();
     insert.absarc(x,-z,corner-.56,from,to,false);
-    insert.absarc(x,-z,corner-1.62,to,from,true); insert.closePath();
-    solid('Green PC corner insert',insert,q=>seamAt(q)-.18,2.25,cornerInsert,.26);
+    insert.absarc(x,-z,corner-1.96,to,from,true); insert.closePath();
+    // The visible green lip is narrower than the full 3.9 mm corner insert.
+    const returnLip=new THREE.Shape();
+    returnLip.absarc(x,-z,corner-1.65,from,to,false);
+    returnLip.absarc(x,-z,corner-2.54,to,from,true);returnLip.closePath();
+    solid('Green return inside clear corner',returnLip,q=>seamAt(q)+1.87,1.46,cornerInsert,.20);
+    solid('Green PC corner insert',insert,q=>seamAt(q)-.16,2.42,cornerInsert,.21);
   }
 
   const joint=rectangle(0,0,w-.85,d-.85,corner);
@@ -366,14 +400,36 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   const actualPlate=new THREE.Mesh(faceted,pcPlate);
   actualPlate.name='Registered 1.5 mm NuPhy switch plate';actualPlate.castShadow=true;actualPlate.receiveShadow=true;
   group.add(actualPlate);
-  const foam=mat('Shadowed under-plate layer',0x575d5a,.83);
+  const foam=mat('Shadowed under-plate layer',0x464b51,.83);
   solid('Damped cavity below the plate',rectangle(0,-.9,310.5,118.6,7.7),-7.8,.9,foam,.21);
-  const sockets=[],shoulders=[];
+  // Keep the mechanism below the pressed roof. Distinct guide, slider and
+  // stabilizer wells are visible on the uncapped kit, never printed on its plate.
+  const sockets=[],shoulders=[],guides=[],posts=[],stabs=[],sliders=[];
+  const guide=mat('Smoked switch guide',0x666f75,.47);
+  const actuator=mat('Ivory switch slider',0xf1f3f4,.42);
+  const post=mat('Stabilizer bearing',0x464e54,.54);
   for(const k of layout.keys) {
     const x=toX(k.x+k.w/2),z=toZ(k.y+k.h/2);
     sockets.push(rectangle(x,z,13.52,13.48,.78));
-    shoulders.push(rectangle(x,z,13.08,12.54,1.15));
+    const frame=rectangle(x,z,13.08,12.54,1.15);
+    frame.holes.push(hole(x,z,7.2,5.6,1.35));
+    shoulders.push(frame);guides.push(rectangle(x,z,6.80,5.25,1.15));
+    // The centre cruciform head and two long-key bearings are a visual fit.
+    const offset=k.w===450?50:k.w>=144?11.9:0;
+    for(const xx of offset?[x-offset,x,x+offset]:[x]) {
+      if(xx!==x)stabs.push(rectangle(xx,z,5.85,9.1,.59));
+      posts.push(rectangle(xx,z,4.35,4.35,.8));
+      const stem=new THREE.Shape();
+      for(const [i,[a,b]] of [[-.55,-1.95],[.55,-1.95],[.55,-.55],[1.95,-.55],[1.95,.55],[.55,.55],
+        [.55,1.95],[-.55,1.95],[-.55,.55],[-1.95,.55],[-1.95,-.55],[-.55,-.55]].entries())
+        if(i===0)stem.moveTo(xx+a,-z+b);else stem.lineTo(xx+a,-z+b);
+      stem.closePath();sliders.push(stem);
+    }
   }
+  solid('Guide inside each switch',guides,-3.08,1.68,guide,.09);
+  solid('Long-key stabilizer sleeves',stabs,-5.6,4.12,post,.14);
+  solid('Slider shoulders',posts,-1.58,.83,pcPlate,.10);
+  solid('Low-profile cross tips',sliders,-.75,1.32,actuator,.07);
   solid('Switch bases in plate cutouts',sockets,-5.63,2.50,pcPlate,.18);
   solid('Shoulders under the low-profile key skirts',shoulders,-3.14,1.93,stiffener,.20);
 
@@ -480,26 +536,32 @@ export function makeCase(THREE, layout = {keys:KEY_SPECS, anchors:landmarks}) {
   }
   const dialFloor=roof(knobZ)-.65;
   cylinder('Inset control surround',knobX,knobZ,knobR,roof(knobZ)-2.15,1.95,brightAlloy);
-  cylinder('Round red dial base',knobX,knobZ,9.48,dialFloor,1.55,dialRed);
-  cylinder('Shadow under the rotating sculpt',knobX,knobZ,7.94,dialFloor+1.47,.24,dialSeat);
-  // Rounded four-armed sculpt taken from the existing measured vector contour.
+  // Low-profile knob (NuPhy low-dim and appearance2). Local mm.
+  // Disc OD 18.97, seated stack 9.20. Four diagonal lobes, R2.25,
+  // joined by concave tangent blends. The optional outer cylinder is absent.
+  cylinder('Round red dial base',knobX,knobZ,9.484,dialFloor,1.52,dialRed);
+  cylinder('Recessed rotating joint',knobX,knobZ,8.95,dialFloor-.22,.24,dialSeat);
   const cross=new THREE.Shape();
-  const unit=knobR/40*.91;
-  const move=(x,z)=>cross.moveTo(x*unit,-z*unit);
-  const curve=(x1,z1,x2,z2,x3,z3)=>cross.bezierCurveTo(x1*unit,-z1*unit,x2*unit,-z2*unit,x3*unit,-z3*unit);
-  move(-9,-27); curve(-8,-34,-1,-37,5,-35); curve(11,-33,11,-27,12,-21);
-  curve(13,-16,16,-13,22,-12); curve(29,-11,35,-9,36,-3);
-  curve(37,4,32,8,24,9); curve(14,10,12,11,10,19); curve(9,27,8,32,2,35);
-  curve(-5,37,-10,32,-11,25); curve(-12,15,-13,12,-21,10); curve(-29,9,-35,6,-35,0);
-  curve(-36,-6,-31,-10,-23,-11); curve(-13,-13,-11,-13,-10,-19); curve(-10,-22,-9.6,-24.5,-9,-27); cross.closePath();
-  const control=solid('Rounded red four-arm control',cross,dialFloor+1.70,6.86,dialRed,.58);
-  control.position.x=knobX;control.position.z=knobZ;control.rotation.y=-Math.PI/30;
+  cross.moveTo(0,3.94);
+  for(let i=0;i<4;i++) {
+    const c=Math.cos(-i*Math.PI/2),s=Math.sin(-i*Math.PI/2);
+    const point=(x,z)=>[c*x-s*z,s*x+c*z];
+    const curve=(a,b,d,e,f,g)=>cross.bezierCurveTo(...point(a,b),...point(d,e),...point(f,g));
+    curve(.83,3.94,1.45,4.36,2.01,4.92);
+    cross.lineTo(...point(3.14,6.05));
+    curve(4.94,7.85,7.85,4.94,6.05,3.14);
+    cross.lineTo(...point(4.92,2.01));
+    curve(4.36,1.45,3.94,.83,3.94,0);
+  }
+  cross.closePath();
+  const control=solid('Rounded red X control',cross,dialFloor+1.52,7.38,dialRed,.30);
+  control.position.x=knobX;control.position.z=knobZ;
   solid('Status light diffuser',rectangle(toX(led.cx),toZ(led.cy),3.55,14.50,1.76),z=>roof(z)-.20,.42,indicator,.10);
-  solid('Status plate',rectangle(toX(badge.x+badge.w/2),toZ(badge.y+badge.h/2),badge.w*pitch,badge.h*pitch,.91),z=>roof(z)-.25,.53,satin,.10);
-  const decor=['11001','00101','10011','00000','10011','10101','01001','10110','10001','11000'];
+  solid('Status plate',rectangle(toX(badge.x+badge.w/2),toZ(badge.y+badge.h/2),badge.w*pitch,badge.h*pitch,1.12),z=>roof(z)-.25,.62,satin,.19);
+  const decor=['11111','00001','00010','00100','00100','00000','11111','10000','11111','00001','11111'];
   const dots=[];
   decor.forEach((line,y)=>[...line].forEach((bit,x)=>{ if(bit==='1') dots.push(rectangle(toX(badge.x+8+x*4.4),toZ(badge.y+11+y*5),1.13,1.20,.04)); }));
-  solid('Pixel markings on indicator plaque',dots,z=>roof(z)+.39,.016,metal,0);
+  solid('Pixel markings on indicator plaque',dots,z=>roof(z)+.578,.016,metal,0);
   group.userData.type='case';
   return group;
 }

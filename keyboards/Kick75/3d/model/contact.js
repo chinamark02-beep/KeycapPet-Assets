@@ -71,7 +71,7 @@ export function prepareKickContacts(T, renderer, assembly, byCode) {
       if(nearDeck==0. || kcPosition.y>7. || n.y<-.35) return 1.;
       float blocked=0.;
       ${directions}
-      return 1.-nearDeck*min(.65,blocked*.14);
+      return 1.-nearDeck*min(.80,blocked*.177);
     }
   `;
   const done=new Set();
@@ -93,7 +93,7 @@ export function prepareKickContacts(T, renderer, assembly, byCode) {
           vec3 kcN=mat3(kcToBoard)*inverseTransformDirection(normal,viewMatrix);
           float kcV=kcVisibility(kcN);
           reflectedLight.indirectDiffuse*=kcV;
-          reflectedLight.indirectSpecular*=mix(1.,kcV,.18);
+          reflectedLight.indirectSpecular*=mix(1.,kcV,.36);
         `);
       };
       m.customProgramCacheKey=()=>priorKey+'-kick-wells-v1';

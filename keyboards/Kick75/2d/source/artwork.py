@@ -45,24 +45,30 @@ def squircle(x, y, w, h, radius):
 def materials():
     v=(0,0,0,1); h=(0,0,1,0); diag=(0,0,1,.85)
     gs=[
-        gradient('pc-skin',diag,[(0,'#929c87',.54),(.14,'#cbc8b2',.51),(.45,'#b2b09e',.49),
-                                 (.77,'#c2bfaa',.52),(1,'#8b9782',.52)]),
-        gradient('pc-depth',v,[(0,'#5d655c',.56),(.06,'#91988d',.30),(.39,'#ced0ba',.18),
-                               (.76,'#929888',.31),(.90,'#878d7e',.52),(1,'#4b5148',.60)]),
-        gradient('pc-lip',v,[(0,'#fffbe7',.56),(.13,'#c3cab7',.27),(.6,'#798077',.35),(1,'#525d55',.72)]),
-        gradient('pc-edge-tint',v,[(0,'#4c7666',0),(.24,'#4c7666',.57),(.65,'#4c7666',.35),(1,'#4c7666',0)]),
-        gradient('rib',v,[(0,'#5c665d',.35),(.14,'#d9dfcc',.5),(.41,'#d0d2bf',.63),
-                          (.75,'#cdd0ba',.37),(1,'#6e756b',.48)]),
-        gradient('dish',h,[(0,'#fffff2',.11),(.18,'#fffbea',.04),(.47,'#716c5b',.045),
-                           (.75,'#d5d6be',.025),(1,'#faf9e8',.12)]),
-        gradient('dish-depth',v,[(0,'#ffffff',.13),(.12,'#f7f4dc',.03),(.70,'#807b68',.026),(1,'#ece7cf',.10)]),
-        gradient('red-dial',diag,[(0,'#e33839',1),(.25,'#d32b32',1),(.72,'#c7262e',1),(1,'#bd2028',1)]),
-        gradient('red-socket',diag,[(0,'#a31d23',1),(.24,'#cd2d32',1),(.67,'#a31922',1),(1,'#6d1017',1)]),
-        gradient('red-dial-wall',diag,[(0,'#cb262c',1),(.38,'#b31a21',1),(.72,'#98131e',1),(1,'#79121b',1)]),
-        gradient('crown-rim',diag,[(0,'#fffef3',.37),(.46,'#faf5e3',.22),(.7,'#d7d7c7',.12),(1,'#d2d0ba',.05)]),
-        gradient('badge',h,[(0,'#a4a59b',1),(.2,'#cccfc2',1),(.75,'#bec2b6',1),(1,'#8d9289',1)])]
-    sides={'back':('#e1ddc9',.28),'left':('#666859',.24),
-           'right':('#3d433d',.31),'front':('#252921',.42)}
+        # Keep the green corner inserts separate from the clear PC and its supports.
+        gradient('pc-skin',diag,[(0,'#c8cdcc',.54),(.14,'#f4f6f5',.51),(.45,'#e5e8e9',.49),
+                                 (.77,'#f0f2f3',.52),(1,'#c0c6c5',.52)]),
+        gradient('pc-depth',v,[(0,'#909693',.56),(.06,'#c4c9c8',.30),(.39,'#e2e5e6',.18),
+                               (.76,'#cbcfd0',.31),(.90,'#b5babc',.52),(1,'#838889',.60)]),
+        gradient('pc-lip',v,[(0,'#ffffff',.56),(.13,'#e9eeef',.27),(.6,'#a4abab',.35),(1,'#6e7777',.72)]),
+        gradient('pc-edge-tint',v,[(0,'#37ab42',0),(.24,'#37ab42',.84),(.65,'#37ab42',.58),(1,'#37ab42',0)]),
+        gradient('rib',v,[(0,'#777e80',.35),(.14,'#f5f7f7',.5),(.41,'#f8fafa',.63),
+                          (.75,'#e1e4e4',.37),(1,'#828a8b',.48)]),
+        gradient('dish',h,[(0,'#ffffff',.11),(.18,'#ffffff',.04),(.47,'#727579',.045),
+                           (.75,'#d8dadd',.025),(1,'#ffffff',.12)]),
+        gradient('dish-depth',v,[(0,'#ffffff',.13),(.12,'#ffffff',.03),(.70,'#7b7d80',.026),(1,'#f7f9fa',.10)]),
+        # The long space bar is convex, so the strip reflection runs across its crown.
+        gradient('space-crown',v,[(0,'#ffffff',.17),(.18,'#ffffff',.01),(.42,'#ffffff',.02),
+                                  (.68,'#ffffff',.075),(1,'#2c2e30',.09)]),
+        gradient('red-dial',diag,[(0,'#fa6055',1),(.22,'#ef3d35',1),(.56,'#e4312b',1),(1,'#ce261f',1)]),
+        gradient('red-socket',diag,[(0,'#b52424',1),(.24,'#f74a39',1),(.67,'#b51d1d',1),(1,'#720f16',1)]),
+        gradient('red-dial-wall',h,[(0,'#c52a22',1),(.23,'#9d160e',1),(.45,'#6a0a09',1),
+                                    (.73,'#ba1f17',1),(.93,'#f0473c',1),(1,'#b8120d',1)]),
+        gradient('diffuser',h,[(0,'#bfc5c8',.93),(.36,'#f3f5f6',.97),(.68,'#e5e9e9',.98),(1,'#bac0c2',.94)]),
+        gradient('crown-rim',diag,[(0,'#ffffff',.45),(.46,'#ffffff',.25),(.7,'#d7dadd',.12),(1,'#cdd0d3',.05)]),
+        gradient('badge',h,[(0,'#9da2a4',1),(.2,'#d3d7d8',1),(.75,'#bdc1c2',1),(1,'#85898c',1)])]
+    sides={'back':('#f6f7f8',.28),'left':('#62686c',.24),
+           'right':('#404345',.31),'front':('#25282b',.42)}
     for side,(color,opacity) in sides.items():
         gs.append(gradient('wall-'+side,v,[(0,color,opacity),(1,color,opacity)]))
     # Each rounded corner rolls continuously between the adjacent normals.
@@ -73,7 +79,7 @@ def materials():
     flecks=[]
     for _ in range(230):
         x,y=rng.uniform(0,29),rng.uniform(0,29)
-        flecks.append(circle(x,y,rng.uniform(.10,.42),rng.choice(('#fffbe8','#484d44')),
+        flecks.append(circle(x,y,rng.uniform(.10,.42),rng.choice(('#ffffff','#464b4e')),
                              f'opacity="{n(rng.uniform(.07,.24))}"'))
     gs.append('<pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">'+''.join(flecks)+'</pattern>')
     gs.append('<filter id="frost" x="-15%" y="-35%" width="130%" height="170%" '
@@ -130,14 +136,24 @@ def media_symbol(number):
 
 
 def dial(cx,cy,r):
-    # The raised soft-cross badge sits off the circular, two-tone aluminium surround.
-    face='M-9 -27C-8 -34 -1 -37 5 -35C11 -33 11 -27 12 -21C13 -16 16 -13 22 -12C29 -11 35 -9 36 -3C37 4 32 8 24 9L19 10Q11 11 10 19C9 27 8 32 2 35C-5 37 -10 32 -11 25L-12 19Q-13 11 -21 10C-29 9 -35 6 -35 0C-36 -6 -31 -10 -23 -11L-18 -12Q-11 -13 -10 -19Z'
-    return (f'<g transform="translate({n(cx)} {n(cy)}) scale({n(r/40)})">'
-            +circle(0,1,40,'#404643','opacity=".70"')+circle(0,0,38.8,'#9da59d')
-            +circle(-.6,-.5,37.4,'#70191e')+circle(-1,-1,35.8,'url(#red-socket)')
-            +path(face,'#600911','transform="translate(-3.4 3.4) rotate(6) scale(.97)" opacity=".85" filter="url(#frost)"')
-            +''.join(path(face,'url(#red-dial-wall)',f'transform="translate({n(4-i)} {n(-4+i*.83)}) rotate(6) scale(.94)"') for i in range(7,-1,-1))
-            +path(face,'url(#red-dial)','transform="translate(4 -4) rotate(6) scale(.94)"')
+    # Millimetre contour at the upper shoulder of originals/engineering/knob.3mf
+    # (z = 10.503). Use the diagonal orientation in the low-profile plan.
+    face=('M1.884 -5.025L3.026 -6.166A2.221 2.221 0 0 1 6.166 -3.026'
+          'L5.025 -1.884A2.664 2.664 0 0 0 5.025 1.884'
+          'L6.166 3.026A2.221 2.221 0 0 1 3.026 6.166'
+          'L1.884 5.025A2.664 2.664 0 0 0 -1.884 5.025'
+          'L-3.026 6.166A2.221 2.221 0 0 1 -6.166 3.026'
+          'L-5.025 1.884A2.664 2.664 0 0 0 -5.025 -1.884'
+          'L-6.166 -3.026A2.221 2.221 0 0 1 -3.026 -6.166'
+          'L-1.884 -5.025A2.664 2.664 0 0 0 1.884 -5.025Z')
+    return (f'<g transform="translate({n(cx)} {n(cy)})">'
+            +circle(0,1,r,'#404347','opacity=".70"')+circle(0,0,r-1.3,'#c6cbcc')
+            +f'<g transform="scale({n(72/19.05)})">'
+            +circle(0,0,9.483,'#841814')+circle(0,-.23,9.15,'url(#red-socket)')
+            +path(face,'#630c06','transform="translate(-.45 .72)" opacity=".88" filter="url(#frost)"')
+            +''.join(path(face,'url(#red-dial-wall)',f'transform="translate({n(i*.10)} {n(-i*.13)})"') for i in range(8))
+            +path(face,'url(#red-dial)','transform="translate(.8 -1.04)" stroke="url(#crown-rim)" stroke-width=".35"')
+            +'</g>'
             +'</g>')
 
 
@@ -167,62 +183,62 @@ def case_art(design, glyphs):
     ribs=[]
     for y,dh in [(19,14),(H-39,16)]:
         bottom=y>H/2
-        ribs.append(rect(39,y-5,W-80,dh+11,13,'#43463a','opacity=".88"' if bottom else 'opacity=".53"'))
-        ribs.append(rect(47,y-3,W-95,dh+6,11,'#858777','opacity=".76"' if bottom else 'opacity=".66"'))
+        ribs.append(rect(39,y-5,W-80,dh+11,13,'#596064','opacity=".88"' if bottom else 'opacity=".53"'))
+        ribs.append(rect(47,y-3,W-95,dh+6,11,'#b5bbbc','opacity=".76"' if bottom else 'opacity=".66"'))
         for x,end in [(113,355),(500,748),(888,1137)]:
-            ribs.append(rect(x-3,y-2,end-x+6,dh+5,dh*.60,'#575f52','opacity=".63"'))
+            ribs.append(rect(x-3,y-2,end-x+6,dh+5,dh*.60,'#6d7478','opacity=".63"'))
             ribs.append(rect(x,y,end-x,dh,dh*.5,'url(#rib)'))
-            ribs.append(rect(x+4,y+1.5,end-x-8,1.7,.85,'#e1e2ca','opacity=".55"'))
+            ribs.append(rect(x+4,y+1.5,end-x-8,1.7,.85,'#ffffff','opacity=".55"'))
         for x in (58,436,818,1192):
             cy=y+dh*.6
-            ribs.append(circle(x,cy,11.0,'#c1c1a9','opacity=".78"'))
-            ribs.append(circle(x,cy+.5,8.0,'#56594b','opacity=".85"'))
-            ribs.append(circle(x+1.0,cy+.7,5.3,'#929880','opacity=".73"'))
-            ribs.append(path(f'M{n(x-1.7)} {n(cy-1.3)}l3.2 2.7','none','stroke="#626e60" stroke-opacity=".57" stroke-width="1.15"'))
+            ribs.append(circle(x,cy,11.0,'#d3d7d9','opacity=".78"'))
+            ribs.append(circle(x,cy+.5,8.0,'#474d51','opacity=".85"'))
+            ribs.append(circle(x+1.0,cy+.7,5.3,'#9b9fa1','opacity=".73"'))
+            ribs.append(path(f'M{n(x-1.7)} {n(cy-1.3)}l3.2 2.7','none','stroke="#464b4f" stroke-opacity=".57" stroke-width="1.15"'))
     ribs.append(rect(13,94,10,276,4.5,'url(#pc-lip)','opacity=".78"'))
     ribs.append(rect(W-30,98,10,243,4.4,'url(#pc-lip)','opacity=".82"'))
     for x in (27, W-40):
-        ribs.append(path(f'M{n(x)} 126V334Q{n(x)} 350 {n(x+4)} 359','none','stroke="#c6cbb9" stroke-width="2.4" stroke-opacity=".52"'))
+        ribs.append(path(f'M{n(x)} 126V334Q{n(x)} 350 {n(x+4)} 359','none','stroke="#e8ebec" stroke-width="2.4" stroke-opacity=".52"'))
     shell+='<g filter="url(#frost)">'+''.join(ribs)+'</g>'
     shell+=path(outer,'url(#pc-skin)')
     shell+=path(outer,'url(#grain)','opacity=".52"')
     # The PC fascia has a rolled depression around the separate switch banks.
     for x,y,w,h in grouped:
-        shell+=rect(x-1.2,y-1.2,w+2.4,h+2.4,3.7,'none','stroke="#5f5e54" stroke-width="3.4" stroke-opacity=".43"')
-        shell+=rect(x-2.9,y-2.9,w+5.8,h+5.8,4.7,'none','stroke="#e8e4d4" stroke-width="1.15" stroke-opacity=".42"')
-    shell+=path(inner,'none','stroke="#e4e7d4" stroke-width="1.7" stroke-opacity=".47"')
-    shell+=path(outer,'none','stroke="#718477" stroke-width="4.4" stroke-opacity=".65"')
-    shell+=path(squircle(8.6,4.8,W-20,H-14,59),'none','stroke="#e6e8dc" stroke-width="1.1" stroke-opacity=".66"')
-    shell+=path(f'M43 {H-23}Q27 {H-26} 21 {H-47} M57 {H-14}H{W-65}','none','stroke="#545a4b" stroke-opacity=".60" stroke-width="2.6"')
+        shell+=rect(x-1.2,y-1.2,w+2.4,h+2.4,3.7,'none','stroke="#656a6d" stroke-width="3.4" stroke-opacity=".43"')
+        shell+=rect(x-2.9,y-2.9,w+5.8,h+5.8,4.7,'none','stroke="#ffffff" stroke-width="1.15" stroke-opacity=".42"')
+    shell+=path(inner,'none','stroke="#ffffff" stroke-width="1.7" stroke-opacity=".47"')
+    shell+=path(outer,'none','stroke="#8c9596" stroke-width="4.4" stroke-opacity=".65"')
+    shell+=path(squircle(8.6,4.8,W-20,H-14,59),'none','stroke="#ffffff" stroke-width="1.1" stroke-opacity=".66"')
+    shell+=path(f'M43 {H-23}Q27 {H-26} 21 {H-47} M57 {H-14}H{W-65}','none','stroke="#697073" stroke-opacity=".60" stroke-width="2.6"')
     shell+=path(f'M20 {H-46}Q28 {H-17} 59 {H-17}H{W-66}Q{W-33} {H-17} {W-23} {H-46}',
-                'none','stroke="#55574a" stroke-opacity=".58" stroke-width="3.8"')
-    shell+=path(f'M8 103V68Q8 11 61 5 M{W-105} 4Q{W-19} -2 {W-11} 63',
-                'none','stroke="url(#pc-edge-tint)" stroke-width="5" stroke-linecap="round"')
+                'none','stroke="#646a6c" stroke-opacity=".58" stroke-width="3.8"')
+    insert=f'M9 63C9 24 28 5 67 5 M{W-70} 5C{W-31} 5 {W-12} 24 {W-12} 63'
+    for side in ('', f' transform="translate(0 {H-4}) scale(1 -1)"'):
+        shell+=path(insert,'none','stroke="url(#pc-edge-tint)" stroke-width="4" stroke-linecap="round"'+side)
     art='<g mask="url(#pc-cut)" clip-path="url(#pc-outline)">'+shell+'</g>'
     # Narrow printed vertical legends on the left rail.
     def slug(txt,x,y,w,h,solid):
-        bg=rect(0,0,w,h,h/2,'#c5c4ab' if solid else 'none',
-                'opacity=".81"' if solid else 'stroke="#dbdcc5" stroke-width=".9" stroke-opacity=".80"')
+        bg=rect(0,0,w,h,h/2,'#e4e8eb' if solid else '#70777a',
+                'opacity=".81"' if solid else 'fill-opacity=".45" stroke="#fdfefe" stroke-width=".9" stroke-opacity=".80"')
         return (f'<g transform="translate({n(x)} {n(y)}) rotate(-90)">'+bg+
-                text_outline(glyphs,txt,w/2,h*.72,h*.70,w-5,1.5,True,'#63665b' if solid else '#e2e0cc')+'</g>')
+                text_outline(glyphs,txt,w/2,h*.72,h*.70,w-5,1.5,True,'#53575b' if solid else '#ffffff')+'</g>')
     art+=slug('KICK75',24,462,37,11,True)+slug('LOW PROFILE',24,422,68,11,False)
-    # Recess beside the arrow cluster, with the side marker and a lit pink diffuser.
+    # Recess beside the arrow cluster with the status light off.
     badge=design['anchors']['badge']
     bx,by,bw,bh=(badge[s] for s in ('x','y','w','h'))
     led=design['anchors']['led']
     lx,ly=led['cx'],led['cy']
-    subtle=text_outline(glyphs,'LOW',1132,by+28,7.6,45,4,False,'#666b61')+text_outline(glyphs,'PROFILE',1132,by+42,7.6,57,4,False,'#666b61')
+    subtle=text_outline(glyphs,'LOW',1132,by+28,7.6,45,4,False,'#656a6d')+text_outline(glyphs,'PROFILE',1132,by+42,7.6,57,4,False,'#656a6d')
     art+='<g filter="url(#frost)" opacity=".30">'+subtle+'</g>'
-    art+=rect(lx-11,ly-32,23,62,11,'#eb6978','opacity=".48" filter="url(#frost)"')
-    art+=rect(lx-8,ly-29,16,56,7.6,'#f5657c','opacity=".94"')
-    art+=rect(lx-4.4,ly-27,10,52,4.5,'#ff315a')+rect(lx-2.4,ly-25,4,48,2,'#ff4967')
-    art+=rect(bx,by+2,bw+1,bh,4,'#575c53','opacity=".72"')
+    art+=rect(lx-8,ly-29,16,58,8,'#808a8d','opacity=".38" filter="url(#frost)"')
+    art+=rect(lx-6.7,ly-27.4,13.4,54.8,6.7,'url(#diffuser)')
+    art+=rect(bx,by+2,bw+1,bh,4,'#55595a','opacity=".72"')
     art+=rect(bx,by,bw,bh,3.8,'url(#badge)')
     pixels=['11001','00101','10011','00000','10011','10101','01001','10110','10001','11000']
     for yi,row in enumerate(pixels):
         for xi,bit in enumerate(row):
-            if bit=='1':art+=rect(bx+6+xi*4.4,by+9+yi*5,bw*.123,4.9,.28,'#575d55')
+            if bit=='1':art+=rect(bx+6+xi*4.4,by+9+yi*5,bw*.123,4.9,.28,'#51575a')
     knob=design['anchors']['knob']
     art+=dial(knob['cx'],knob['cy'],knob['radius'])
-    dark=''.join(rect(x-1,y-.7,w+2,h+1.4,3.2,'#363c39') for x,y,w,h in grouped)
+    dark=''.join(rect(x-1,y-.7,w+2,h+1.4,3.2,'#34393c') for x,y,w,h in grouped)
     return definitions+f'<g id="kick-case">{art}</g><g id="kick-clear">{use("kick-case")}</g><g id="kick-dark">{dark}{use("kick-case")}</g>'

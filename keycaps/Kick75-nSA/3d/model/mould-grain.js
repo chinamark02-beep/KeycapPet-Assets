@@ -26,7 +26,7 @@ function blurWrapped(field,sigma) {
 export function createKickGrain(T){
   const height=new Float32Array(SIZE*SIZE);
   let seed=0x95e8cd1;
-  for(const [sigma,amplitude] of [[.72,1],[1.5,1.9],[3,.95]]){
+  for(const [sigma,amplitude] of [[.61,1],[1.32,1.37],[2.64,.82]]){
     const noise=new Float32Array(height.length);
     for(let i=0;i<noise.length;i++){
       seed=(Math.imul(seed,1664525)+1013904223)>>>0;
@@ -43,7 +43,7 @@ export function createKickGrain(T){
     dy[i]=(height[((y+1)%SIZE)*SIZE+x]-height[((y+SIZE-1)%SIZE)*SIZE+x])/2;
     total+=dx[i]*dx[i]+dy[i]*dy[i];
   }
-  const scale=.089/Math.sqrt(total/height.length),pixels=new Uint8Array(height.length*4);
+  const scale=.104/Math.sqrt(total/height.length),pixels=new Uint8Array(height.length*4);
   for(let i=0;i<height.length;i++){
     const nx=-dx[i]*scale,ny=-dy[i]*scale,len=Math.hypot(nx,ny,1);
     pixels[i*4]=Math.round(127.5*(1+nx/len));

@@ -7,9 +7,9 @@ const HOMING_KEYS = new Set(["KeyF","KeyJ","ArrowUp"]);
 // The vector atlas stores the owner's layout and inks sampled under room
 // light. Keep its paths, and fit pigment reflectance under the Kick75 studio.
 const pigments={
-  '#d7d5c7':'#e8e8e8', '#929084':'#c1c8c5', '#319457':'#66bc60',
-  '#1d5092':'#4078d9', '#d3a34e':'#fec700', '#727669':'#97999a',
-  '#f0efe2':'#f7f7f7', '#f2f2df':'#f7f7f7', '#676354':'#888982',
+  '#d7d5c7':'#e7e7e8', '#929084':'#bfc7c6', '#319457':'#55ba4d',
+  '#1d5092':'#4078d9', '#d3a34e':'#fec700', '#727669':'#797f85',
+  '#f0efe2':'#f7f7f7', '#f2f2df':'#f7f7f7', '#676354':'#74797c',
 };
 const studioAtlas=ATLAS_SVG.replace(/#[0-9a-f]{6}/gi,s=>pigments[s.toLowerCase()]||s);
 
@@ -66,7 +66,7 @@ export function buildCaps(THREE,assembly) {
   const caps = KEY_SPECS.map(key => {
     const p = profileForKickKey(key);
     const material = new THREE.MeshPhysicalMaterial({color:pigments[key.color]||key.color,
-      roughness:.55,metalness:0,ior:1.49,specularIntensity:.75});
+      roughness:.495,metalness:0,ior:1.49,specularIntensity:.78});
     material.name = key.code + " PBT";
     const geometry = createNsaGeometry(THREE,p);
     remapAtlas(geometry,key.tile);

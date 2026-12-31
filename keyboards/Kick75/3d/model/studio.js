@@ -50,13 +50,13 @@ export function createKickStudio(T,renderer,scene,size) {
   RectAreaLightUniformsLib.init();
   const right=new T.RectAreaLight(0xfafcfe,1.7,245,48);
   right.position.set(112,95,-170);right.lookAt(0,0,-23);scene.add(right);
-  const bounce=new T.RectAreaLight(0xffffff,2.5,590,150);
+  const bounce=new T.RectAreaLight(0xffffff,1.76,590,150);
   bounce.position.set(-35,24,380);bounce.lookAt(0,0,0);scene.add(bounce);
   // A distant strip grazes the shallow dish and the long convex space bar.
   // Its distance keeps the two ends of the grey modifier row similarly lit.
-  const strip=new T.RectAreaLight(0xffffff,4.5,650,80);
+  const strip=new T.RectAreaLight(0xffffff,5.2,650,68);
   strip.position.set(570,460,-295);strip.lookAt(-38,0,43);scene.add(strip);
-  const endCard=new T.RectAreaLight(0xffffff,1.15,108,152);
+  const endCard=new T.RectAreaLight(0xffffff,1.42,108,152);
   endCard.position.set(-275,39,5);endCard.lookAt(-104,0,3);scene.add(endCard);
   const bottom=new T.RectAreaLight(0xffffff,3.35,225,142);
   bottom.position.set(-66,-136,89);bottom.lookAt(0,0,0);scene.add(bottom);
@@ -66,9 +66,9 @@ export function createKickStudio(T,renderer,scene,size) {
     active=id;
     const rear=id==='rear';
     scene.environmentRotation.y=rear?.46:id==='left'?-.13:.12;
-    scene.environmentIntensity=rear?.84:.86;
-    const pos=rear?[-185,185,-204]:[-175,325,-148];
-    key.position.fromArray(pos);key.intensity=rear?1.25:1.59;
+    scene.environmentIntensity=rear?.84:.75;
+    const pos=rear?[-185,185,-204]:[-185,326,-151];
+    key.position.fromArray(pos);key.intensity=rear?1.25:1.80;
     bottom.visible=rear;renderer.shadowMap.needsUpdate=true;
     return true;
   };

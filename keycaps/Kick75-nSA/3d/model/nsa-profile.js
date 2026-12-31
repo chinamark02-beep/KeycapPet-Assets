@@ -5,8 +5,8 @@ const PX = NSA_PITCH / 72;
 export const NSA_FIT = Object.freeze({
   // NuPhy's nSA profile plate marks both HI and LO 5.5 mm.
   height: 5.5,
-  dish: 0.32,
-  spaceRise: 0.42,
+  dish: 0.38,
+  spaceRise: 0.48,
   baseCorner: 1.35,
   rearOffset: 0,
   crownAngle: 0,
@@ -126,8 +126,8 @@ export function createNsaGeometry(THREE, p) {
   // The NuPhy comparison render also shows a short low lip and a long,
   // nearly straight taper, meeting the broad face through a narrow highlight.
   const stations = [[0.10,0], [0.026,0.013], [0,0.032], [0,0.091],
-    [0.024,0.122], [0.438,0.52], [0.82,0.888], [0.90,0.962],
-    [0.944,0.987], [0.97,0.997], [1,1]];
+    [0.024,0.122], [0.438,0.52], [0.79,0.882], [0.866,0.951],
+    [0.926,0.985], [0.966,0.996], [1,1]];
   let first, prev;
   for (const [t,h] of stations) {
     const w = p.baseWidth+(p.width-p.baseWidth)*t;

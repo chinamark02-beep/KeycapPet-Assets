@@ -14,13 +14,13 @@ from keyboard_assets import vector_package_info
 FRAMES = 7
 MODES = ('tone', 'color', 'opacity')
 PIGMENTS = {
-    # Idle resin, compressed resin, pad-print ink. The right rail and bottom
-    # row in the photograph sit in noticeably different ambient light.
-    'chalk': ('#d7d5c7', '#aaab9e', '#727669'),
-    'stone': ('#929084', '#62655c', '#f0efe2'),
-    'green': ('#319457', '#246b43', '#f2f2df'),
-    'blue': ('#1d5092', '#183863', '#eff1ed'),
-    'yellow': ('#d3a34e', '#a17b42', '#676354'),
+    # Idle, pressed and legend colours. Match the low-profile product photo
+    # after adding the highlights below. Keep room lighting out of the resin.
+    'chalk': ('#ededed', '#a4a8ad', '#777b80'),
+    'stone': ('#bac2c0', '#717b7b', '#ffffff'),
+    'green': ('#60be58', '#388439', '#ffffff'),
+    'blue': ('#3b76dc', '#204894', '#ffffff'),
+    'yellow': ('#fac300', '#c49106', '#65686a'),
 }
 
 
@@ -31,8 +31,6 @@ def blend(a, b, t):
 
 def appearance(key, frame, mode):
     base, pressed, ink = PIGMENTS[key['cap']]
-    if key['cap'] == 'stone':
-        base = blend(base, '#5f6359', [0, .02, .13, .22, .27, .32][key['row']])
     t = 1-(1-frame/(FRAMES-1))**1.35
     if mode == 'tone':
         return blend(base, pressed, t), ink, 1
@@ -55,9 +53,9 @@ def legend(key, glyphs):
     code, label = key['code'], key['legend']
     w, h, _ = face_dimensions(key)
     if code in ('KeyF', 'KeyJ', 'ArrowUp'):
-        dark = '#454840' if code == 'ArrowUp' else '#969b8b'
+        dark = '#717978' if code == 'ArrowUp' else '#a2a6ac'
         bar = rect(w/2-7.5, h-14, 15, 2.4, 1.2, dark, 'opacity=".65"')
-        bar += rect(w/2-6.9, h-13.6, 13.8, 1.05, .5, '#f0efdb', 'opacity=".64"')
+        bar += rect(w/2-6.9, h-13.6, 13.8, 1.05, .5, '#ffffff', 'opacity=".64"')
     else:
         bar = ''
     if code.startswith('Arrow'):
@@ -116,11 +114,12 @@ def key_shape(key, board_width, frame):
         polygon = 'M'+'L'.join(f'{n(i)} {n(j)}' for i,j in points)+'Z'
         lighting.append(path(polygon, 'url(#wall-'+side+')'))
     layers = [definitions,
-              rect(l+.1, rear+2, r-l+.4, toe-rear-.35, 4.8, '#1e211d', 'opacity=".46"'),
+              rect(l+.1, rear+2, r-l+.4, toe-rear-.35, 4.8, '#1e2125', 'opacity=".46"'),
               path(foot, 'inherit'),
               f'<g clip-path="url(#{foot_id})"><g filter="url(#frost)">{"".join(lighting)}</g></g>',
               use(face_id)]
-    for finish in ('dish', 'dish-depth', 'grain'):
+    finishes = ('space-crown', 'grain') if key['code'] == 'Space' else ('dish', 'dish-depth', 'grain')
+    for finish in finishes:
         opacity = ' opacity=".36"' if finish == 'grain' else ''
         layers.append(f'<g fill="url(#{finish})"{opacity}>{use(face_id)}</g>')
     # Shallow moulded rim catches a little light, chiefly on the rear and
