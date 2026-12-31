@@ -8,7 +8,7 @@
 
 ## 装配
 
-标准 ANSI 104 键加数字区上方的四颗个性键。保留几何的蓝色 Esc 和回车、象形键与前印，详见[结构与尺寸](MEASUREMENTS.md)。上方四键从左到右对应 F13 到 F16，均有行程图。客户端 1.17.0 的物理键盘输入只识别其中的 F13。
+标准 ANSI 104 键加数字区上方的四颗个性键。保留几何的蓝色 Esc 和回车、象形键与前印，详见[结构与尺寸](MEASUREMENTS.md)。[客户端 1.17.1](https://github.com/chinamark02-beep/KeycapPet-Public/releases/tag/v1.17.1) 起支持上方全部四键，从左到右对应 F13、F14、F15、F16。请将这四个位置设置为相应的功能键。已下载的桌宠无需重新下载。
 
 [装配清单](assemblies.json)中的 [layout](3d/builds/raw-silver-geometry/layout.json) 使用逐键表的 runtime 标识。底排 Fn 位响应系统菜单键 ContextMenu，硬件层 Fn 本身可能没有系统输入。每键七档行程，支持明暗、颜色和透明度效果，背光关闭。保留 [Cherry CAD 许可](licenses/Cherry-CAD-MIT.txt)。
 
