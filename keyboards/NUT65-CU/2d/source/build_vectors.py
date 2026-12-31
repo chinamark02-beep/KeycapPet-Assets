@@ -25,9 +25,7 @@ TRAVEL = 3.6*SCALE*math.sin(CAM)
 CHERRY_DEPTH = (9.2, 6.85, 5.95, 6.75, 6.75)
 CHERRY_TILT = (0, 2.5, 5, 11.5, 11.5)
 COLORS = {
-    'porcelain': '#f1f0e7', 'mist': '#c9dde1', 'berry': '#d5465b',
-    'rose': '#df5266', 'wine': '#bd354b', 'navy': '#778aa5',
-    'deepnavy':'#687e9c'
+    'porcelain': '#f6f5f2', 'mist': '#d3e3f2', 'berry': '#d94056',
 }
 RIGHT = ['Insert','Delete','PageUp','PageDown']
 SVGURL='http://www.w3.org/2000/svg'
@@ -41,7 +39,6 @@ ACTIVE_INK = '#652735'
 IDLE_ALPHA = .55
 TONE_COLORS = {
     'mist': '#7893a3', 'porcelain': '#a29d90', 'berry': '#902b43',
-    'rose': '#9e3049', 'wine': '#82283e', 'navy': '#4d607d', 'deepnavy': '#435774'
 }
 TONE_SHELL = .53
 FEEDBACK_MODES = ('tone', 'color', 'opacity')
@@ -148,13 +145,10 @@ def frame_art():
 
 def color_of(code,row):
     if code=='Space': return 'split'
-    if code=='Escape': return 'rose'
-    if code in ('Enter','Fn'): return 'berry'
-    if code in ('PageUp','Unidentified'): return 'wine'
-    if code in ('ScrollLock','PageDown'): return 'navy'
-    if code=='ArrowRight': return 'deepnavy'
-    if code in ('Backspace','ShiftLeft','ShiftRight','ArrowLeft','ArrowDown','ArrowUp','Tab','ControlLeft','MetaLeft','AltLeft','AltRight'):
+    if code in ('Escape','Insert','PageDown','Enter','Fn'): return 'berry'
+    if code in ('Backspace','ShiftLeft','ShiftRight','ArrowLeft','ArrowDown','ArrowUp','ArrowRight','Tab','ControlLeft','MetaLeft','AltLeft','AltRight'):
         return 'porcelain'
+    if code=='Delete': return 'mist'
     if row==1: return 'mist' if code=='Backslash' else 'porcelain'
     return 'mist'
 

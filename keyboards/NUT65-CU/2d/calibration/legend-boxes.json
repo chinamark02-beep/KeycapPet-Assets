@@ -209,15 +209,7 @@
       48.0
     ]
   ],
-  "ScrollLock": [
-    [
-      "Scroll",
-      8.5,
-      70.5,
-      90.0,
-      89.5
-    ]
-  ],
+  "Insert": [],
   "Tab": [
     [
       "Tab",
@@ -365,13 +357,13 @@
       93.0
     ]
   ],
-  "PageUp": [
+  "Delete": [
     [
-      "Pg Up",
-      11.0,
-      65.5,
-      87.5,
-      88.0
+      "Delete",
+      7.2,
+      19,
+      75,
+      42.4
     ]
   ],
   "CapsLock": [
@@ -505,15 +497,7 @@
       40.5
     ]
   ],
-  "PageDown": [
-    [
-      "Pg Dn",
-      8.5,
-      66.5,
-      90.0,
-      89.5
-    ]
-  ],
+  "PageUp": [],
   "ShiftLeft": [
     [
       "Shift",
@@ -644,7 +628,7 @@
     ]
   ],
   "ArrowUp": [],
-  "Unidentified": [],
+  "PageDown": [],
   "ControlLeft": [
     [
       "Ctrl",

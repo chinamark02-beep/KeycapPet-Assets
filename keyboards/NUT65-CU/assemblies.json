@@ -3,7 +3,7 @@
     {
       "id": "nut65cu",
       "name": "NUT65 CU",
-      "menu": { "model": "NUT65 CU", "color": "阳极红", "keycaps": "机主装机键帽" },
+      "menu": { "model": "NUT65 CU", "color": "阳极红", "keycaps": "U’re 夏日" },
       "combination": "owner-cherry",
       "keycaps": "NUT65-CU-Owner-Set",
       "keyCount": 67,
@@ -11,6 +11,39 @@
       "capabilities": {
         "modes": [
           "2d",
+          "3d"
+        ],
+        "views": [
+          "top",
+          "typing",
+          "front",
+          "left",
+          "rear"
+        ],
+        "effects": [
+          "tone",
+          "color",
+          "opacity"
+        ],
+        "lighting": [
+          "off"
+        ]
+      }
+    },
+    {
+      "id": "nut65cu-ancore-light",
+      "name": "NUT65 CU · 阳极红 · 安可拉的灯",
+      "menu": {
+        "model": "NUT65 CU",
+        "color": "阳极红",
+        "keycaps": "安可拉的灯"
+      },
+      "combination": "ancore-light",
+      "keycaps": "Ancore-Light",
+      "keyCount": 67,
+      "layout": "3d/builds/ancore-light/layout.json",
+      "capabilities": {
+        "modes": [
           "3d"
         ],
         "views": [

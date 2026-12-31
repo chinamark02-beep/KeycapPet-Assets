@@ -1,0 +1,474 @@
+{
+  "kit": "Ancore-Light",
+  "keys": [
+    {
+      "code": "ArrowRight",
+      "id": "ArrowRight",
+      "row": 1,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "ArrowDown",
+      "id": "ArrowDown",
+      "row": 1,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "ArrowLeft",
+      "id": "ArrowLeft",
+      "row": 1,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "Fn",
+      "id": "NovelArch1p25A",
+      "row": 1,
+      "w": 1.25,
+      "color": "olive"
+    },
+    {
+      "code": "AltRight",
+      "id": "NovelElbow1p25A",
+      "row": 1,
+      "w": 1.25,
+      "color": "wine"
+    },
+    {
+      "code": "Space",
+      "id": "Space",
+      "row": 1,
+      "w": 6.25,
+      "color": "wine"
+    },
+    {
+      "code": "AltLeft",
+      "id": "NovelProfile1p25A",
+      "row": 1,
+      "w": 1.25,
+      "color": "wine"
+    },
+    {
+      "code": "MetaLeft",
+      "id": "MetaLeft",
+      "row": 1,
+      "w": 1.25,
+      "color": "olive"
+    },
+    {
+      "code": "ControlLeft",
+      "id": "ControlLeft",
+      "row": 1,
+      "w": 1.25,
+      "color": "wine"
+    },
+    {
+      "code": "PageDown",
+      "id": "NovelArchOlive",
+      "row": 1,
+      "w": 1,
+      "color": "olive"
+    },
+    {
+      "code": "ArrowUp",
+      "id": "ArrowUp",
+      "row": 1,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "ShiftRight",
+      "id": "Shift1p75",
+      "row": 1,
+      "w": 1.75,
+      "color": "slate"
+    },
+    {
+      "code": "Slash",
+      "id": "Slash",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Period",
+      "id": "Period",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Comma",
+      "id": "Comma",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyM",
+      "id": "KeyM",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyN",
+      "id": "KeyN",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyB",
+      "id": "KeyB",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyV",
+      "id": "KeyV",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyC",
+      "id": "KeyC",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyX",
+      "id": "KeyX",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyZ",
+      "id": "KeyZ",
+      "row": 1,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "ShiftLeft",
+      "id": "ShiftLeft",
+      "row": 1,
+      "w": 2.25,
+      "color": "slate"
+    },
+    {
+      "code": "PageUp",
+      "id": "NovelStairs",
+      "row": 2,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "Enter",
+      "id": "NovelReturn",
+      "row": 2,
+      "w": 2.25,
+      "color": "wine"
+    },
+    {
+      "code": "Quote",
+      "id": "Quote",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Semicolon",
+      "id": "Semicolon",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyL",
+      "id": "KeyL",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyK",
+      "id": "KeyK",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyJ",
+      "id": "KeyJ",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyH",
+      "id": "KeyH",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyG",
+      "id": "KeyG",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyF",
+      "id": "KeyF",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyD",
+      "id": "KeyD",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyS",
+      "id": "KeyS",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyA",
+      "id": "KeyA",
+      "row": 2,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "CapsLock",
+      "id": "CapsLock",
+      "row": 2,
+      "w": 1.75,
+      "color": "olive"
+    },
+    {
+      "code": "Delete",
+      "id": "NovelGlobeReader",
+      "row": 3,
+      "w": 1,
+      "color": "wine"
+    },
+    {
+      "code": "Backslash",
+      "id": "Backslash",
+      "row": 3,
+      "w": 1.5,
+      "color": "wine"
+    },
+    {
+      "code": "BracketRight",
+      "id": "BracketRight",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "BracketLeft",
+      "id": "BracketLeft",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyP",
+      "id": "KeyP",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyO",
+      "id": "KeyO",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyI",
+      "id": "KeyI",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyU",
+      "id": "KeyU",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyY",
+      "id": "KeyY",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyT",
+      "id": "KeyT",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyR",
+      "id": "KeyR",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyE",
+      "id": "KeyE",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyW",
+      "id": "KeyW",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "KeyQ",
+      "id": "KeyQ",
+      "row": 3,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Tab",
+      "id": "Tab",
+      "row": 3,
+      "w": 1.5,
+      "color": "wine"
+    },
+    {
+      "code": "Insert",
+      "id": "NovelDome",
+      "row": 4,
+      "w": 1,
+      "color": "slate"
+    },
+    {
+      "code": "Backspace",
+      "id": "NovelDoubleHorn",
+      "row": 4,
+      "w": 2,
+      "color": "olive"
+    },
+    {
+      "code": "Equal",
+      "id": "Equal",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Minus",
+      "id": "Minus",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit0",
+      "id": "Digit0",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit9",
+      "id": "Digit9",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit8",
+      "id": "Digit8",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit7",
+      "id": "Digit7",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit6",
+      "id": "Digit6",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit5",
+      "id": "Digit5",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit4",
+      "id": "Digit4",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit3",
+      "id": "Digit3",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit2",
+      "id": "Digit2",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Digit1",
+      "id": "Digit1",
+      "row": 4,
+      "w": 1,
+      "color": "shell"
+    },
+    {
+      "code": "Escape",
+      "id": "NovelCutout",
+      "row": 4,
+      "w": 1,
+      "color": "wine"
+    }
+  ]
+}

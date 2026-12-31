@@ -4,7 +4,7 @@
 
 请从 [KeycapPet 公开版](https://github.com/chinamark02-beep/KeycapPet-Public/releases/latest) 安装 1.16.2 或更新版本。在托盘菜单打开 **素材库 → 公共素材**，选中需要的键盘，点击 **下载并安装**，再点击 **应用到桌面**。公共素材无需 GitHub 登录。
 
-手动下载请打开 [32 套运行时素材](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/tag/keycappet)，为每套搭配选择对应 ZIP 并直接导入桌宠。仓库源码包与重建实验包用于建模研究，不能作为键盘包导入。
+手动下载请打开 [运行时素材](https://github.com/chinamark02-beep/KeycapPet-Assets/releases/tag/keycappet)，为每套搭配选择对应 ZIP 并直接导入桌宠。仓库源码包与重建实验包用于建模研究，不能作为键盘包导入。
 
 参考图、品牌、键帽图样和第三方模型的权利归各自权利人。请查阅对应目录的来源和许可说明。程序的 GPL 许可只适用于程序代码，使用第三方素材前请核实相应授权。
 
@@ -38,7 +38,7 @@
 | [DP104](keyboards/DP104/assemblies.json) | 三色原配、波波蓝四种换装 | 原配、土酱飞鸟、可尔必思、土酱硬地、土酱天际线 |
 | [EVO80](keyboards/EVO80/) | [owner-mix](keyboards/EVO80/3d/builds/owner-mix/) · 机主原有混搭，含镀金 Esc | [EVO80 机主混搭](keycaps/EVO80-Owner-Mix/) |
 | [NuPhy Kick75](keyboards/Kick75/) | [nsa-stock](keyboards/Kick75/3d/builds/nsa-stock/) · 低轴版 | [Kick75 nSA](keycaps/Kick75-nSA/) |
-| [NUT65 CU](keyboards/NUT65-CU/) | [owner-cherry](keyboards/NUT65-CU/3d/builds/owner-cherry/) · 机主照片中的配列 | [NUT65 CU 随装键帽](keycaps/NUT65-CU-Owner-Set/) |
+| [NUT65 CU · 阳极红](keyboards/NUT65-CU/3d/g2/) | [owner-cherry](keyboards/NUT65-CU/3d/builds/owner-cherry/) · [ancore-light](keyboards/NUT65-CU/3d/builds/ancore-light/) | [U’re 夏日](keycaps/NUT65-CU-Owner-Set/) · [安可拉的灯](keycaps/Ancore-Light/) |
 | [QK100 Mk2](keyboards/QK100MK2/3d/perspective/README.md) | [三种原配、草莓粉及亮银试搭](keyboards/QK100MK2/assemblies.json) · 100 键、五个三维机位、整键琥珀、幻彩、涟漪和按键点阵 | [草莓粉](keycaps/QK100MK2-Pink/) · [海蓝](keycaps/QK100MK2-Blue/) · [亮银](keycaps/QK100MK2-Silver/) · [安可拉的灯](keycaps/Ancore-Light/) · [怪物超新星](keycaps/Monster-Supernova/) · [土酱天际线](keycaps/TUT-Skyline/) · [怪物橡皮管](keycaps/Monster-Rubber-Hose/) |
 | [QK60 HE 超淡粉](keyboards/QK60HE/MEASUREMENTS.md) | [stock-frost](keyboards/QK60HE/3d/builds/stock-frost/) · 61 键、五个三维机位、整键琥珀、常驻幻彩和按键涟漪 | [QK60 HE 原配磨砂 PC](keycaps/QK60HE-Frost/) |
 

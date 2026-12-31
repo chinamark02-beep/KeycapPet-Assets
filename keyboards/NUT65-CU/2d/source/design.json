@@ -184,7 +184,7 @@
     },
     {
       "code": "Insert",
-      "cap": "ScrollLock",
+      "cap": "Insert",
       "x": 1381,
       "y": 27,
       "w": 90,
@@ -379,7 +379,7 @@
     },
     {
       "code": "Delete",
-      "cap": "PageUp",
+      "cap": "Delete",
       "x": 1381,
       "y": 111,
       "w": 90,
@@ -561,7 +561,7 @@
     },
     {
       "code": "PageUp",
-      "cap": "PageDown",
+      "cap": "PageUp",
       "x": 1381,
       "y": 195,
       "w": 90,
@@ -743,7 +743,7 @@
     },
     {
       "code": "PageDown",
-      "cap": "Unidentified",
+      "cap": "PageDown",
       "x": 1381,
       "y": 279,
       "w": 90,
