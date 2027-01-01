@@ -1,0 +1,37 @@
+{
+ "assemblies": [
+  {
+   "id": "matrix-my2k1999-sunflower-godzilla",
+   "name": "Matrix MY-2K 1999 · 葵花黄 × 指尖文创 哥斯拉",
+   "menu": {
+    "model": "Matrix MY-2K 1999",
+    "color": "葵花黄",
+    "keycaps": "指尖文创 哥斯拉"
+   },
+   "combination": "sunflower-godzilla",
+   "keycaps": "ZJWC-Godzilla",
+   "keyCount": 78,
+   "layout": "3d/builds/sunflower-godzilla/layout.json",
+   "capabilities": {
+    "modes": [
+     "3d"
+    ],
+    "views": [
+     "top",
+     "typing",
+     "front",
+     "left",
+     "rear"
+    ],
+    "effects": [
+     "tone",
+     "color",
+     "opacity"
+    ],
+    "lighting": [
+     "off"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1800 @@
+{
+ "kind": "Carnival",
+ "color": {
+  "id": "sunflower-yellow",
+  "name": "葵花黄",
+  "en": "Sunflower Yellow",
+  "finish": "coat",
+  "glitter": false,
+  "index": 23,
+  "source": "https://www.matrixlab.store/products/gb-carnival-tkl-wkl-version",
+  "file": "c23.png",
+  "url": "https://cdn.shopify.com/s/files/1/0349/3347/3412/files/22-_-coatingfloweryellow.png?v=1769415154",
+  "sha256": "063d9f17d04492ae0f768fe5c72125cb90b6e15c2313c98dc38d5a1e364cb61e",
+  "swatches": {
+   "body": [
+    "c1880e",
+    "c58d12",
+    "c48b15",
+    "bf8819"
+   ],
+   "trim": [
+    "292929",
+    "2c2c2c"
+   ],
+   "accent": [
+    "e1bd6c"
+   ]
+  },
+  "body": "bd871f",
+  "trim": "2a2a2a",
+  "accent": "e1bd6c",
+  "reference": "c28a14",
+  "calibration_pass": 4,
+  "original_body": "c38900",
+  "calibration": "Carnival WKL sunflower product image, upper frame",
+  "specularIORLevel": 0.19,
+  "specularTintLinear": [
+   1,
+   0.72,
+   0.08
+  ],
+  "viewTransform": "Khronos PBR Neutral",
+  "exposure": -0.09,
+  "keycapOverrides": {
+   "carbon": "51555b",
+   "milk": "d9d4cb",
+   "ocean": "4093d3",
+   "cinema": "ff6151"
+  }
+ },
+ "kit": "ZJWC-Godzilla",
+ "title": "指尖文创 · 哥斯拉",
+ "keys": [
+  {
+   "code": "Escape",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Escape",
+   "paint": "#ff6151",
+   "swatch": "cinema",
+   "art": "art/Escape.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F1",
+   "x": 38.1,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F1",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F1.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F2",
+   "x": 57.15,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F2",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F2.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F3",
+   "x": 76.2,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F3",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F3.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F4",
+   "x": 95.25,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F4",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F4.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F5",
+   "x": 123.825,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F5",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/F5.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F6",
+   "x": 142.875,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F6",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/F6.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F7",
+   "x": 161.925,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F7",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/F7.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F8",
+   "x": 180.975,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F8",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/F8.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F9",
+   "x": 209.55,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F9",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F9.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F10",
+   "x": 228.6,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F10",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F10.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F11",
+   "x": 247.65,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F11",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F11.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "F12",
+   "x": 266.7,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "F12",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/F12.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "PrintScreen",
+   "x": 292.1,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "PrintScreen",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/PrintScreen.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "ScrollLock",
+   "x": 311.15,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "ScrollLock",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ScrollLock.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Pause",
+   "x": 330.2,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Pause",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Pause.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Backquote",
+   "x": 0.0,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Backquote",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Backquote.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit1",
+   "x": 19.05,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit1",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit1.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit2",
+   "x": 38.1,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit2",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit2.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit3",
+   "x": 57.15,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit3",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit3.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit4",
+   "x": 76.2,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit4",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit4.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit5",
+   "x": 95.25,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit5",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit5.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit6",
+   "x": 114.3,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit6",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit6.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit7",
+   "x": 133.35,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit7",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit7.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit8",
+   "x": 152.4,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit8",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit8.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit9",
+   "x": 171.45,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit9",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit9.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Digit0",
+   "x": 190.5,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Digit0",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Digit0.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Minus",
+   "x": 209.55,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Minus",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Minus.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Equal",
+   "x": 228.6,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Equal",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Equal.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Backspace",
+   "x": 257.175,
+   "y": -24.765,
+   "w": 2.0,
+   "h": 1,
+   "row": 4,
+   "piece": "ScarBackspace",
+   "paint": "#4093d3",
+   "swatch": "ocean",
+   "art": "art/ScarBackspace.svg",
+   "shape": "standard",
+   "originalWidth": 2,
+   "originalRow": 4,
+   "cad": "Smile-R4-2x1-standard"
+  },
+  {
+   "code": "Insert",
+   "x": 292.1,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Insert",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Insert.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Home",
+   "x": 311.15,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "Home",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Home.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "PageUp",
+   "x": 330.2,
+   "y": -24.765,
+   "w": 1.0,
+   "h": 1,
+   "row": 4,
+   "piece": "PageUp",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/PageUp.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 4,
+   "cad": "Smile-R4-1x1-standard"
+  },
+  {
+   "code": "Tab",
+   "x": 4.7625,
+   "y": -43.815,
+   "w": 1.5,
+   "h": 1,
+   "row": 3,
+   "piece": "Tab",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Tab.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 3,
+   "cad": "Smile-R3-1.5x1-standard"
+  },
+  {
+   "code": "KeyQ",
+   "x": 28.575,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyQ",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyQ.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyW",
+   "x": 47.625,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyW",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyW.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyE",
+   "x": 66.675,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyE",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyE.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyR",
+   "x": 85.725,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyR",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyR.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyT",
+   "x": 104.775,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyT",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyT.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyY",
+   "x": 123.825,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyY",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyY.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyU",
+   "x": 142.875,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyU",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyU.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyI",
+   "x": 161.925,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyI",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyI.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyO",
+   "x": 180.975,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyO",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyO.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "KeyP",
+   "x": 200.025,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "KeyP",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyP.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "BracketLeft",
+   "x": 219.075,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "BracketLeft",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/BracketLeft.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "BracketRight",
+   "x": 238.125,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "BracketRight",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/BracketRight.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "Backslash",
+   "x": 261.9375,
+   "y": -43.815,
+   "w": 1.5,
+   "h": 1,
+   "row": 3,
+   "piece": "Backslash",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Backslash.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 3,
+   "cad": "Smile-R3-1.5x1-standard"
+  },
+  {
+   "code": "Delete",
+   "x": 292.1,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "Delete",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Delete.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "End",
+   "x": 311.15,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "End",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/End.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "PageDown",
+   "x": 330.2,
+   "y": -43.815,
+   "w": 1.0,
+   "h": 1,
+   "row": 3,
+   "piece": "PageDown",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/PageDown.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 3,
+   "cad": "Smile-R3-1x1-standard"
+  },
+  {
+   "code": "CapsLock",
+   "x": 7.14375,
+   "y": -62.865,
+   "w": 1.75,
+   "h": 1,
+   "row": 2,
+   "piece": "LockStepped",
+   "paint": "#4093d3",
+   "swatch": "ocean",
+   "art": "art/LockStepped.svg",
+   "shape": "stepped",
+   "originalWidth": 1.75,
+   "originalRow": 2,
+   "cad": "Smile-R2-1.75x1-stepped"
+  },
+  {
+   "code": "KeyA",
+   "x": 33.3375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyA",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyA.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyS",
+   "x": 52.3875,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyS",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyS.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyD",
+   "x": 71.4375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyD",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyD.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyF",
+   "x": 90.4875,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyF",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyF.svg",
+   "shape": "homing",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-homing"
+  },
+  {
+   "code": "KeyG",
+   "x": 109.5375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyG",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyG.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyH",
+   "x": 128.5875,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyH",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyH.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyJ",
+   "x": 147.6375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyJ",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyJ.svg",
+   "shape": "homing",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-homing"
+  },
+  {
+   "code": "KeyK",
+   "x": 166.6875,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyK",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyK.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "KeyL",
+   "x": 185.7375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "KeyL",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyL.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "Semicolon",
+   "x": 204.7875,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "Semicolon",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Semicolon.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "Quote",
+   "x": 223.8375,
+   "y": -62.865,
+   "w": 1.0,
+   "h": 1,
+   "row": 2,
+   "piece": "Quote",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Quote.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 2,
+   "cad": "Smile-R2-1x1-standard"
+  },
+  {
+   "code": "Enter",
+   "x": 254.79375,
+   "y": -62.865,
+   "w": 2.25,
+   "h": 1,
+   "row": 2,
+   "piece": "ZillaEnter",
+   "paint": "#ff6151",
+   "swatch": "cinema",
+   "art": "art/ZillaEnter.svg",
+   "shape": "standard",
+   "originalWidth": 2.25,
+   "originalRow": 2,
+   "cad": "Smile-R2-2.25x1-standard"
+  },
+  {
+   "code": "ShiftLeft",
+   "x": 11.90625,
+   "y": -81.915,
+   "w": 2.25,
+   "h": 1,
+   "row": 1,
+   "piece": "ShiftLeft",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ShiftLeft.svg",
+   "shape": "standard",
+   "originalWidth": 2.25,
+   "originalRow": 1,
+   "cad": "Smile-R1-2.25x1-standard"
+  },
+  {
+   "code": "KeyZ",
+   "x": 42.8625,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyZ",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyZ.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyX",
+   "x": 61.9125,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyX",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyX.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyC",
+   "x": 80.9625,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyC",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyC.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyV",
+   "x": 100.0125,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyV",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyV.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyB",
+   "x": 119.0625,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyB",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyB.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyN",
+   "x": 138.1125,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyN",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyN.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "KeyM",
+   "x": 157.1625,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "KeyM",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/KeyM.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "Comma",
+   "x": 176.2125,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "Comma",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Comma.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "Period",
+   "x": 195.2625,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "Period",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Period.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "Slash",
+   "x": 214.3125,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "Slash",
+   "paint": "#51555b",
+   "swatch": "carbon",
+   "art": "art/Slash.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "ShiftRight",
+   "x": 250.03125,
+   "y": -81.915,
+   "w": 2.75,
+   "h": 1,
+   "row": 1,
+   "piece": "ShiftRight",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ShiftRight.svg",
+   "shape": "standard",
+   "originalWidth": 2.75,
+   "originalRow": 1,
+   "cad": "Smile-R1-2.75x1-standard"
+  },
+  {
+   "code": "ArrowUp",
+   "x": 311.15,
+   "y": -81.915,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "ArrowUp",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ArrowUp.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "ControlLeft",
+   "x": 4.7625,
+   "y": -100.965,
+   "w": 1.5,
+   "h": 1,
+   "row": 1,
+   "piece": "Ctrl150L",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Ctrl150L.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 1,
+   "cad": "Smile-R1-1.5x1-standard"
+  },
+  {
+   "code": "AltLeft",
+   "x": 52.3875,
+   "y": -100.965,
+   "w": 1.5,
+   "h": 1,
+   "row": 1,
+   "piece": "Alt150L",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Alt150L.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 1,
+   "cad": "Smile-R1-1.5x1-standard"
+  },
+  {
+   "code": "Space",
+   "x": 133.35,
+   "y": -100.965,
+   "w": 7.0,
+   "h": 1,
+   "row": 1,
+   "piece": "Cinema700",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Cinema700.svg",
+   "shape": "space",
+   "originalWidth": 7,
+   "originalRow": 1,
+   "cad": "Smile-R1-7x1-space"
+  },
+  {
+   "code": "AltRight",
+   "x": 214.3125,
+   "y": -100.965,
+   "w": 1.5,
+   "h": 1,
+   "row": 1,
+   "piece": "Alt150R",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Alt150R.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 1,
+   "cad": "Smile-R1-1.5x1-standard"
+  },
+  {
+   "code": "ControlRight",
+   "x": 261.9375,
+   "y": -100.965,
+   "w": 1.5,
+   "h": 1,
+   "row": 1,
+   "piece": "Ctrl150R",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/Ctrl150R.svg",
+   "shape": "standard",
+   "originalWidth": 1.5,
+   "originalRow": 1,
+   "cad": "Smile-R1-1.5x1-standard"
+  },
+  {
+   "code": "ArrowLeft",
+   "x": 292.1,
+   "y": -100.965,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "ArrowLeft",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ArrowLeft.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "ArrowDown",
+   "x": 311.15,
+   "y": -100.965,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "ArrowDown",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ArrowDown.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  },
+  {
+   "code": "ArrowRight",
+   "x": 330.2,
+   "y": -100.965,
+   "w": 1.0,
+   "h": 1,
+   "row": 1,
+   "piece": "ArrowRight",
+   "paint": "#d9d4cb",
+   "swatch": "milk",
+   "art": "art/ArrowRight.svg",
+   "shape": "standard",
+   "originalWidth": 1,
+   "originalRow": 1,
+   "cad": "Smile-R1-1x1-standard"
+  }
+ ],
+ "bounds": [
+  [
+   -190.10000610351562,
+   189.89999389648438
+  ],
+  [
+   -71.37228393554688,
+   75.19076538085938
+  ],
+  [
+   -29.853666305541992,
+   15.098580360412598
+  ]
+ ],
+ "objects": 442,
+ "samples": [
+  [
+   0.103594,
+   0.237056
+  ],
+  [
+   0.120398,
+   0.234901
+  ],
+  [
+   0.137105,
+   0.232759
+  ],
+  [
+   0.153716,
+   0.230629
+  ],
+  [
+   0.170231,
+   0.228511
+  ],
+  [
+   0.186651,
+   0.226406
+  ],
+  [
+   0.202976,
+   0.224313
+  ],
+  [
+   0.219209,
+   0.222231
+  ],
+  [
+   0.235349,
+   0.220162
+  ],
+  [
+   0.251397,
+   0.218104
+  ],
+  [
+   0.267355,
+   0.216058
+  ],
+  [
+   0.283222,
+   0.214023
+  ],
+  [
+   0.299,
+   0.212
+  ],
+  [
+   0.314689,
+   0.209988
+  ],
+  [
+   0.33029,
+   0.207988
+  ],
+  [
+   0.345804,
+   0.205999
+  ],
+  [
+   0.361232,
+   0.204021
+  ],
+  [
+   0.376574,
+   0.202053
+  ],
+  [
+   0.391831,
+   0.200097
+  ],
+  [
+   0.407003,
+   0.198152
+  ],
+  [
+   0.422092,
+   0.196217
+  ],
+  [
+   0.437098,
+   0.194293
+  ],
+  [
+   0.452022,
+   0.192379
+  ],
+  [
+   0.466865,
+   0.190476
+  ],
+  [
+   0.481626,
+   0.188583
+  ],
+  [
+   0.496307,
+   0.186701
+  ],
+  [
+   0.510909,
+   0.184829
+  ],
+  [
+   0.525431,
+   0.182967
+  ],
+  [
+   0.539876,
+   0.181114
+  ],
+  [
+   0.554243,
+   0.179272
+  ],
+  [
+   0.568532,
+   0.17744
+  ],
+  [
+   0.582746,
+   0.175618
+  ],
+  [
+   0.596883,
+   0.173805
+  ],
+  [
+   0.610945,
+   0.172002
+  ],
+  [
+   0.624933,
+   0.170208
+  ],
+  [
+   0.638846,
+   0.168424
+  ],
+  [
+   0.652687,
+   0.16665
+  ],
+  [
+   0.666454,
+   0.164884
+  ],
+  [
+   0.680149,
+   0.163128
+  ],
+  [
+   0.693772,
+   0.161382
+  ],
+  [
+   0.707325,
+   0.159644
+  ],
+  [
+   0.720806,
+   0.157915
+  ],
+  [
+   0.734218,
+   0.156195
+  ],
+  [
+   0.74756,
+   0.154485
+  ],
+  [
+   0.760833,
+   0.152783
+  ],
+  [
+   0.774038,
+   0.15109
+  ],
+  [
+   0.787175,
+   0.149405
+  ],
+  [
+   0.800244,
+   0.147729
+  ],
+  [
+   0.154911,
+   0.803291
+  ],
+  [
+   0.172856,
+   0.799196
+  ],
+  [
+   0.19069,
+   0.795126
+  ],
+  [
+   0.208412,
+   0.791082
+  ],
+  [
+   0.226025,
+   0.787062
+  ],
+  [
+   0.243528,
+   0.783068
+  ],
+  [
+   0.260924,
+   0.779098
+  ],
+  [
+   0.278212,
+   0.775153
+  ],
+  [
+   0.295395,
+   0.771231
+  ],
+  [
+   0.312473,
+   0.767334
+  ],
+  [
+   0.329446,
+   0.763461
+  ],
+  [
+   0.346317,
+   0.759611
+  ],
+  [
+   0.363085,
+   0.755784
+  ],
+  [
+   0.379752,
+   0.75198
+  ],
+  [
+   0.396318,
+   0.7482
+  ],
+  [
+   0.412786,
+   0.744442
+  ],
+  [
+   0.429154,
+   0.740706
+  ],
+  [
+   0.445425,
+   0.736993
+  ],
+  [
+   0.4616,
+   0.733302
+  ],
+  [
+   0.477678,
+   0.729633
+  ],
+  [
+   0.493661,
+   0.725985
+  ],
+  [
+   0.50955,
+   0.722359
+  ],
+  [
+   0.525346,
+   0.718755
+  ],
+  [
+   0.541049,
+   0.715171
+  ],
+  [
+   0.556661,
+   0.711608
+  ],
+  [
+   0.572181,
+   0.708066
+  ],
+  [
+   0.587611,
+   0.704545
+  ],
+  [
+   0.602952,
+   0.701044
+  ],
+  [
+   0.618204,
+   0.697564
+  ],
+  [
+   0.633368,
+   0.694103
+  ],
+  [
+   0.648446,
+   0.690662
+  ],
+  [
+   0.663436,
+   0.687241
+  ],
+  [
+   0.678342,
+   0.68384
+  ],
+  [
+   0.693162,
+   0.680457
+  ],
+  [
+   0.707898,
+   0.677095
+  ],
+  [
+   0.722551,
+   0.673751
+  ],
+  [
+   0.737121,
+   0.670426
+  ],
+  [
+   0.751609,
+   0.667119
+  ],
+  [
+   0.766016,
+   0.663832
+  ],
+  [
+   0.780342,
+   0.660562
+  ],
+  [
+   0.794588,
+   0.657311
+  ],
+  [
+   0.808755,
+   0.654078
+  ],
+  [
+   0.822843,
+   0.650863
+  ],
+  [
+   0.836853,
+   0.647666
+  ],
+  [
+   0.850786,
+   0.644486
+  ],
+  [
+   0.864642,
+   0.641324
+  ],
+  [
+   0.878422,
+   0.63818
+  ],
+  [
+   0.892127,
+   0.635052
+  ]
+ ]
+}

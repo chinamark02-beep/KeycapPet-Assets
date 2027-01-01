@@ -1,0 +1,136 @@
+{
+ "assemblies": [
+  {
+   "id": "matrix-carnival-almond-geometry",
+   "name": "Matrix Carnival 十周年 · 杏仁白 × FBB 几何",
+   "menu": {
+    "model": "Matrix Carnival 十周年",
+    "color": "杏仁白",
+    "keycaps": "FBB 几何"
+   },
+   "combination": "almond-geometry",
+   "keycaps": "FBB-Geometry",
+   "keyCount": 84,
+   "layout": "3d/builds/almond-geometry/layout.json",
+   "capabilities": {
+    "modes": [
+     "3d"
+    ],
+    "views": [
+     "top",
+     "typing",
+     "front",
+     "left",
+     "rear"
+    ],
+    "effects": [
+     "tone",
+     "color",
+     "opacity"
+    ],
+    "lighting": [
+     "off"
+    ]
+   }
+  },
+  {
+   "id": "matrix-carnival-linen-earth-tones",
+   "name": "Matrix Carnival 十周年 · 亚麻 × GMK Earth Tones",
+   "menu": {
+    "model": "Matrix Carnival 十周年",
+    "color": "亚麻",
+    "keycaps": "GMK Earth Tones"
+   },
+   "combination": "linen-earth-tones",
+   "keycaps": "GMK-Earth-Tones",
+   "keyCount": 84,
+   "layout": "3d/builds/linen-earth-tones/layout.json",
+   "capabilities": {
+    "modes": [
+     "3d"
+    ],
+    "views": [
+     "top",
+     "typing",
+     "front",
+     "left",
+     "rear"
+    ],
+    "effects": [
+     "tone",
+     "color",
+     "opacity"
+    ],
+    "lighting": [
+     "off"
+    ]
+   }
+  },
+  {
+   "id": "matrix-carnival-turquoise-analog-dreams",
+   "name": "Matrix Carnival 十周年 · 松石绿 × GMK Analog Dreams",
+   "menu": {
+    "model": "Matrix Carnival 十周年",
+    "color": "松石绿",
+    "keycaps": "GMK Analog Dreams"
+   },
+   "combination": "turquoise-analog-dreams",
+   "keycaps": "GMK-Analog-Dreams",
+   "keyCount": 84,
+   "layout": "3d/builds/turquoise-analog-dreams/layout.json",
+   "capabilities": {
+    "modes": [
+     "3d"
+    ],
+    "views": [
+     "top",
+     "typing",
+     "front",
+     "left",
+     "rear"
+    ],
+    "effects": [
+     "tone",
+     "color",
+     "opacity"
+    ],
+    "lighting": [
+     "off"
+    ]
+   }
+  },
+  {
+   "id": "matrix-carnival-sunflower-godzilla",
+   "name": "Matrix Carnival 十周年 · 葵花黄 × 指尖文创 哥斯拉",
+   "menu": {
+    "model": "Matrix Carnival 十周年",
+    "color": "葵花黄",
+    "keycaps": "指尖文创 哥斯拉"
+   },
+   "combination": "sunflower-godzilla",
+   "keycaps": "ZJWC-Godzilla",
+   "keyCount": 84,
+   "layout": "3d/builds/sunflower-godzilla/layout.json",
+   "capabilities": {
+    "modes": [
+     "3d"
+    ],
+    "views": [
+     "top",
+     "typing",
+     "front",
+     "left",
+     "rear"
+    ],
+    "effects": [
+     "tone",
+     "color",
+     "opacity"
+    ],
+    "lighting": [
+     "off"
+    ]
+   }
+  }
+ ]
+}
