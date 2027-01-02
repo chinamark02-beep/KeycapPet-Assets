@@ -1,5 +1,11 @@
 # QK60 HE 超淡粉 · 原配磨砂 PC
 
+## 1.16.1 超淡粉喷涂
+
+[搭配预览](3d/preview/stock-frost.png) · [套件预览](3d/preview/kit.jpg) · [材质工程](3d/studio/QK60HE-Press.blend) · [五视角验收记录](3d/studio/left-review.json)
+
+超淡粉外壳改用三种尺度的起伏与细砂，保留原配磨砂 PC 键帽、灯位和 3.4 mm 键程。五个机位按原相机重新烘焙和补拍遮挡面。左前机位记录中的文件校验值对应仓库的 LF 换行版本。
+
 ## 1.8.0 定稿
 
 桌宠采用 [F 版装配](3d/optics/) 和 [D 版材质工程](3d/studio/QK60HE-Press.blend)。[流程复盘](../../../docs/qk60he-replica-retrospective.md) · [分层烘焙与复验](3d/studio/README.md) · [运行时资产](3d/builds/stock-frost/baked/)。关灯、常驻幻彩和按键涟漪共用五个机位与七档键程。打字、俯视、前斜和左斜各有 61 个可见按键，后下只露出 Enter、右 Shift 和 Fn 的局部。键盘固件若不向主机发送 Fn，桌宠无法收到单独的 Fn 事件。

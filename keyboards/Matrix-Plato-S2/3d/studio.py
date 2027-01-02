@@ -15,7 +15,7 @@ def setup(color):
  sc.render.engine='CYCLES';sc.render.film_transparent=True
  sc.cycles.samples=int(spp);sc.cycles.max_bounces=4;sc.cycles.diffuse_bounces=2;sc.cycles.glossy_bounces=3
  sc.cycles.use_denoising=True;sc.cycles.denoiser='OPENIMAGEDENOISE'
- sc.cycles.use_adaptive_sampling=True;sc.cycles.adaptive_threshold=.075
+ sc.cycles.use_adaptive_sampling=True;sc.cycles.adaptive_threshold=.005
  sc.cycles.sample_clamp_indirect=3;sc.cycles.filter_width=1.1;sc.cycles.seed=38
  sc.render.use_persistent_data=True
  sc.render.resolution_x=1680;sc.render.resolution_y=720;sc.render.resolution_percentage=int(percent)
@@ -24,7 +24,7 @@ def setup(color):
  sc.world=bpy.data.worlds.new('Eggshell cyclorama');sc.world.use_nodes=True
  sc.world.node_tree.nodes['Background'].inputs[0].default_value=(.98,.98,1.,1)
  sc.world.node_tree.nodes['Background'].inputs[1].default_value=.43
- coating.pass_setup(sc)
+
  for mat in bpy.data.materials:
   if not mat.use_nodes:continue
   nt=mat.node_tree
@@ -34,7 +34,7 @@ def setup(color):
    bs.inputs['Specular IOR Level'].default_value=.21
    continue
   if mat.name in ('Ceramic coat','CNC return','Lower case'):
-   coating.apply(mat,bs,color)
+   continue
   elif mat.name in ('Satin aluminium','Palladium'):
    noise=nt.nodes.new('ShaderNodeTexNoise');noise.location=(-640,70)
    noise.inputs['Scale'].default_value=4950;noise.inputs['Detail'].default_value=1.6
@@ -45,6 +45,7 @@ def setup(color):
    nt.links.new(noise.outputs['Fac'],bump.inputs['Height']);nt.links.new(bump.outputs[0],bs.inputs['Normal'])
    bs.inputs['Specular IOR Level'].default_value=.315
    bs.inputs['Coat Weight'].default_value=.046;bs.inputs['Coat Roughness'].default_value=.40
+ coating.apply(sc,color)
  def light(tag,p,a,b,w,c):
   d=bpy.data.lights.new(tag,'AREA');d.shape='RECTANGLE';d.size=a;d.size_y=b;d.energy=w;d.color=c
   o=bpy.data.objects.new(tag,d);sc.collection.objects.link(o);o.location=p

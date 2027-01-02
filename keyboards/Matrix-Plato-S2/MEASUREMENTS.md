@@ -1,5 +1,13 @@
 # Matrix PLATO Series · Chapter 2 S2 花
 
+## 1.16.1 喷涂与圆角
+
+[葵花黄](3d/preview/sunflower-hose.png) · [海蓝](3d/preview/sea-hose.png) · [套件](3d/preview/kit.jpg)
+
+两色共用同一圈外壳轮廓。每个圆角由 14 段加密到 56 段，按放样曲面计算连续法线，保留孔壁及切口的硬边。左前角半径 8.1 mm 处的最大弦高误差从约 0.0127 mm 减至约 0.0008 mm。外形尺寸、配重、花饰、键位和行程保持不变。
+
+[材质库](3d/spray.blend) 含两色各三种表面。[装配脚本](3d/coating.py) 以毫米为单位统一上壳、回边和下壳的纹理坐标。底层起伏、喷砂颗粒与微细高光在 Cycles 中参与照明。GLB 提供网格与基础色，复现成品纹理需运行 Blender 脚本。下文 1.15.1 的双尺度纹理及 Powder 合成通道仅记录旧工艺。
+
 [产品页](https://www.matrixlab.store/products/plato-series-chapter2-s2) · [官方文档](https://matrixlab.notion.site/plato-series-chapter2-s1-s2) · [S2 画廊](https://matrixlab.notion.site/29d0d20fae78807dbd77c7b227a5a501) · [本地来源、尺寸与校验码](originals/sources.json)
 
 ## 依据和取舍
@@ -23,7 +31,7 @@
 
 [葵花黄近摄](originals/s2-Sunflower.jpg)和[海蓝近摄](originals/s2-Sea.jpg)是表面判断的主要依据。两色在花饰周围均有细密不规则起伏，斜光下窄边比大面更亮。每色用一张左前斜视的原生画面和一张相应官方细节裁切让 Nano Banana 做对照。生成图里的灯窗和细字有变化，保留其对前壁亮度与细纹分布的提示，交付纹理由三维工程直接计算。桌宠运行时不调用生图服务。
 
-采用[双尺度底纹](3d/coating.py)。喷涂外层按不透明颜料处理。GLB 顶壳、圆角回边、下壳的金属度依次为 0.028、0.038、0.032，基准粗糙度为 0.54、0.445、0.565，银色配重与花瓣保留金属材质。Blender 中用空间坐标连续生成起伏、细砂和粗糙度变化，海蓝细纹比葵花黄略明显。单独输出 Powder 通道保留去噪容易抹掉的细节，仅作用于涂层。参数用于视觉拟合，不能推断真实配方。
+当时采用双尺度底纹。喷涂外层按不透明颜料处理。GLB 顶壳、圆角回边、下壳的金属度依次为 0.028、0.038、0.032，基准粗糙度为 0.54、0.445、0.565，银色配重与花瓣保留金属材质。Blender 中用空间坐标连续生成起伏、细砂和粗糙度变化，海蓝细纹比葵花黄略明显。单独输出 Powder 通道保留去噪容易抹掉的细节，仅作用于涂层。参数用于视觉拟合，不能推断真实配方。
 
 四个朝上的机位在键盘下方使用深灰遮光板，阻隔专拍配重的两盏灯，防止前壁下缘反向发亮。查看保存的 Blender 工程时，在时间轴选择 1 到 5 帧依次切换俯视、打字、前斜、左前斜和后斜。第 5 帧会自动移开遮光板。
 
@@ -41,7 +49,7 @@ $d = 'artifacts/plato-check'
 python -B "$m/model.py"
 python -B "$m/inspect_model.py" "$d/check"
 & $bl -b --factory-startup --python-exit-code 2 --python "$m/studio.py" -- "$d" 32 100 save sunflower,sea none
-& $bl -b --factory-startup --python-exit-code 2 --python "$m/studio.py" -- "$d" 12 100 case sunflower,sea top,rear,left,front,typing
+& $bl -b --factory-startup --python-exit-code 2 --python "$m/studio.py" -- "$d" 96 100 case sunflower,sea top,rear,left,front,typing
 python -B "$m/bake.py" "$d"
 ~~~
 

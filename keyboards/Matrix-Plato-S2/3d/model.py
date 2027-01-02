@@ -26,15 +26,17 @@ def openings():
 def deck(m):
  # Tangent return from a 1.35 mm edge radius to the bowed front and rear.
  def perimeter(i,b):
-  return rr(i,b,W-2*i,D-2*b,8.1-i)
+  return rr(i,b,W-2*i,D-2*b,8.1-i,segments=56)
  rings=[(perimeter(.82,1.64),-19.9),(perimeter(.3,1.07),-19.7),(perimeter(.1,.75),-19.36)]
  rings+= [(perimeter(0,.0086*(z+10)**2),z) for z in np.linspace(-19,-1.3,21)]
- for a in range(10,91,10):
+ for a in np.arange(5,91,2.5):
   d=1.36*(1-math.cos(math.radians(a)))
   rings.append((perimeter(d,.65+d),-1.36+1.36*math.sin(math.radians(a))))
  name='00 / WKL monocoque'
- m.loft(name,'Ceramic coat',rings[:-3],port=orient(rr(W/2-6.3,10.5,12.6,5.45,1.6),1))
- m.loft(name,'CNC return',rings[-4:])
+ # Derive a single tangent field across the colour/return boundary.
+ m.rounded_skin(rings)
+ m.loft(name,'Ceramic coat',rings[:-12],port=orient(rr(W/2-6.3,10.5,12.6,5.45,1.6),1))
+ m.loft(name,'CNC return',rings[-13:])
  cutouts=openings()
  m.face(name,'Ceramic coat',rings[-1][0]-cutouts,0)
  m.wall(name,'Ceramic coat',cutouts,0,-6.6)

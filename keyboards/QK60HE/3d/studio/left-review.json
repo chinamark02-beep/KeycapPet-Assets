@@ -1,5 +1,6 @@
 {
   "assembly": "stock-frost",
+  "finish": "QK60 HE / spray coat / Relief-31",
   "camera": {
     "leftView": {
       "azimuth": -31.78,
@@ -74,10 +75,157 @@
     "lensMm": 63.99031448364258
   },
   "depth": {
-    "source": "41ca34b47a37d7302a6fd37633c3ca631a8935691b4719fcf0298937d775ff07",
+    "source": "9678a59ca8f1fa34e085f15970415966a5ed48cbc06474a86c415cccb7f8af45",
     "analytic": true,
     "atlas": true,
     "views": {
+      "typing": {
+        "static": [
+          799562,
+          255506,
+          243692,
+          280758,
+          6402
+        ],
+        "caseAlphaIoU": 0.999986,
+        "orderSamples": 3724934,
+        "wrongOrder": 0,
+        "poses": [
+          [
+            61,
+            595474,
+            546936
+          ],
+          [
+            61,
+            592780,
+            544611
+          ],
+          [
+            61,
+            590509,
+            542380
+          ],
+          [
+            61,
+            588443,
+            540178
+          ],
+          [
+            61,
+            585784,
+            537888
+          ],
+          [
+            61,
+            583589,
+            535657
+          ],
+          [
+            61,
+            581348,
+            533439
+          ]
+        ]
+      },
+      "top": {
+        "static": [
+          730096,
+          195034,
+          331540,
+          322702,
+          6548
+        ],
+        "caseAlphaIoU": 0.9999953,
+        "orderSamples": 4076169,
+        "wrongOrder": 0,
+        "poses": [
+          [
+            61,
+            590910,
+            590910
+          ],
+          [
+            61,
+            590509,
+            590509
+          ],
+          [
+            61,
+            590930,
+            590930
+          ],
+          [
+            61,
+            590935,
+            590935
+          ],
+          [
+            61,
+            590508,
+            590508
+          ],
+          [
+            61,
+            590909,
+            590909
+          ],
+          [
+            61,
+            590509,
+            590509
+          ]
+        ]
+      },
+      "front": {
+        "static": [
+          1024791,
+          252485,
+          107611,
+          197917,
+          3116
+        ],
+        "caseAlphaIoU": 0.999877,
+        "orderSamples": 2501525,
+        "wrongOrder": 0,
+        "poses": [
+          [
+            61,
+            511447,
+            374896
+          ],
+          [
+            61,
+            508146,
+            371846
+          ],
+          [
+            61,
+            504837,
+            368794
+          ],
+          [
+            61,
+            501529,
+            365746
+          ],
+          [
+            61,
+            498221,
+            362704
+          ],
+          [
+            61,
+            494897,
+            359662
+          ],
+          [
+            61,
+            491284,
+            356617
+          ]
+        ]
+      },
       "left": {
         "static": [
           964458,
@@ -131,37 +279,64 @@
             430945
           ]
         ]
-      }
-    }
-  },
-  "native": {
-    "executable": "f963e0f41963ef2e0b2d0eef34bfad5676f995bd2fab42f97e13e1a31c2c98b1",
-    "width": 600,
-    "cases": 14,
-    "metrics": {
-      "visibleKeys": 61,
-      "plateIds": 61,
-      "changedPixels": {
-        "rainbow/off": 47657,
-        "ripple/off": 24663,
-        "idle/off": 0,
-        "settled/off": 0,
-        "rainbow2/rainbow": 48692,
-        "double/ripple": 3605,
-        "chord/both": 10344,
-        "rainbowChord/both": 47701,
-        "mid/off": 896,
-        "down/mid": 863,
-        "both/held": 980,
-        "held/off": 2272
+      },
+      "rear": {
+        "static": [
+          1098249,
+          485360,
+          0,
+          0,
+          1373,
+          938
+        ],
+        "caseAlphaIoU": 0.9998667,
+        "orderSamples": 1386,
+        "wrongOrder": 0,
+        "poses": [
+          [
+            3,
+            424,
+            348
+          ],
+          [
+            3,
+            390,
+            334
+          ],
+          [
+            3,
+            358,
+            322
+          ],
+          [
+            3,
+            328,
+            311
+          ],
+          [
+            3,
+            297,
+            294
+          ],
+          [
+            3,
+            262,
+            262
+          ],
+          [
+            3,
+            205,
+            205
+          ]
+        ]
       }
     }
   },
   "sha256": {
-    "atlas.png": "305a1d95ca581c2b282f4a5a744541aa9e972247e8623e21fcda55627bd308ab",
-    "case.png": "3795a3f43c7e9c45cc849dd5bd2e1419dab61ed65a7820e2866bad67cdf2d150",
+    "atlas.png": "8caa25d23e547b45298f91e23d1967a08ffdc5c286cc118407372f1f63039516",
+    "case.png": "e2e1d1ee80dd3434039da199d765527dd47060a23b4c43fd2873a7c8b5163ec7",
     "led-atlas.png": "7fd3f904c8067aa4c0c950989cd72028ce7c4f7f3a508b195914928e99d0a1bd",
     "led-plate.png": "cc0568b7d9c5bc259aa64ebdf1c858b1e1fdfa28793f80dac6ff9859f129ba9b",
-    "view.json": "7a0185a709c28bbaf1f08d4f1e16524b2970b99d55ca5473c661a92e1c362e1f"
+    "view.json": "5f34a5ddc8fb5fbd879cdc29af81788484dbbd9054746896ee546c5132589938"
   }
 }

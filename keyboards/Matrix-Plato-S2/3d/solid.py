@@ -8,9 +8,9 @@ from shapely.geometry.polygon import orient
 import mapbox_earcut as cut
 from layout import *
 C,S=math.cos(TILT),math.sin(TILT)
-def rr(x,y,w,d,r):
+def rr(x,y,w,d,r,segments=14):
  r=min(r,w*.5-1.e-4,d*.5-1.e-4)
- return box(x+r,y+r,x+w-r,y+d-r).buffer(r,quad_segs=14) if r>0 else box(x,y,x+w,y+d)
+ return box(x+r,y+r,x+w-r,y+d-r).buffer(r,quad_segs=segments) if r>0 else box(x,y,x+w,y+d)
 def circle(x,y,r):return Point(x,y).buffer(r,quad_segs=18)
 def pieces(p):
  if p.is_empty:return
@@ -86,6 +86,26 @@ class Model:
    self.frame='deck'
   self.add(name,mat,np.stack([a,b,bn],1)[keep])
   self.add(name,mat,np.stack([a,bn,an],1)[keep])
+ def rounded_skin(self,profiles):
+  """Interpolate only the outer swept wall. The USB cut, wells and underside retain hard edges."""
+  layers=[]
+  for shape,z in profiles:
+   ring=loops(orient(shape,1))[0]
+   ring=np.roll(ring,-np.argmin(ring[:,0]+ring[:,1]*.522),axis=0)
+   layers.append(xyz(ring,z))
+  q=np.stack(layers)
+  # A straight run and its adjoining arc have one common, exact tangent.
+  r=8.1-q[:,:,0].min(1)[:,None,None]
+  radial=q[:,:,:2]-np.clip(q[:,:,:2],q[:,:,:2].min(1,keepdims=True)+r,q[:,:,:2].max(1,keepdims=True)-r)
+  tangent=np.stack((-radial[:,:,1],radial[:,:,0],np.zeros_like(q[:,:,2])),axis=-1)
+  delta=np.diff(q,axis=0)
+  delta/=np.linalg.norm(delta,axis=2,keepdims=True)
+  slope=np.concatenate((delta[:1],delta[:-1]+delta[1:],delta[-1:]))
+  n=np.cross(tangent,slope)
+  n/=np.linalg.norm(n,axis=2,keepdims=True)
+  n[-1]=(0,0,1)
+  n=(pose(n,'deck')-pose(np.zeros(3),'deck'))*1000
+  self.shell_normals={tuple(v):u for v,u in zip(pose(q,'deck').reshape(-1,3).round(10),n.reshape(-1,3))}
  def loft(self,name,mat,profiles,inside=False,port=None):
   last=None
   for shape,z in profiles:
@@ -136,6 +156,12 @@ class Model:
     n=(norm[keep]/length[keep,None]).repeat(3,axis=0)
     pts=tris[keep].reshape(-1,3)
     if not len(pts):continue
+    if name=='00 / WKL monocoque' and mat in ('Ceramic coat','CNC return'):
+     # Restrict smoothing to the outside. A drilled face can share a point
+     # with the outside, but never the same normal at a sharp intersection.
+     for i,v in enumerate(pts.round(10)):
+      u=self.shell_normals.get(tuple(v))
+      if u is not None and np.dot(n[i],u)>.87:n[i]=u
     # Share coplanar vertices but preserve breaks at machined edges.
     raw=np.round(np.column_stack([pts,n]),8)
     vs,idx=np.unique(raw,axis=0,return_inverse=True)
