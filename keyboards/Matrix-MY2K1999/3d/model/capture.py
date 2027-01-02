@@ -17,8 +17,8 @@ keys=sorted((o for o in s.objects if o.get('code')),key=lambda o:o['code'])
 assert len(keys)==78
 rest=[k.matrix_basis.copy() for k in keys]
 index={o:i for i,o in enumerate(keys,1)}
-base=[o for o in keys[0].parent.children_recursive if o.type=='MESH' and o not in index]
-assert len(base)==313,len(base)
+base=[o for o in keys[0].parent.children_recursive if o.type=='MESH' and o not in index and o.visible_camera and not o.hide_render]
+assert len(base)==309,len(base)
 W,H=1680,720
 s.render.resolution_x=W
 s.render.resolution_y=H

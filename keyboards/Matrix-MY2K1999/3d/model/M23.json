@@ -31,29 +31,435 @@
     "4b4a4a"
    ]
   },
-  "body": "f9b900",
+  "body": "d69f00",
   "trim": "282828",
   "accent": "be9651",
   "weight": "4b4a4a",
   "weight_finish": "dark",
   "lettering": "silver",
   "reference": "c88a30",
-  "calibration_pass": 4,
+  "calibration_pass": "Relief-31",
   "original_body": "d98f19",
-  "calibration": "MY-2K 1999 sunflower assembled photo, upper and front frame",
-  "specularIORLevel": 0.19,
-  "specularTintLinear": [
-   1,
-   0.72,
-   0.08
+  "calibration": "Shared D69F00 sunflower coating with shallow relief. Procedural sizes visually fitted from photographs.",
+  "specularIORLevel": [
+   0.015,
+   0.977
   ],
-  "viewTransform": "Khronos PBR Neutral",
-  "exposure": -0.09,
+  "specularTintLinear": [
+   0.992,
+   0.809,
+   0.674
+  ],
+  "viewTransform": "AgX",
+  "exposure": -0.11999999731779099,
   "keycapOverrides": {
    "carbon": "51555b",
    "milk": "d9d4cb",
    "ocean": "4093d3",
    "cinema": "ff6151"
+  },
+  "look": "AgX - Medium High Contrast",
+  "metallic": 0.085,
+  "coatWeight": 0.106,
+  "coatRoughness": [
+   0.145,
+   0.293
+  ],
+  "roughnessRange": [
+   0.348,
+   0.48
+  ],
+  "surface": "spray / irregular shallow relief",
+  "micro": {
+   "flow": {
+    "cell_mm": 0.49,
+    "height_um": 6,
+    "strength": 0.18,
+    "detail": 1.25
+   },
+   "grain": {
+    "cell_mm": 0.177,
+    "height_um": 30.0,
+    "strength": 1,
+    "detail": 0.0,
+    "softness": 0.37,
+    "depositMix": 0.72
+   },
+   "stipple": {
+    "cell_mm": 0.099,
+    "height_um": 11.0,
+    "strength": 1
+   },
+   "roughness": [
+    0.48,
+    0.348
+   ],
+   "skim": [
+    0.293,
+    0.145
+   ],
+   "sparkle": 0.015,
+   "intermediate": {
+    "cell_mm": 0.307,
+    "height_um": 16.0
+   }
+  },
+  "estimated": true,
+  "nodes": {
+   "Principled BSDF": {
+    "Base Color": [
+     "Tint in binder:Vector"
+    ],
+    "Metallic": 0.08500000089406967,
+    "Roughness": [
+     "Satin scatter:Result"
+    ],
+    "IOR": 1.5,
+    "Alpha": 1.0,
+    "Normal": [
+     "Satin stipple:Normal"
+    ],
+    "Diffuse Roughness": 0.0,
+    "Subsurface Weight": 0.0,
+    "Subsurface Radius": [
+     1.0,
+     0.20000000298023224,
+     0.10000000149011612
+    ],
+    "Subsurface Scale": 0.05000000074505806,
+    "Subsurface Anisotropy": 0.0,
+    "Specular IOR Level": [
+     "Relief reflectance:Result"
+    ],
+    "Specular Tint": [
+     0.9919999837875366,
+     0.8090000152587891,
+     0.6740000247955322,
+     1.0
+    ],
+    "Anisotropic": 0.0,
+    "Anisotropic Rotation": 0.0,
+    "Tangent": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Transmission Weight": 0.0,
+    "Coat Weight": 0.10599999874830246,
+    "Coat Roughness": [
+     "Thin glaze:Result"
+    ],
+    "Coat IOR": 1.5,
+    "Coat Tint": [
+     1.0,
+     0.9649999737739563,
+     0.8899999856948853,
+     1.0
+    ],
+    "Coat Normal": [
+     "Powder relief:Normal"
+    ],
+    "Sheen Weight": 0.0,
+    "Sheen Roughness": 0.5,
+    "Sheen Tint": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Color": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "Emission Strength": 0.0,
+    "Thin Film Thickness": 0.0,
+    "Thin Film IOR": 1.3300000429153442
+   },
+   "Finish coordinates.001": {},
+   "Flow local height.001": {
+    "Vector": [
+     "Finish coordinates.001:Object"
+    ],
+    "Scale": 2.040816307067871,
+    "Detail": 1.25,
+    "Roughness": 0.5299999713897705,
+    "Lacunarity": 2.0,
+    "Distortion": 0.0
+   },
+   "Flow normal.001": {
+    "Strength": 0.18000000715255737,
+    "Distance": 0.005999999586492777,
+    "Filter Width": 0.10000000149011612,
+    "Height": [
+     "Flow local height.001:Fac"
+    ],
+    "Normal": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Plate coordinate frame": {},
+   "Pigment density": {
+    "Value": [
+     "Relief:Value"
+    ],
+    "From Min": 0.24500000476837158,
+    "From Max": 0.7549999952316284,
+    "To Min": 0.9049999713897705,
+    "To Max": 1.0950000286102295
+   },
+   "Tint in binder": {
+    "Vector": [
+     0.672443151473999,
+     0.34670406579971313,
+     0.0
+    ],
+    "Scale": [
+     "Pigment density:Result"
+    ]
+   },
+   "Sunflower pigment / centres": {
+    "Vector": [
+     "Plate coordinate frame:Object"
+    ],
+    "Scale": 7.407407283782959,
+    "Detail": 0.0,
+    "Roughness": 0.5,
+    "Lacunarity": 2.0,
+    "Randomness": 1.0
+   },
+   "Sunflower pigment / coverage": {
+    "Value": [
+     "Sunflower pigment / centres:Distance"
+    ],
+    "From Min": 0.27724000811576843,
+    "From Max": 0.4779999852180481,
+    "To Min": 0.014999999664723873,
+    "To Max": 0.0
+   },
+   "Sunflower pigment / facet": {
+    "Vector": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "Sunflower pigment / tilt": {
+    "Vector": [
+     "Sunflower pigment / facet:Vector"
+    ],
+    "Scale": 0.42399999499320984
+   },
+   "Sunflower pigment / film normal": {
+    "Vector": [
+     "Satin stipple:Normal"
+    ]
+   },
+   "Sunflower pigment / unit normal": {
+    "Vector": [
+     "Sunflower pigment / film normal:Vector"
+    ]
+   },
+   "Sunflower pigment / reflection": {
+    "Color": [
+     1.0,
+     0.637596845626831,
+     0.30054378509521484,
+     1.0
+    ],
+    "Roughness": 0.32199999690055847,
+    "Anisotropy": 0.0,
+    "Rotation": 0.0,
+    "Normal": [
+     "Sunflower pigment / unit normal:Vector"
+    ],
+    "Tangent": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Sunflower pigment / binder": {
+    "Fac": [
+     "Sunflower pigment / coverage:Result"
+    ],
+    "Shader": [
+     "Sunflower pigment / reflection:BSDF"
+    ]
+   },
+   "Plate coordinate frame.001": {},
+   "Coating irregularity": {
+    "Vector": [
+     "Plate coordinate frame.001:Object"
+    ],
+    "Scale": 3.9508514404296875,
+    "Detail": 1.149999976158142,
+    "Roughness": 0.46000000834465027,
+    "Lacunarity": 2.0,
+    "Distortion": 0.0
+   },
+   "Spread": {
+    "Vector": [
+     "Coating irregularity:Color"
+    ],
+    "Scale": 0.11505000293254852
+   },
+   "Dispersed centres": {
+    "Vector": [
+     "Spread:Vector"
+    ]
+   },
+   "Shallow impacts": {
+    "Vector": [
+     "Dispersed centres:Vector"
+    ],
+    "Scale": 5.649717330932617,
+    "Detail": 0.0,
+    "Roughness": 0.5,
+    "Lacunarity": 2.0,
+    "Smoothness": 0.3700000047683716,
+    "Randomness": 1.0
+   },
+   "Rounded impression": {
+    "Value": [
+     "Shallow impacts:Distance"
+    ],
+    "From Min": 0.06499999761581421,
+    "From Max": 0.7850000262260437,
+    "To Min": 1.0,
+    "To Max": 0.0
+   },
+   "Deposit": {
+    "Vector": [
+     "Plate coordinate frame.001:Object"
+    ],
+    "Scale": 5.61044454574585,
+    "Detail": 0.8399999737739563,
+    "Roughness": 0.5450000166893005,
+    "Lacunarity": 2.0,
+    "Distortion": 0.0
+   },
+   "Blast slope": {
+    "Value": 0.2800000011920929
+   },
+   "Deposition": {
+    "Value": 0.7200000286102295
+   },
+   "Relief": {
+    "Value": [
+     "Deposition:Value"
+    ]
+   },
+   "Fine stipple": {
+    "Vector": [
+     "Plate coordinate frame.001:Object"
+    ],
+    "Scale": 10.1010103225708,
+    "Detail": 0.9800000190734863,
+    "Roughness": 0.5450000166893005,
+    "Lacunarity": 2.0,
+    "Distortion": 0.2800000011920929
+   },
+   "Powder distribution": {
+    "Vector": [
+     "Plate coordinate frame.001:Object"
+    ],
+    "Scale": 1.8867924213409424,
+    "Detail": 1.649999976158142,
+    "Roughness": 0.5450000166893005,
+    "Lacunarity": 2.0,
+    "Distortion": 0.0
+   },
+   "Deposit depth": {
+    "Value": [
+     "Powder distribution:Fac"
+    ],
+    "From Min": 0.21799999475479126,
+    "From Max": 0.7720000147819519,
+    "To Min": 0.6600000262260437,
+    "To Max": 1.340000033378601
+   },
+   "Mid-plane": {
+    "Value": 0.5
+   },
+   "Coating depth": {
+    "Value": [
+     "Deposit depth:Result"
+    ]
+   },
+   "Powder relief": {
+    "Strength": 1.0,
+    "Distance": 0.029999999329447746,
+    "Filter Width": 0.1850000023841858,
+    "Height": [
+     "Coating depth:Value"
+    ],
+    "Normal": [
+     "Film relief:Normal"
+    ]
+   },
+   "Satin stipple": {
+    "Strength": 1.0,
+    "Distance": 0.010999999940395355,
+    "Filter Width": 0.1850000023841858,
+    "Height": [
+     "Fine stipple:Fac"
+    ],
+    "Normal": [
+     "Powder relief:Normal"
+    ]
+   },
+   "Satin scatter": {
+    "Value": [
+     "Relief:Value"
+    ],
+    "From Min": 0.10000000149011612,
+    "From Max": 0.8600000143051147,
+    "To Min": 0.47999998927116394,
+    "To Max": 0.3479999899864197
+   },
+   "Thin glaze": {
+    "Value": [
+     "Relief:Value"
+    ],
+    "From Min": 0.18000000715255737,
+    "From Max": 0.8199999928474426,
+    "To Min": 0.2930000126361847,
+    "To Max": 0.14499999582767487
+   },
+   "Relief reflectance": {
+    "Value": [
+     "Relief:Value"
+    ],
+    "From Min": 0.3919999897480011,
+    "From Max": 0.6039999723434448,
+    "To Min": 0.014999999664723873,
+    "To Max": 0.9769999980926514
+   },
+   "Uneven film": {
+    "Vector": [
+     "Plate coordinate frame.001:Object"
+    ],
+    "Scale": 3.257328987121582,
+    "Detail": 0.8799999952316284,
+    "Roughness": 0.5450000166893005,
+    "Lacunarity": 2.0,
+    "Distortion": 0.0
+   },
+   "Film relief": {
+    "Strength": 1.0,
+    "Distance": 0.01600000075995922,
+    "Filter Width": 0.1850000023841858,
+    "Height": [
+     "Uneven film:Fac"
+    ],
+    "Normal": [
+     "Flow normal.001:Normal"
+    ]
+   }
   }
  },
  "kit": "ZJWC-Godzilla",
