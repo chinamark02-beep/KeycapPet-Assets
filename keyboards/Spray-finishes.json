@@ -1,0 +1,616 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "id": "EVO80",
+      "model": "EVO80",
+      "finish": "猩红",
+      "coating": "暖铜喷涂配重",
+      "keycaps": "安可拉的灯",
+      "packageId": "evo80-ancore-light",
+      "file": "EVO80/3d/model/EVO80.blend",
+      "sha256": "f123eb47755998c247319a93024f457e7efdbbf1114847c753dd33699ad4d993",
+      "preview": {
+        "left": "EVO80/3d/preview/EVO80/left.png",
+        "rear": "EVO80/3d/preview/EVO80/rear.png",
+        "bottom": "EVO80/3d/preview/EVO80/bottom.png",
+        "rim": "EVO80/3d/preview/EVO80/rim.png",
+        "toe": "EVO80/3d/preview/EVO80/toe.png",
+        "catalog": "EVO80/3d/preview/EVO80/catalog.png"
+      }
+    },
+    {
+      "id": "EVO80-Owner",
+      "model": "EVO80",
+      "finish": "猩红",
+      "coating": "暖铜喷涂配重",
+      "keycaps": "机主混搭键帽",
+      "packageId": "evo80",
+      "file": "EVO80/3d/model/EVO80-Owner.blend",
+      "sha256": "bbf8e413e12c366b436664566c31e67de50ee0305bbfdf9e4208e18d1787d862",
+      "preview": {
+        "left": "EVO80/3d/preview/EVO80-Owner/left.png",
+        "rear": "EVO80/3d/preview/EVO80-Owner/rear.png",
+        "bottom": "EVO80/3d/preview/EVO80-Owner/bottom.png",
+        "catalog": "EVO80/3d/preview/EVO80-Owner/catalog.png"
+      }
+    },
+    {
+      "id": "Nova-Stock",
+      "model": "EVO75",
+      "finish": "喷涂白",
+      "coating": "上壳与腰线",
+      "keycaps": "原配键帽",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Nova-Stock.blend",
+      "sha256": "69acdce94a1d2cb38d246861137055efbbdc5c6e430a8031d9f7e7360b1fcb12",
+      "preview": {
+        "left": "EVO75/3d/preview/Nova-Stock/left.png",
+        "rim": "EVO75/3d/preview/Nova-Stock/rim.png",
+        "esc": "EVO75/3d/preview/Nova-Stock/esc.png"
+      }
+    },
+    {
+      "id": "Baby-Yakeylt",
+      "model": "EVO75",
+      "finish": "喷涂粉",
+      "coating": "上壳与腰线",
+      "keycaps": "土酱乳酸菌",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Baby-Yakeylt.blend",
+      "sha256": "29ff0dfc5e1c811da26c8ad1c3694cc278de8383488815b9bbffd42b28be596d",
+      "preview": {
+        "left": "EVO75/3d/preview/Baby-Yakeylt/left.png",
+        "rim": "EVO75/3d/preview/Baby-Yakeylt/rim.png",
+        "esc": "EVO75/3d/preview/Baby-Yakeylt/esc.png"
+      }
+    },
+    {
+      "id": "Eclipse-Hose",
+      "model": "EVO75",
+      "finish": "喷涂灰",
+      "coating": "上壳与腰线",
+      "keycaps": "怪物橡皮管",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Eclipse-Hose.blend",
+      "sha256": "4d7daeafb9b0a495d83ca7fce5a504e9809e1f37e4c9d5c8badee2876221ceab",
+      "preview": {
+        "left": "EVO75/3d/preview/Eclipse-Hose/left.png",
+        "rim": "EVO75/3d/preview/Eclipse-Hose/rim.png",
+        "esc": "EVO75/3d/preview/Eclipse-Hose/esc.png"
+      }
+    },
+    {
+      "id": "Nova-Skyline",
+      "model": "EVO75",
+      "finish": "喷涂白",
+      "coating": "上壳与腰线",
+      "keycaps": "土酱天际线",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Nova-Skyline.blend",
+      "sha256": "5c16862d2e8c569c5c723af15337cfa97184e34e56b768d523ec0b2859335322",
+      "preview": {
+        "left": "EVO75/3d/preview/Nova-Skyline/left.png",
+        "rim": "EVO75/3d/preview/Nova-Skyline/rim.png"
+      }
+    },
+    {
+      "id": "Nova-Calkis",
+      "model": "EVO75",
+      "finish": "喷涂白",
+      "coating": "上壳与腰线",
+      "keycaps": "可尔必思",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Nova-Calkis.blend",
+      "sha256": "19c3ed9a41179f1ee30bfa610badf80a1f8e7d2f9e13842be43e7bc18cf9cc3e",
+      "preview": {
+        "left": "EVO75/3d/preview/Nova-Calkis/left.png",
+        "rim": "EVO75/3d/preview/Nova-Calkis/rim.png"
+      }
+    },
+    {
+      "id": "Nova-Yakeylt",
+      "model": "EVO75",
+      "finish": "喷涂白",
+      "coating": "上壳与腰线",
+      "keycaps": "土酱乳酸菌",
+      "packageId": null,
+      "file": "EVO75/3d/spray-white/model/Nova-Yakeylt.blend",
+      "sha256": "cc5c56f023269999cfae43f8d9d7c22b1007d9d1829e0e8e6974b606fcfc2323",
+      "preview": {
+        "left": "EVO75/3d/preview/Nova-Yakeylt/left.png",
+        "rim": "EVO75/3d/preview/Nova-Yakeylt/rim.png"
+      }
+    },
+    {
+      "id": "C07",
+      "model": "Matrix-Carnival",
+      "finish": "麦旋风",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Muted · 淡紫点缀",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C07.blend",
+      "sha256": "891ad21c87013addd426be11fa22a31f43212b254d1730b63164417a9ccc7209",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C07/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C07/rim.png"
+      }
+    },
+    {
+      "id": "C09",
+      "model": "Matrix-Carnival",
+      "finish": "落日橙",
+      "coating": "细闪涂层",
+      "keycaps": "SWG 三文鱼 · 重生",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C09.blend",
+      "sha256": "39e18602bbbd3fc3479678cdeafd28c96e509e9d915f9107af89f2bb493f993a",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C09/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C09/rim.png"
+      }
+    },
+    {
+      "id": "C10",
+      "model": "Matrix-Carnival",
+      "finish": "芝士黄",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C10.blend",
+      "sha256": "4c1a6a8b1145d2100bd40dffa9e37e4cb864e2331344b4abd5588a0862589e26",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C10/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C10/rim.png"
+      }
+    },
+    {
+      "id": "C11",
+      "model": "Matrix-Carnival",
+      "finish": "蜜桃粉",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Hooty",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C11.blend",
+      "sha256": "2aa5333e43d448511952d802a3eff7c69deb9112f32364364ebdb24d6f908b3c",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C11/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C11/rim.png"
+      }
+    },
+    {
+      "id": "C12",
+      "model": "Matrix-Carnival",
+      "finish": "松叶绿",
+      "coating": "细砂涂层",
+      "keycaps": "JTK 一号大道",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C12.blend",
+      "sha256": "1f6a715f4dae6b7c3ebe38d3f5680786a37ef282648818de0b3a7bd276eb9f07",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C12/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C12/rim.png"
+      }
+    },
+    {
+      "id": "C14",
+      "model": "Matrix-Carnival",
+      "finish": "浅蓝",
+      "coating": "细闪涂层",
+      "keycaps": "GMK 观星",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C14.blend",
+      "sha256": "bff2c49dad55c2b675c53830928458724c5217a256fd0c6989b275b07f75b55e",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C14/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C14/rim.png"
+      }
+    },
+    {
+      "id": "C15",
+      "model": "Matrix-Carnival",
+      "finish": "闪白",
+      "coating": "细闪涂层",
+      "keycaps": "SWG 经典红",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C15.blend",
+      "sha256": "378d8954b8d0406691c2c7f384b3ce193f70aee3ab88e8b53e3c01a6ca324200",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C15/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C15/rim.png"
+      }
+    },
+    {
+      "id": "C16",
+      "model": "Matrix-Carnival",
+      "finish": "复古灰",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Muted Retro",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C16.blend",
+      "sha256": "234d9160d48ab10d35c48ebd09701f54def7353bd90f234d470cc40876cffbd1",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C16/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C16/rim.png"
+      }
+    },
+    {
+      "id": "C17",
+      "model": "Matrix-Carnival",
+      "finish": "勃艮第红",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C17.blend",
+      "sha256": "f5f363dc7912814c549a14ce0d6d8490b405e4ce0593b9286d97de0373780308",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C17/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C17/rim.png"
+      }
+    },
+    {
+      "id": "C18",
+      "model": "Matrix-Carnival",
+      "finish": "玫粉",
+      "coating": "细闪涂层",
+      "keycaps": "JTK 夜妆",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C18.blend",
+      "sha256": "ce49d4a08090bbc7f203ac80e59949432345f4996fae91155d2887152b03d7ee",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C18/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C18/rim.png"
+      }
+    },
+    {
+      "id": "C19",
+      "model": "Matrix-Carnival",
+      "finish": "苔原绿",
+      "coating": "细砂涂层",
+      "keycaps": "GMK Earth Tones",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C19.blend",
+      "sha256": "54f7eec1c3a5a6516d2fef0f4c21688a40be251f3e423f297e3d40626ee2248f",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C19/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C19/rim.png"
+      }
+    },
+    {
+      "id": "C20",
+      "model": "Matrix-Carnival",
+      "finish": "石墨蓝",
+      "coating": "细闪涂层",
+      "keycaps": "GMK 观星",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C20.blend",
+      "sha256": "874bbd456e229ace30a1061cc9ed11c58489a665bbb66974138b68af77d00dad",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C20/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C20/rim.png"
+      }
+    },
+    {
+      "id": "C21",
+      "model": "Matrix-Carnival",
+      "finish": "闪红",
+      "coating": "细闪涂层",
+      "keycaps": "SWG 经典红",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C21.blend",
+      "sha256": "e3ece305b7476a59e212e740a3aa5e9b59dbf3e4ad97eb1fd52f26c6be8bb4cd",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C21/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C21/rim.png"
+      }
+    },
+    {
+      "id": "C22",
+      "model": "Matrix-Carnival",
+      "finish": "海蓝",
+      "coating": "细砂涂层",
+      "keycaps": "GMK 立方",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C22.blend",
+      "sha256": "769b6db6a5ad05b0d3c5eec43e2bd0d276b0ffe4adf1c558f5bc2853ebeb94e7",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C22/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C22/rim.png"
+      }
+    },
+    {
+      "id": "C24",
+      "model": "Matrix-Carnival",
+      "finish": "陨石灰",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Tokyo Night",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C24.blend",
+      "sha256": "5f16a6f65e79224e4fb5905391af75d7839816f9517553d97997f1d50e690611",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C24/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C24/rim.png"
+      }
+    },
+    {
+      "id": "C25",
+      "model": "Matrix-Carnival",
+      "finish": "闪黑",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Vaporwave W2 · Hiragana 蒸汽波日文版",
+      "packageId": null,
+      "file": "Matrix-Carnival/3d/model/C25.blend",
+      "sha256": "412ba59aa9bcc9edaf650c5855b44253f40ae3ed33ddba7e60520864b19c4982",
+      "preview": {
+        "left": "Matrix-Carnival/3d/preview/C25/left.png",
+        "rim": "Matrix-Carnival/3d/preview/C25/rim.png"
+      }
+    },
+    {
+      "id": "M06",
+      "model": "Matrix-MY2K1999",
+      "finish": "杏仁白",
+      "coating": "细闪涂层",
+      "keycaps": "GMK 观星",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M06.blend",
+      "sha256": "c20205d0d1f0baeadacc786b34c32f90e25c935c4cebc5682d77f761c492b8b6",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M06/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M06/rim.png"
+      }
+    },
+    {
+      "id": "M07",
+      "model": "Matrix-MY2K1999",
+      "finish": "麦旋风",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M07.blend",
+      "sha256": "1bb65ab3adebe9393738f767629b486a2295e93a3d61852f36e8dea9acc303de",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M07/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M07/rim.png"
+      }
+    },
+    {
+      "id": "M08",
+      "model": "Matrix-MY2K1999",
+      "finish": "亚麻",
+      "coating": "细砂涂层",
+      "keycaps": "JTK 雨滴",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M08.blend",
+      "sha256": "5bc7177c9223d5568129a80d3f425c42b496b471eb3f02e2798037dd1016b529",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M08/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M08/rim.png"
+      }
+    },
+    {
+      "id": "M09",
+      "model": "Matrix-MY2K1999",
+      "finish": "落日橙",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M09.blend",
+      "sha256": "08b4e188433a09276bfc6abdcbfa7da61005d51097461ecfb4c9cba37a28d999",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M09/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M09/rim.png"
+      }
+    },
+    {
+      "id": "M10",
+      "model": "Matrix-MY2K1999",
+      "finish": "芝士黄",
+      "coating": "细闪涂层",
+      "keycaps": "FBB 几何",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M10.blend",
+      "sha256": "1f06b6578b2082da6df3175c31cb2e24780e839863bf8d2d8e6546e1e5ac86f7",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M10/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M10/rim.png"
+      }
+    },
+    {
+      "id": "M11",
+      "model": "Matrix-MY2K1999",
+      "finish": "蜜桃粉",
+      "coating": "细闪涂层",
+      "keycaps": "JTK 幻境",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M11.blend",
+      "sha256": "7369b229d5792755f43b474712eab5ef4f64a906ea4479e6f4b3930c36bfc0c2",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M11/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M11/rim.png"
+      }
+    },
+    {
+      "id": "M12",
+      "model": "Matrix-MY2K1999",
+      "finish": "松叶绿",
+      "coating": "细砂涂层",
+      "keycaps": "GMK Earth Tones",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M12.blend",
+      "sha256": "51e915e2bed6cc7f65eb729255058b3c19a121d103e1919d4ace2e5ccecbdb1a",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M12/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M12/rim.png"
+      }
+    },
+    {
+      "id": "M13",
+      "model": "Matrix-MY2K1999",
+      "finish": "松石绿",
+      "coating": "细砂涂层",
+      "keycaps": "SWG 三文鱼 · 重生",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M13.blend",
+      "sha256": "1e3be6441be6872e1b60a61918b9cccbf3f00e6372f012ea4668680a2a7c550a",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M13/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M13/rim.png"
+      }
+    },
+    {
+      "id": "M14",
+      "model": "Matrix-MY2K1999",
+      "finish": "浅蓝",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Analog Dreams",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M14.blend",
+      "sha256": "a358ae762691354e23a47a239879e99cf2a4ca7a8a5c279338ae5c5c929c4959",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M14/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M14/rim.png"
+      }
+    },
+    {
+      "id": "M15",
+      "model": "Matrix-MY2K1999",
+      "finish": "闪白",
+      "coating": "细闪涂层",
+      "keycaps": "JTK 雨滴",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M15.blend",
+      "sha256": "06747b9df7ce3116bef22eff5d869edd3313cd6e56ddf48690afe5eecb7bcebf",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M15/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M15/rim.png"
+      }
+    },
+    {
+      "id": "M16",
+      "model": "Matrix-MY2K1999",
+      "finish": "复古灰",
+      "coating": "细闪涂层",
+      "keycaps": "SWG 经典红",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M16.blend",
+      "sha256": "5370a174d5abe108480152c88a7470ca67ce9d30ce657bea6492a5ae7463407e",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M16/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M16/rim.png"
+      }
+    },
+    {
+      "id": "M17",
+      "model": "Matrix-MY2K1999",
+      "finish": "勃艮第红",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M17.blend",
+      "sha256": "34252ab65bd639bde6b93c4006d0b1394ae07722bb7abc92fabce14bdbdb885e",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M17/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M17/rim.png"
+      }
+    },
+    {
+      "id": "M18",
+      "model": "Matrix-MY2K1999",
+      "finish": "玫粉",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Hooty",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M18.blend",
+      "sha256": "2b7f9e4b93231282bfac9590c30fd6b493ac6d72db5a0463a60c4b5a468f24d8",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M18/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M18/rim.png"
+      }
+    },
+    {
+      "id": "M19",
+      "model": "Matrix-MY2K1999",
+      "finish": "苔原绿",
+      "coating": "细砂涂层",
+      "keycaps": "JTK 一号大道",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M19.blend",
+      "sha256": "2d024c27022eb0e0b9b10e6367c9ae90a9242b63cac1881070c40d53a85c0572",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M19/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M19/rim.png"
+      }
+    },
+    {
+      "id": "M20",
+      "model": "Matrix-MY2K1999",
+      "finish": "石墨蓝",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Tokyo Night",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M20.blend",
+      "sha256": "8ee5bf1233a208bed7bd3dcd201e2897e1e39b5013b76a60a211b285586806cd",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M20/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M20/rim.png"
+      }
+    },
+    {
+      "id": "M21",
+      "model": "Matrix-MY2K1999",
+      "finish": "闪红",
+      "coating": "细闪涂层",
+      "keycaps": "SWG Bolch",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M21.blend",
+      "sha256": "152f5cf4d783c8788dd13bf6979f2127787b7b8ef39062af4c436003279cf0a4",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M21/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M21/rim.png"
+      }
+    },
+    {
+      "id": "M22",
+      "model": "Matrix-MY2K1999",
+      "finish": "海蓝",
+      "coating": "细砂涂层",
+      "keycaps": "GMK 观星",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M22.blend",
+      "sha256": "e1ac478c5ea608d550357cc523164034003c02e58b9309713d13b82c180f54b7",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M22/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M22/rim.png"
+      }
+    },
+    {
+      "id": "M24",
+      "model": "Matrix-MY2K1999",
+      "finish": "陨石灰",
+      "coating": "细闪涂层",
+      "keycaps": "GMK Muted · 淡紫点缀",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M24.blend",
+      "sha256": "1c58c8bdb1b2a075feaa49f14ab92394ce10b3838a5ed7944e7bc150c0ec260c",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M24/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M24/rim.png"
+      }
+    },
+    {
+      "id": "M25",
+      "model": "Matrix-MY2K1999",
+      "finish": "闪黑",
+      "coating": "细闪涂层",
+      "keycaps": "JTK 夜妆",
+      "packageId": null,
+      "file": "Matrix-MY2K1999/3d/model/M25.blend",
+      "sha256": "64433d5a1a6e165b5361fb9353ae8a9e03d0f03a9d0d088fb5c2c47229d13820",
+      "preview": {
+        "left": "Matrix-MY2K1999/3d/preview/M25/left.png",
+        "rim": "Matrix-MY2K1999/3d/preview/M25/rim.png"
+      }
+    }
+  ]
+}
