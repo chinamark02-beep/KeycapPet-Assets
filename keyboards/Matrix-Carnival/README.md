@@ -26,7 +26,7 @@
 
 [模型](3d/model/C23.blend) · [逐键装配](3d/model/C23.json) · [键帽](../../keycaps/ZJWC-Godzilla/) · [布局](3d/builds/sunflower-godzilla/layout.json) · [俯视](3d/preview/C23/top.png) · [打字](3d/preview/C23/typing.png) · [前斜](3d/preview/C23/front.png) · [后斜](3d/preview/C23/rear.png)
 
-十周年采用 84 键 WKL 配列。杏仁白、亚麻、松石绿沿用确认过的 06、08、13 号造型。FBB 几何的两颗 Alt 和 7u 空格沿用展示稿中的配列适配，实物购买前另行核对尺寸。哥斯拉版本采用套内 1.5u 米色 Ctrl、Alt 和 7u 彩色空格。
+十周年采用 84 键 WKL 配列。06 杏仁白、08 亚麻和 13 松石绿的第 2 版沿用原造型与底色，采用与葵花黄相同的多尺度喷涂方法。杏仁白保留细闪。三个配色的颗粒与反光均按视觉效果拟合。FBB 几何的两颗 Alt 和 7u 空格沿用展示稿中的配列适配，实物购买前另行核对尺寸。哥斯拉版本采用套内 1.5u 米色 Ctrl、Alt 和 7u 彩色空格。
 
 08 亚麻采用浅杏底深青字，Esc 与主回车同为棕底浅字。Esc 配色在本装配中单独指定，独立键帽库的默认颜色不变。
 
